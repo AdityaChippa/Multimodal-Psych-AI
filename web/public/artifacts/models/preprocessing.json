@@ -1,0 +1,243 @@
+{
+  "facial": {
+    "input_name": "image",
+    "input_shape": [
+      1,
+      3,
+      96,
+      96
+    ],
+    "steps": [
+      "decode to grayscale",
+      "resize to 96x96 (bilinear)",
+      "scale to [0, 1]",
+      "replicate to 3 channels",
+      "subtract mean, divide by std (per channel)"
+    ],
+    "normalize_mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "normalize_std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "class_names": [
+      "Angry",
+      "Disgust",
+      "Fear",
+      "Happy",
+      "Sad",
+      "Surprise",
+      "Neutral"
+    ],
+    "stress_mapping": {
+      "Happy": "Healthy",
+      "Neutral": "Healthy",
+      "Sad": "Mild_Stress",
+      "Surprise": "Mild_Stress",
+      "Fear": "Moderate_Stress",
+      "Disgust": "Moderate_Stress",
+      "Angry": "Severe_Stress"
+    }
+  },
+  "numeric": {
+    "input_name": "features",
+    "feature_names": [
+      "Sleep_Quality",
+      "Social_Engagement",
+      "Daily_App_Usage_Min",
+      "Typing_Speed_WPM",
+      "Session_Frequency",
+      "Idle_Time_Min",
+      "Facial_Emotion_Variance",
+      "Eye_Blink_Rate",
+      "Smile_Intensity",
+      "Head_Motion_Index",
+      "MFCC_Mean",
+      "MFCC_Variance",
+      "Pitch_Mean",
+      "Speech_Rate",
+      "Heart_Rate_BPM",
+      "HRV_Index",
+      "Skin_Temperature",
+      "GSR_Level",
+      "idle_usage_ratio",
+      "hrv_hr_ratio",
+      "physio_composite",
+      "engagement_composite"
+    ],
+    "base_features": [
+      "Sleep_Quality",
+      "Social_Engagement",
+      "Daily_App_Usage_Min",
+      "Typing_Speed_WPM",
+      "Session_Frequency",
+      "Idle_Time_Min",
+      "Facial_Emotion_Variance",
+      "Eye_Blink_Rate",
+      "Smile_Intensity",
+      "Head_Motion_Index",
+      "MFCC_Mean",
+      "MFCC_Variance",
+      "Pitch_Mean",
+      "Speech_Rate",
+      "Heart_Rate_BPM",
+      "HRV_Index",
+      "Skin_Temperature",
+      "GSR_Level"
+    ],
+    "engineered_note": "The four engineered features are derived in the browser from the 18 raw inputs using the formulas below, then the whole vector is standardised with scale_mean / scale_std.",
+    "medians": {
+      "Sleep_Quality": 3.0,
+      "Social_Engagement": 3.0,
+      "Daily_App_Usage_Min": 249.0,
+      "Typing_Speed_WPM": 53.0,
+      "Session_Frequency": 10.0,
+      "Idle_Time_Min": 91.0,
+      "Facial_Emotion_Variance": 0.556,
+      "Eye_Blink_Rate": 22.0,
+      "Smile_Intensity": 0.5,
+      "Head_Motion_Index": 0.493,
+      "MFCC_Mean": -0.049,
+      "MFCC_Variance": 15.3555,
+      "Pitch_Mean": 192.695,
+      "Speech_Rate": 3.99,
+      "Heart_Rate_BPM": 87.0,
+      "HRV_Index": 55.010000000000005,
+      "Skin_Temperature": 34.495000000000005,
+      "GSR_Level": 2.476
+    },
+    "raw_mean": {
+      "Sleep_Quality": 2.9932142857142856,
+      "Social_Engagement": 2.949642857142857,
+      "Daily_App_Usage_Min": 250.40535714285716,
+      "Typing_Speed_WPM": 53.36964285714286,
+      "Session_Frequency": 10.099642857142857,
+      "Idle_Time_Min": 92.2625,
+      "Facial_Emotion_Variance": 0.5498457142857143,
+      "Eye_Blink_Rate": 21.921785714285715,
+      "Smile_Intensity": 0.49693821428571433,
+      "Head_Motion_Index": 0.4997232142857143,
+      "MFCC_Mean": -0.19657392857142866,
+      "MFCC_Variance": 15.335961428571427,
+      "Pitch_Mean": 190.90310714285712,
+      "Speech_Rate": 3.992221428571429,
+      "Heart_Rate_BPM": 86.77821428571428,
+      "HRV_Index": 55.414625,
+      "Skin_Temperature": 34.500210714285714,
+      "GSR_Level": 2.5134739285714285
+    },
+    "raw_std": {
+      "Sleep_Quality": 1.4138184202754625,
+      "Social_Engagement": 1.4217569164916473,
+      "Daily_App_Usage_Min": 131.49809737847224,
+      "Typing_Speed_WPM": 20.14159182639298,
+      "Session_Frequency": 5.4188559560528065,
+      "Idle_Time_Min": 50.40924682217114,
+      "Facial_Emotion_Variance": 0.25710581433982965,
+      "Eye_Blink_Rate": 7.19900467007738,
+      "Smile_Intensity": 0.28744964423049785,
+      "Head_Motion_Index": 0.28705534962235285,
+      "MFCC_Mean": 28.963998177002285,
+      "MFCC_Variance": 8.381301534321894,
+      "Pitch_Mean": 63.06669681311279,
+      "Speech_Rate": 1.151601894057994,
+      "Heart_Rate_BPM": 18.852029741718876,
+      "HRV_Index": 26.328553215678287,
+      "Skin_Temperature": 1.4455400839032166,
+      "GSR_Level": 1.4338266756302354
+    },
+    "scale_mean": {
+      "Sleep_Quality": 2.9932142857142856,
+      "Social_Engagement": 2.949642857142857,
+      "Daily_App_Usage_Min": 250.40535714285716,
+      "Typing_Speed_WPM": 53.36964285714286,
+      "Session_Frequency": 10.099642857142857,
+      "Idle_Time_Min": 92.2625,
+      "Facial_Emotion_Variance": 0.5498457142857143,
+      "Eye_Blink_Rate": 21.921785714285715,
+      "Smile_Intensity": 0.49693821428571433,
+      "Head_Motion_Index": 0.4997232142857143,
+      "MFCC_Mean": -0.19657392857142866,
+      "MFCC_Variance": 15.335961428571427,
+      "Pitch_Mean": 190.90310714285712,
+      "Speech_Rate": 3.992221428571429,
+      "Heart_Rate_BPM": 86.77821428571428,
+      "HRV_Index": 55.414625,
+      "Skin_Temperature": 34.500210714285714,
+      "GSR_Level": 2.5134739285714285,
+      "idle_usage_ratio": 0.5826278074494107,
+      "hrv_hr_ratio": 0.6701539716419113,
+      "physio_composite": 6.090366306515145e-17,
+      "engagement_composite": 3.584434336646934e-17
+    },
+    "scale_std": {
+      "Sleep_Quality": 1.4138184202754625,
+      "Social_Engagement": 1.4217569164916473,
+      "Daily_App_Usage_Min": 131.49809737847224,
+      "Typing_Speed_WPM": 20.14159182639298,
+      "Session_Frequency": 5.4188559560528065,
+      "Idle_Time_Min": 50.40924682217114,
+      "Facial_Emotion_Variance": 0.25710581433982965,
+      "Eye_Blink_Rate": 7.19900467007738,
+      "Smile_Intensity": 0.28744964423049785,
+      "Head_Motion_Index": 0.28705534962235285,
+      "MFCC_Mean": 28.963998177002285,
+      "MFCC_Variance": 8.381301534321894,
+      "Pitch_Mean": 63.06669681311279,
+      "Speech_Rate": 1.151601894057994,
+      "Heart_Rate_BPM": 18.852029741718876,
+      "HRV_Index": 26.328553215678287,
+      "Skin_Temperature": 1.4455400839032166,
+      "GSR_Level": 1.4338266756302354,
+      "idle_usage_ratio": 0.6718576902558,
+      "hrv_hr_ratio": 0.3598913211080635,
+      "physio_composite": 0.4959787872067461,
+      "engagement_composite": 0.5756410145041682
+    },
+    "target_mean": {
+      "Depression_Score": 17.263214285714287,
+      "Anxiety_Score": 12.078214285714285,
+      "Stress_Score": 19.265357142857145
+    },
+    "target_std": {
+      "Depression_Score": 10.169826011143886,
+      "Anxiety_Score": 7.195134046984923,
+      "Stress_Score": 11.386298778463921
+    },
+    "class_names": [
+      "Healthy",
+      "Mild_Stress",
+      "Moderate_Stress",
+      "Severe_Stress"
+    ],
+    "regression_targets": [
+      "Depression_Score",
+      "Anxiety_Score",
+      "Stress_Score"
+    ],
+    "regression_ranges": {
+      "Depression_Score": [
+        0,
+        34
+      ],
+      "Anxiety_Score": [
+        0,
+        24
+      ],
+      "Stress_Score": [
+        0,
+        39
+      ]
+    },
+    "engineered_formulas": {
+      "idle_usage_ratio": "Idle_Time_Min / (Daily_App_Usage_Min + 1e-6)",
+      "hrv_hr_ratio": "HRV_Index / (Heart_Rate_BPM + 1e-6)",
+      "physio_composite": "mean(z(Heart_Rate_BPM), -z(HRV_Index), z(GSR_Level), z(Skin_Temperature))",
+      "engagement_composite": "mean(z(Social_Engagement), z(Session_Frequency), -z(Idle_Time_Min))"
+    }
+  }
+}

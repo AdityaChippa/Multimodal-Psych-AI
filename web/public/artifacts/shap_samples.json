@@ -1,0 +1,4179 @@
+{
+  "samples": [
+    {
+      "sample_index": 232,
+      "probabilities": [
+        0.32371594460025693,
+        0.25797945082796686,
+        0.3226662688867573,
+        0.09563833568501894
+      ],
+      "waterfall": {
+        "base_value": -1.2288954721574321,
+        "items": [
+          {
+            "feature": "Typing_Speed_WPM",
+            "value": 85.0,
+            "shap": 0.1321023025910995
+          },
+          {
+            "feature": "MFCC_Mean",
+            "value": 25.34600067138672,
+            "shap": 0.08989051501794801
+          },
+          {
+            "feature": "Daily_App_Usage_Min",
+            "value": 87.0,
+            "shap": -0.07478226216541879
+          },
+          {
+            "feature": "HRV_Index",
+            "value": 37.900001525878906,
+            "shap": -0.06938938630062848
+          },
+          {
+            "feature": "Pitch_Mean",
+            "value": 125.12999725341797,
+            "shap": -0.05690845549329478
+          },
+          {
+            "feature": "Facial_Emotion_Variance",
+            "value": 0.8230000138282776,
+            "shap": -0.04994386938395294
+          },
+          {
+            "feature": "idle_usage_ratio",
+            "value": 1.5747126340866089,
+            "shap": -0.03599016898195057
+          },
+          {
+            "feature": "Eye_Blink_Rate",
+            "value": 25.0,
+            "shap": -0.03211580660468595
+          },
+          {
+            "feature": "Head_Motion_Index",
+            "value": 0.017000000923871994,
+            "shap": -0.030996573452754635
+          },
+          {
+            "feature": "Smile_Intensity",
+            "value": 0.5879999995231628,
+            "shap": 0.02871621669396897
+          },
+          {
+            "feature": "MFCC_Variance",
+            "value": 27.413000106811523,
+            "shap": -0.02704377620198608
+          },
+          {
+            "feature": "Heart_Rate_BPM",
+            "value": 79.0,
+            "shap": -0.022945845015415293
+          },
+          {
+            "feature": "10 other features",
+            "value": null,
+            "shap": -0.025092340974447694
+          }
+        ],
+        "sum_contributions": -0.17449945027151875,
+        "output": -1.4033949224289508,
+        "class_index": 0,
+        "class_name": "Healthy"
+      }
+    },
+    {
+      "sample_index": 290,
+      "probabilities": [
+        0.21386234437758528,
+        0.47092746005328556,
+        0.2713851449298618,
+        0.04382505063926725
+      ],
+      "waterfall": {
+        "base_value": -1.3229596576229061,
+        "items": [
+          {
+            "feature": "Smile_Intensity",
+            "value": 0.0430000014603138,
+            "shap": 0.21054105525047298
+          },
+          {
+            "feature": "Facial_Emotion_Variance",
+            "value": 0.7110000252723694,
+            "shap": 0.16357926499804076
+          },
+          {
+            "feature": "Idle_Time_Min",
+            "value": 137.0,
+            "shap": 0.08113778666557268
+          },
+          {
+            "feature": "Skin_Temperature",
+            "value": 33.0,
+            "shap": 0.07779136612485363
+          },
+          {
+            "feature": "Eye_Blink_Rate",
+            "value": 33.0,
+            "shap": 0.06391971089810693
+          },
+          {
+            "feature": "engagement_composite",
+            "value": -1.1281367540359497,
+            "shap": -0.06374068966359671
+          },
+          {
+            "feature": "GSR_Level",
+            "value": 4.756999969482422,
+            "shap": 0.05490804521838336
+          },
+          {
+            "feature": "Daily_App_Usage_Min",
+            "value": 149.0,
+            "shap": -0.0499565050695249
+          },
+          {
+            "feature": "MFCC_Mean",
+            "value": 11.934000015258789,
+            "shap": -0.04735563773075088
+          },
+          {
+            "feature": "physio_composite",
+            "value": 0.4257698953151703,
+            "shap": -0.041448068972314414
+          },
+          {
+            "feature": "hrv_hr_ratio",
+            "value": 0.3449999988079071,
+            "shap": -0.04006944956814969
+          },
+          {
+            "feature": "Typing_Speed_WPM",
+            "value": 41.0,
+            "shap": -0.02639800620487766
+          },
+          {
+            "feature": "10 other features",
+            "value": null,
+            "shap": 0.024533338576716964
+          }
+        ],
+        "sum_contributions": 0.407442210522933,
+        "output": -0.9155174470999732,
+        "class_index": 1,
+        "class_name": "Mild_Stress"
+      }
+    },
+    {
+      "sample_index": 256,
+      "probabilities": [
+        0.21022426155992455,
+        0.512541039472566,
+        0.24294150027925507,
+        0.03429319868825434
+      ],
+      "waterfall": {
+        "base_value": -1.3229596576229061,
+        "items": [
+          {
+            "feature": "Heart_Rate_BPM",
+            "value": 55.0,
+            "shap": 0.31898664448311836
+          },
+          {
+            "feature": "Speech_Rate",
+            "value": 5.159999847412109,
+            "shap": 0.11532143422841129
+          },
+          {
+            "feature": "GSR_Level",
+            "value": 4.943999767303467,
+            "shap": 0.1049496661734495
+          },
+          {
+            "feature": "Smile_Intensity",
+            "value": 0.9509999752044678,
+            "shap": -0.10251540250887939
+          },
+          {
+            "feature": "MFCC_Variance",
+            "value": 4.697999954223633,
+            "shap": 0.08148893287046216
+          },
+          {
+            "feature": "Idle_Time_Min",
+            "value": 113.0,
+            "shap": 0.06435658872832477
+          },
+          {
+            "feature": "Skin_Temperature",
+            "value": 33.560001373291016,
+            "shap": 0.05529374951875479
+          },
+          {
+            "feature": "hrv_hr_ratio",
+            "value": 0.45418182015419006,
+            "shap": 0.05283969080895118
+          },
+          {
+            "feature": "Pitch_Mean",
+            "value": 171.0,
+            "shap": -0.047867172258171546
+          },
+          {
+            "feature": "Head_Motion_Index",
+            "value": 0.6200000047683716,
+            "shap": -0.045586097411217615
+          },
+          {
+            "feature": "MFCC_Mean",
+            "value": -34.2130012512207,
+            "shap": 0.03930223776806048
+          },
+          {
+            "feature": "engagement_composite",
+            "value": 0.4221717119216919,
+            "shap": 0.03489866424688539
+          },
+          {
+            "feature": "10 other features",
+            "value": null,
+            "shap": 0.033907169791262216
+          }
+        ],
+        "sum_contributions": 0.7053761064394115,
+        "output": -0.6175835511834946,
+        "class_index": 1,
+        "class_name": "Mild_Stress"
+      }
+    },
+    {
+      "sample_index": 49,
+      "probabilities": [
+        0.36639333938481516,
+        0.3995141746060021,
+        0.17422051543129013,
+        0.059871970577892585
+      ],
+      "waterfall": {
+        "base_value": -1.3229596576229061,
+        "items": [
+          {
+            "feature": "Facial_Emotion_Variance",
+            "value": 0.6660000085830688,
+            "shap": 0.15903506734891812
+          },
+          {
+            "feature": "idle_usage_ratio",
+            "value": 0.4736842215061188,
+            "shap": -0.09320108162836317
+          },
+          {
+            "feature": "MFCC_Variance",
+            "value": 24.32699966430664,
+            "shap": -0.06303193120259604
+          },
+          {
+            "feature": "Typing_Speed_WPM",
+            "value": 37.0,
+            "shap": -0.055808405696195766
+          },
+          {
+            "feature": "GSR_Level",
+            "value": 2.865999937057495,
+            "shap": 0.055144718976466806
+          },
+          {
+            "feature": "Pitch_Mean",
+            "value": 240.11000061035156,
+            "shap": 0.04533560232893989
+          },
+          {
+            "feature": "Eye_Blink_Rate",
+            "value": 23.0,
+            "shap": -0.03861051182984611
+          },
+          {
+            "feature": "Head_Motion_Index",
+            "value": 0.019999999552965164,
+            "shap": 0.03822102854780541
+          },
+          {
+            "feature": "Heart_Rate_BPM",
+            "value": 81.0,
+            "shap": -0.03612433360016397
+          },
+          {
+            "feature": "physio_composite",
+            "value": -0.1438266485929489,
+            "shap": 0.03297440092889278
+          },
+          {
+            "feature": "Skin_Temperature",
+            "value": 35.290000915527344,
+            "shap": 0.032038118555604345
+          },
+          {
+            "feature": "hrv_hr_ratio",
+            "value": 1.0290123224258423,
+            "shap": 0.02649539633173947
+          },
+          {
+            "feature": "10 other features",
+            "value": null,
+            "shap": 0.044008785379463226
+          }
+        ],
+        "sum_contributions": 0.14647685444066502,
+        "output": -1.1764828031822412,
+        "class_index": 1,
+        "class_name": "Mild_Stress"
+      }
+    },
+    {
+      "sample_index": 467,
+      "probabilities": [
+        0.3744228083135688,
+        0.2499973022822707,
+        0.33976897631366687,
+        0.0358109130904936
+      ],
+      "waterfall": {
+        "base_value": -1.2288954721574321,
+        "items": [
+          {
+            "feature": "Heart_Rate_BPM",
+            "value": 116.0,
+            "shap": 0.1729439985357304
+          },
+          {
+            "feature": "Typing_Speed_WPM",
+            "value": 82.0,
+            "shap": 0.15564568639533638
+          },
+          {
+            "feature": "Pitch_Mean",
+            "value": 177.97000122070312,
+            "shap": -0.11995073390445159
+          },
+          {
+            "feature": "Eye_Blink_Rate",
+            "value": 13.0,
+            "shap": 0.11592577535287743
+          },
+          {
+            "feature": "HRV_Index",
+            "value": 62.16999816894531,
+            "shap": -0.09402788753315018
+          },
+          {
+            "feature": "MFCC_Variance",
+            "value": 22.569000244140625,
+            "shap": -0.06341814641928191
+          },
+          {
+            "feature": "idle_usage_ratio",
+            "value": 0.3481481373310089,
+            "shap": 0.05619723420486082
+          },
+          {
+            "feature": "hrv_hr_ratio",
+            "value": 0.5359482765197754,
+            "shap": -0.05613211419430924
+          },
+          {
+            "feature": "Daily_App_Usage_Min",
+            "value": 405.0,
+            "shap": -0.053476712707846395
+          },
+          {
+            "feature": "GSR_Level",
+            "value": 0.8130000233650208,
+            "shap": 0.03903179990925877
+          },
+          {
+            "feature": "Head_Motion_Index",
+            "value": 0.7699999809265137,
+            "shap": 0.037624454633450564
+          },
+          {
+            "feature": "engagement_composite",
+            "value": -0.428026407957077,
+            "shap": -0.03735173000560374
+          },
+          {
+            "feature": "10 other features",
+            "value": null,
+            "shap": 0.07033790313521285
+          }
+        ],
+        "sum_contributions": 0.22334952740208416,
+        "output": -1.0055459447553479,
+        "class_index": 0,
+        "class_name": "Healthy"
+      }
+    },
+    {
+      "sample_index": 578,
+      "probabilities": [
+        0.4993292043902837,
+        0.31922183633105866,
+        0.16499851636387758,
+        0.016450442914780067
+      ],
+      "waterfall": {
+        "base_value": -1.2288954721574321,
+        "items": [
+          {
+            "feature": "hrv_hr_ratio",
+            "value": 0.1719266027212143,
+            "shap": 0.3382127936334031
+          },
+          {
+            "feature": "engagement_composite",
+            "value": 0.2454410344362259,
+            "shap": 0.12867195061200867
+          },
+          {
+            "feature": "HRV_Index",
+            "value": 18.739999771118164,
+            "shap": 0.0955961115042766
+          },
+          {
+            "feature": "Daily_App_Usage_Min",
+            "value": 179.0,
+            "shap": 0.08477305370507088
+          },
+          {
+            "feature": "Speech_Rate",
+            "value": 5.119999885559082,
+            "shap": 0.08025262026197608
+          },
+          {
+            "feature": "Skin_Temperature",
+            "value": 32.56999969482422,
+            "shap": 0.0609896658505158
+          },
+          {
+            "feature": "GSR_Level",
+            "value": 2.927999973297119,
+            "shap": -0.06024402181351878
+          },
+          {
+            "feature": "Smile_Intensity",
+            "value": 0.7689999938011169,
+            "shap": -0.05131462533496958
+          },
+          {
+            "feature": "Pitch_Mean",
+            "value": 118.05000305175781,
+            "shap": 0.04179068755019172
+          },
+          {
+            "feature": "MFCC_Variance",
+            "value": 27.075000762939453,
+            "shap": -0.04063830706749465
+          },
+          {
+            "feature": "Eye_Blink_Rate",
+            "value": 21.0,
+            "shap": -0.03622614699659704
+          },
+          {
+            "feature": "physio_composite",
+            "value": 0.38138139247894287,
+            "shap": 0.03233066581372289
+          },
+          {
+            "feature": "10 other features",
+            "value": null,
+            "shap": 0.10601555952275342
+          }
+        ],
+        "sum_contributions": 0.780210007241339,
+        "output": -0.44868546491609307,
+        "class_index": 0,
+        "class_name": "Healthy"
+      }
+    },
+    {
+      "sample_index": 370,
+      "probabilities": [
+        0.18948352783350456,
+        0.3625779509161907,
+        0.4095641825296794,
+        0.03837433872062544
+      ],
+      "waterfall": {
+        "base_value": -1.3943108676445906,
+        "items": [
+          {
+            "feature": "idle_usage_ratio",
+            "value": 2.3428571224212646,
+            "shap": 0.20098712266889257
+          },
+          {
+            "feature": "Daily_App_Usage_Min",
+            "value": 35.0,
+            "shap": 0.17216483176131436
+          },
+          {
+            "feature": "Smile_Intensity",
+            "value": 0.8460000157356262,
+            "shap": -0.1447381638849231
+          },
+          {
+            "feature": "Heart_Rate_BPM",
+            "value": 58.0,
+            "shap": 0.11681963241921141
+          },
+          {
+            "feature": "Head_Motion_Index",
+            "value": 0.36800000071525574,
+            "shap": -0.060973484447282955
+          },
+          {
+            "feature": "Speech_Rate",
+            "value": 4.260000228881836,
+            "shap": 0.05875314151661194
+          },
+          {
+            "feature": "Facial_Emotion_Variance",
+            "value": 0.11699999868869781,
+            "shap": 0.05729125881821736
+          },
+          {
+            "feature": "Eye_Blink_Rate",
+            "value": 23.0,
+            "shap": -0.0530817517028465
+          },
+          {
+            "feature": "MFCC_Mean",
+            "value": -36.808998107910156,
+            "shap": 0.051935269071389616
+          },
+          {
+            "feature": "HRV_Index",
+            "value": 73.81999969482422,
+            "shap": -0.04937385524671577
+          },
+          {
+            "feature": "hrv_hr_ratio",
+            "value": 1.2727586030960083,
+            "shap": -0.03939833054220162
+          },
+          {
+            "feature": "Social_Engagement",
+            "value": 5.0,
+            "shap": -0.03137077521297869
+          },
+          {
+            "feature": "10 other features",
+            "value": null,
+            "shap": 0.050508584748860844
+          }
+        ],
+        "sum_contributions": 0.3295234799675495,
+        "output": -1.064787387677041,
+        "class_index": 2,
+        "class_name": "Moderate_Stress"
+      }
+    },
+    {
+      "sample_index": 415,
+      "probabilities": [
+        0.2682874079141602,
+        0.5297465071290084,
+        0.17136784442527672,
+        0.03059824053155459
+      ],
+      "waterfall": {
+        "base_value": -1.3229596576229061,
+        "items": [
+          {
+            "feature": "MFCC_Mean",
+            "value": -39.459999084472656,
+            "shap": 0.14479688890019474
+          },
+          {
+            "feature": "GSR_Level",
+            "value": 3.1649999618530273,
+            "shap": 0.1431678182706185
+          },
+          {
+            "feature": "Facial_Emotion_Variance",
+            "value": 0.7210000157356262,
+            "shap": 0.11850534693789422
+          },
+          {
+            "feature": "Typing_Speed_WPM",
+            "value": 78.0,
+            "shap": 0.07485542754393075
+          },
+          {
+            "feature": "MFCC_Variance",
+            "value": 12.892000198364258,
+            "shap": 0.07453146322269764
+          },
+          {
+            "feature": "Idle_Time_Min",
+            "value": 114.0,
+            "shap": 0.07126577772831515
+          },
+          {
+            "feature": "Daily_App_Usage_Min",
+            "value": 126.0,
+            "shap": -0.06228501077306327
+          },
+          {
+            "feature": "Head_Motion_Index",
+            "value": 0.33799999952316284,
+            "shap": -0.04852502055688116
+          },
+          {
+            "feature": "idle_usage_ratio",
+            "value": 0.9047619104385376,
+            "shap": -0.04828947524166677
+          },
+          {
+            "feature": "Eye_Blink_Rate",
+            "value": 32.0,
+            "shap": 0.04364287101906023
+          },
+          {
+            "feature": "Pitch_Mean",
+            "value": 232.77999877929688,
+            "shap": 0.04291749798485328
+          },
+          {
+            "feature": "hrv_hr_ratio",
+            "value": 1.2096202373504639,
+            "shap": 0.03982887590526016
+          },
+          {
+            "feature": "10 other features",
+            "value": null,
+            "shap": 0.1908147198087492
+          }
+        ],
+        "sum_contributions": 0.7852271807499629,
+        "output": -0.5377324768729432,
+        "class_index": 1,
+        "class_name": "Mild_Stress"
+      }
+    },
+    {
+      "sample_index": 163,
+      "probabilities": [
+        0.24374049754839253,
+        0.529560699134967,
+        0.18764127314875217,
+        0.0390575301678884
+      ],
+      "waterfall": {
+        "base_value": -1.3229596576229061,
+        "items": [
+          {
+            "feature": "Daily_App_Usage_Min",
+            "value": 459.0,
+            "shap": 0.22753394025170204
+          },
+          {
+            "feature": "hrv_hr_ratio",
+            "value": 1.5180327892303467,
+            "shap": 0.15995915503938202
+          },
+          {
+            "feature": "Skin_Temperature",
+            "value": 34.720001220703125,
+            "shap": 0.13634444577034496
+          },
+          {
+            "feature": "Head_Motion_Index",
+            "value": 0.11400000005960464,
+            "shap": 0.13417450208293988
+          },
+          {
+            "feature": "physio_composite",
+            "value": -1.0540246963500977,
+            "shap": -0.13400862386208032
+          },
+          {
+            "feature": "GSR_Level",
+            "value": 0.23600000143051147,
+            "shap": -0.13359561120630373
+          },
+          {
+            "feature": "MFCC_Mean",
+            "value": -30.60099983215332,
+            "shap": 0.08353599264059171
+          },
+          {
+            "feature": "idle_usage_ratio",
+            "value": 0.18736383318901062,
+            "shap": 0.07088945916613669
+          },
+          {
+            "feature": "Speech_Rate",
+            "value": 5.059999942779541,
+            "shap": 0.06982777355307486
+          },
+          {
+            "feature": "Heart_Rate_BPM",
+            "value": 61.0,
+            "shap": -0.061961152898671365
+          },
+          {
+            "feature": "Idle_Time_Min",
+            "value": 86.0,
+            "shap": 0.05543895159359314
+          },
+          {
+            "feature": "Facial_Emotion_Variance",
+            "value": 0.859000027179718,
+            "shap": 0.05320001082794943
+          },
+          {
+            "feature": "10 other features",
+            "value": null,
+            "shap": 0.052106715421906855
+          }
+        ],
+        "sum_contributions": 0.7134455583805661,
+        "output": -0.60951409924234,
+        "class_index": 1,
+        "class_name": "Mild_Stress"
+      }
+    },
+    {
+      "sample_index": 266,
+      "probabilities": [
+        0.26110576538536423,
+        0.38247181778778644,
+        0.2877494348142754,
+        0.06867298201257412
+      ],
+      "waterfall": {
+        "base_value": -1.3229596576229061,
+        "items": [
+          {
+            "feature": "idle_usage_ratio",
+            "value": 0.04909560829401016,
+            "shap": 0.12513325369108372
+          },
+          {
+            "feature": "GSR_Level",
+            "value": 3.174999952316284,
+            "shap": 0.09618251847197593
+          },
+          {
+            "feature": "Facial_Emotion_Variance",
+            "value": 0.7549999952316284,
+            "shap": 0.09262816487060929
+          },
+          {
+            "feature": "HRV_Index",
+            "value": 39.90999984741211,
+            "shap": 0.07871971806260593
+          },
+          {
+            "feature": "Typing_Speed_WPM",
+            "value": 42.0,
+            "shap": -0.047850052823605785
+          },
+          {
+            "feature": "Idle_Time_Min",
+            "value": 19.0,
+            "shap": 0.04384274823907827
+          },
+          {
+            "feature": "hrv_hr_ratio",
+            "value": 0.48084336519241333,
+            "shap": -0.028734648441741128
+          },
+          {
+            "feature": "MFCC_Mean",
+            "value": -16.948999404907227,
+            "shap": -0.025181837004161076
+          },
+          {
+            "feature": "Heart_Rate_BPM",
+            "value": 83.0,
+            "shap": -0.025172498982333643
+          },
+          {
+            "feature": "engagement_composite",
+            "value": 0.26727938652038574,
+            "shap": 0.02050010524617734
+          },
+          {
+            "feature": "physio_composite",
+            "value": -0.14557239413261414,
+            "shap": 0.020393162809158233
+          },
+          {
+            "feature": "Pitch_Mean",
+            "value": 255.0,
+            "shap": 0.020156878991863886
+          },
+          {
+            "feature": "10 other features",
+            "value": null,
+            "shap": 0.057457425344747716
+          }
+        ],
+        "sum_contributions": 0.4280749384754587,
+        "output": -0.8948847191474474,
+        "class_index": 1,
+        "class_name": "Mild_Stress"
+      }
+    },
+    {
+      "sample_index": 210,
+      "probabilities": [
+        0.332879759812879,
+        0.3350311980486653,
+        0.1951669835821661,
+        0.13692205855628967
+      ],
+      "waterfall": {
+        "base_value": -1.3229596576229061,
+        "items": [
+          {
+            "feature": "Typing_Speed_WPM",
+            "value": 31.0,
+            "shap": -0.08238807276911403
+          },
+          {
+            "feature": "Smile_Intensity",
+            "value": 0.38600000739097595,
+            "shap": 0.07954801125648435
+          },
+          {
+            "feature": "Pitch_Mean",
+            "value": 117.29000091552734,
+            "shap": 0.06632100577220025
+          },
+          {
+            "feature": "idle_usage_ratio",
+            "value": 0.1532033383846283,
+            "shap": 0.05521562075388747
+          },
+          {
+            "feature": "MFCC_Mean",
+            "value": -8.001999855041504,
+            "shap": -0.049574073078862434
+          },
+          {
+            "feature": "Skin_Temperature",
+            "value": 33.04999923706055,
+            "shap": 0.03933736660759578
+          },
+          {
+            "feature": "Social_Engagement",
+            "value": 1.0,
+            "shap": -0.037040881396555134
+          },
+          {
+            "feature": "engagement_composite",
+            "value": 0.2137686163187027,
+            "shap": 0.031380403152216615
+          },
+          {
+            "feature": "MFCC_Variance",
+            "value": 21.94300079345703,
+            "shap": -0.024304644298059747
+          },
+          {
+            "feature": "Daily_App_Usage_Min",
+            "value": 359.0,
+            "shap": 0.019894308928558608
+          },
+          {
+            "feature": "Heart_Rate_BPM",
+            "value": 95.0,
+            "shap": -0.019051115515074282
+          },
+          {
+            "feature": "Idle_Time_Min",
+            "value": 55.0,
+            "shap": 0.01883363575410929
+          },
+          {
+            "feature": "10 other features",
+            "value": null,
+            "shap": 0.00038780133911576206
+          }
+        ],
+        "sum_contributions": 0.09855936650650249,
+        "output": -1.2244002911164036,
+        "class_index": 1,
+        "class_name": "Mild_Stress"
+      }
+    },
+    {
+      "sample_index": 406,
+      "probabilities": [
+        0.21828286606496689,
+        0.5037061249344423,
+        0.22902944287164329,
+        0.048981566128947496
+      ],
+      "waterfall": {
+        "base_value": -1.3229596576229061,
+        "items": [
+          {
+            "feature": "hrv_hr_ratio",
+            "value": 1.680677890777588,
+            "shap": 0.17341509219524534
+          },
+          {
+            "feature": "physio_composite",
+            "value": -0.7927542924880981,
+            "shap": -0.14693738329813222
+          },
+          {
+            "feature": "HRV_Index",
+            "value": 99.16000366210938,
+            "shap": 0.122450297092043
+          },
+          {
+            "feature": "MFCC_Variance",
+            "value": 3.803999900817871,
+            "shap": 0.10137163856468251
+          },
+          {
+            "feature": "Pitch_Mean",
+            "value": 283.2900085449219,
+            "shap": 0.08417944263864985
+          },
+          {
+            "feature": "Head_Motion_Index",
+            "value": 0.7419999837875366,
+            "shap": -0.07067922497464872
+          },
+          {
+            "feature": "Speech_Rate",
+            "value": 4.960000038146973,
+            "shap": 0.05174846989698249
+          },
+          {
+            "feature": "idle_usage_ratio",
+            "value": 0.11898734420537949,
+            "shap": 0.04887979399031956
+          },
+          {
+            "feature": "Heart_Rate_BPM",
+            "value": 59.0,
+            "shap": -0.04636741649629528
+          },
+          {
+            "feature": "GSR_Level",
+            "value": 3.691999912261963,
+            "shap": 0.04039230276701296
+          },
+          {
+            "feature": "Skin_Temperature",
+            "value": 33.2599983215332,
+            "shap": 0.03485469471779777
+          },
+          {
+            "feature": "MFCC_Mean",
+            "value": -22.34600067138672,
+            "shap": 0.02919568990830025
+          },
+          {
+            "feature": "10 other features",
+            "value": null,
+            "shap": 0.05815174833246406
+          }
+        ],
+        "sum_contributions": 0.48065514533442155,
+        "output": -0.8423045122884846,
+        "class_index": 1,
+        "class_name": "Mild_Stress"
+      }
+    },
+    {
+      "sample_index": 240,
+      "probabilities": [
+        0.6552258907851678,
+        0.1462329387789826,
+        0.16737886882217407,
+        0.031162301613675364
+      ],
+      "waterfall": {
+        "base_value": -1.2288954721574321,
+        "items": [
+          {
+            "feature": "Idle_Time_Min",
+            "value": 171.0,
+            "shap": 0.142405451522781
+          },
+          {
+            "feature": "Facial_Emotion_Variance",
+            "value": 0.18199999630451202,
+            "shap": 0.1365882232895053
+          },
+          {
+            "feature": "hrv_hr_ratio",
+            "value": 0.18116503953933716,
+            "shap": 0.1363059216386751
+          },
+          {
+            "feature": "Skin_Temperature",
+            "value": 32.43000030517578,
+            "shap": 0.09725419956532332
+          },
+          {
+            "feature": "engagement_composite",
+            "value": -0.7993408441543579,
+            "shap": 0.08354769429805767
+          },
+          {
+            "feature": "Speech_Rate",
+            "value": 5.550000190734863,
+            "shap": 0.07860730443296877
+          },
+          {
+            "feature": "GSR_Level",
+            "value": 2.311000108718872,
+            "shap": -0.07637074478024714
+          },
+          {
+            "feature": "Daily_App_Usage_Min",
+            "value": 442.0,
+            "shap": 0.07065768977341917
+          },
+          {
+            "feature": "Heart_Rate_BPM",
+            "value": 103.0,
+            "shap": 0.06770463353259126
+          },
+          {
+            "feature": "HRV_Index",
+            "value": 18.65999984741211,
+            "shap": 0.05701151326642798
+          },
+          {
+            "feature": "MFCC_Variance",
+            "value": 28.538000106811523,
+            "shap": 0.05696606222739103
+          },
+          {
+            "feature": "physio_composite",
+            "value": 0.17078235745429993,
+            "shap": -0.05517022344709163
+          },
+          {
+            "feature": "10 other features",
+            "value": null,
+            "shap": 0.10046331941110065
+          }
+        ],
+        "sum_contributions": 0.8959710447309025,
+        "output": -0.3329244274265296,
+        "class_index": 0,
+        "class_name": "Healthy"
+      }
+    },
+    {
+      "sample_index": 40,
+      "probabilities": [
+        0.3200706524149532,
+        0.2680733448933025,
+        0.36076100455253857,
+        0.05109499813920574
+      ],
+      "waterfall": {
+        "base_value": -1.3943108676445906,
+        "items": [
+          {
+            "feature": "Pitch_Mean",
+            "value": 82.69000244140625,
+            "shap": 0.37419635178143207
+          },
+          {
+            "feature": "Speech_Rate",
+            "value": 4.090000152587891,
+            "shap": 0.12116517267251545
+          },
+          {
+            "feature": "MFCC_Variance",
+            "value": 1.2630000114440918,
+            "shap": 0.10576079489773636
+          },
+          {
+            "feature": "idle_usage_ratio",
+            "value": 0.15693430602550507,
+            "shap": -0.10536630271414783
+          },
+          {
+            "feature": "Smile_Intensity",
+            "value": 0.9959999918937683,
+            "shap": 0.06557179342434005
+          },
+          {
+            "feature": "Social_Engagement",
+            "value": 5.0,
+            "shap": -0.06543239330867333
+          },
+          {
+            "feature": "Session_Frequency",
+            "value": 15.0,
+            "shap": -0.06459536728453089
+          },
+          {
+            "feature": "Eye_Blink_Rate",
+            "value": 18.0,
+            "shap": -0.061059001624060256
+          },
+          {
+            "feature": "HRV_Index",
+            "value": 30.3799991607666,
+            "shap": 0.05565828690166935
+          },
+          {
+            "feature": "GSR_Level",
+            "value": 0.7879999876022339,
+            "shap": 0.05121494152704235
+          },
+          {
+            "feature": "engagement_composite",
+            "value": 1.1078987121582031,
+            "shap": -0.04031932629100502
+          },
+          {
+            "feature": "Head_Motion_Index",
+            "value": 0.5289999842643738,
+            "shap": 0.0377289990027475
+          },
+          {
+            "feature": "10 other features",
+            "value": null,
+            "shap": -0.04335496008894788
+          }
+        ],
+        "sum_contributions": 0.43116898889611793,
+        "output": -0.9631418787484727,
+        "class_index": 2,
+        "class_name": "Moderate_Stress"
+      }
+    },
+    {
+      "sample_index": 444,
+      "probabilities": [
+        0.2808874643189055,
+        0.24097364330728294,
+        0.3666940966016191,
+        0.1114447957721924
+      ],
+      "waterfall": {
+        "base_value": -1.3943108676445906,
+        "items": [
+          {
+            "feature": "Speech_Rate",
+            "value": 2.4100000858306885,
+            "shap": 0.1223367348136069
+          },
+          {
+            "feature": "HRV_Index",
+            "value": 53.189998626708984,
+            "shap": -0.09868728306931158
+          },
+          {
+            "feature": "Daily_App_Usage_Min",
+            "value": 389.0,
+            "shap": 0.07985528833625813
+          },
+          {
+            "feature": "idle_usage_ratio",
+            "value": 0.3727506399154663,
+            "shap": -0.0766934675542357
+          },
+          {
+            "feature": "Eye_Blink_Rate",
+            "value": 29.0,
+            "shap": 0.0729833748930193
+          },
+          {
+            "feature": "Smile_Intensity",
+            "value": 0.8610000014305115,
+            "shap": -0.04999062343615487
+          },
+          {
+            "feature": "Pitch_Mean",
+            "value": 173.3699951171875,
+            "shap": 0.04744378612174418
+          },
+          {
+            "feature": "MFCC_Variance",
+            "value": 12.824999809265137,
+            "shap": -0.03881175406161895
+          },
+          {
+            "feature": "Typing_Speed_WPM",
+            "value": 83.0,
+            "shap": 0.03328686044907056
+          },
+          {
+            "feature": "Head_Motion_Index",
+            "value": 0.7490000128746033,
+            "shap": 0.03280752803647716
+          },
+          {
+            "feature": "engagement_composite",
+            "value": -0.12020307034254074,
+            "shap": -0.032299598799519234
+          },
+          {
+            "feature": "GSR_Level",
+            "value": 3.052999973297119,
+            "shap": 0.02761989375894549
+          },
+          {
+            "feature": "10 other features",
+            "value": null,
+            "shap": -0.03404569392647203
+          }
+        ],
+        "sum_contributions": 0.08580504556180932,
+        "output": -1.3085058220827812,
+        "class_index": 2,
+        "class_name": "Moderate_Stress"
+      }
+    },
+    {
+      "sample_index": 295,
+      "probabilities": [
+        0.2978159002336461,
+        0.4061491057142509,
+        0.24275871148456454,
+        0.05327628256753836
+      ],
+      "waterfall": {
+        "base_value": -1.3229596576229061,
+        "items": [
+          {
+            "feature": "Skin_Temperature",
+            "value": 36.77000045776367,
+            "shap": 0.21190462079677216
+          },
+          {
+            "feature": "Facial_Emotion_Variance",
+            "value": 0.23899999260902405,
+            "shap": -0.1498726909766843
+          },
+          {
+            "feature": "physio_composite",
+            "value": 1.3067940473556519,
+            "shap": 0.0933131326978743
+          },
+          {
+            "feature": "GSR_Level",
+            "value": 4.949999809265137,
+            "shap": -0.08373310182977274
+          },
+          {
+            "feature": "Smile_Intensity",
+            "value": 0.3869999945163727,
+            "shap": 0.07170894906401244
+          },
+          {
+            "feature": "Eye_Blink_Rate",
+            "value": 11.0,
+            "shap": 0.06468837767184944
+          },
+          {
+            "feature": "Session_Frequency",
+            "value": 11.0,
+            "shap": 0.054678829019409354
+          },
+          {
+            "feature": "Pitch_Mean",
+            "value": 197.19000244140625,
+            "shap": -0.050034876464050006
+          },
+          {
+            "feature": "Head_Motion_Index",
+            "value": 0.7649999856948853,
+            "shap": -0.04953659035550739
+          },
+          {
+            "feature": "Typing_Speed_WPM",
+            "value": 49.0,
+            "shap": -0.041423893868618694
+          },
+          {
+            "feature": "MFCC_Variance",
+            "value": 22.983999252319336,
+            "shap": -0.03258157514806128
+          },
+          {
+            "feature": "hrv_hr_ratio",
+            "value": 0.3674561381340027,
+            "shap": -0.02419842165167241
+          },
+          {
+            "feature": "10 other features",
+            "value": null,
+            "shap": 0.04930921189562607
+          }
+        ],
+        "sum_contributions": 0.11422197085117693,
+        "output": -1.2087376867717292,
+        "class_index": 1,
+        "class_name": "Mild_Stress"
+      }
+    },
+    {
+      "sample_index": 285,
+      "probabilities": [
+        0.3435120295081935,
+        0.32919967181601123,
+        0.2906547286450268,
+        0.03663357003076849
+      ],
+      "waterfall": {
+        "base_value": -1.2288954721574321,
+        "items": [
+          {
+            "feature": "hrv_hr_ratio",
+            "value": 0.13938775658607483,
+            "shap": 0.20210524764438936
+          },
+          {
+            "feature": "physio_composite",
+            "value": 0.3713299632072449,
+            "shap": 0.07876646808129138
+          },
+          {
+            "feature": "Idle_Time_Min",
+            "value": 96.0,
+            "shap": -0.03848159324369875
+          },
+          {
+            "feature": "Typing_Speed_WPM",
+            "value": 50.0,
+            "shap": 0.03846563312732308
+          },
+          {
+            "feature": "Speech_Rate",
+            "value": 5.78000020980835,
+            "shap": -0.03760617799942157
+          },
+          {
+            "feature": "Facial_Emotion_Variance",
+            "value": 0.5009999871253967,
+            "shap": 0.035805597539747054
+          },
+          {
+            "feature": "MFCC_Variance",
+            "value": 13.638999938964844,
+            "shap": -0.035680051761629736
+          },
+          {
+            "feature": "idle_usage_ratio",
+            "value": 0.4383561611175537,
+            "shap": -0.03538682041667731
+          },
+          {
+            "feature": "MFCC_Mean",
+            "value": -43.643001556396484,
+            "shap": 0.03344105232104429
+          },
+          {
+            "feature": "engagement_composite",
+            "value": -0.30340006947517395,
+            "shap": 0.03254615547328729
+          },
+          {
+            "feature": "Daily_App_Usage_Min",
+            "value": 219.0,
+            "shap": -0.03230720354578448
+          },
+          {
+            "feature": "Eye_Blink_Rate",
+            "value": 27.0,
+            "shap": -0.026964433265463446
+          },
+          {
+            "feature": "10 other features",
+            "value": null,
+            "shap": -0.0668075430388794
+          }
+        ],
+        "sum_contributions": 0.14789633091552778,
+        "output": -1.0809991412419042,
+        "class_index": 0,
+        "class_name": "Healthy"
+      }
+    },
+    {
+      "sample_index": 448,
+      "probabilities": [
+        0.1846116230588281,
+        0.36080897772830073,
+        0.3414579424283105,
+        0.11312145678456074
+      ],
+      "waterfall": {
+        "base_value": -1.3229596576229061,
+        "items": [
+          {
+            "feature": "Daily_App_Usage_Min",
+            "value": 465.0,
+            "shap": 0.18585059966350317
+          },
+          {
+            "feature": "Skin_Temperature",
+            "value": 35.90999984741211,
+            "shap": -0.14348559016285556
+          },
+          {
+            "feature": "physio_composite",
+            "value": 0.2860233187675476,
+            "shap": 0.13262668165186473
+          },
+          {
+            "feature": "Speech_Rate",
+            "value": 5.369999885559082,
+            "shap": 0.13056007304005435
+          },
+          {
+            "feature": "MFCC_Mean",
+            "value": 44.11000061035156,
+            "shap": 0.07399127909869051
+          },
+          {
+            "feature": "MFCC_Variance",
+            "value": 14.972000122070312,
+            "shap": -0.06945288201279964
+          },
+          {
+            "feature": "Typing_Speed_WPM",
+            "value": 34.0,
+            "shap": -0.06303001001300966
+          },
+          {
+            "feature": "Idle_Time_Min",
+            "value": 141.0,
+            "shap": 0.062114911747186426
+          },
+          {
+            "feature": "Pitch_Mean",
+            "value": 160.0500030517578,
+            "shap": -0.053186343116498704
+          },
+          {
+            "feature": "GSR_Level",
+            "value": 1.7640000581741333,
+            "shap": 0.04983832145175429
+          },
+          {
+            "feature": "HRV_Index",
+            "value": 48.689998626708984,
+            "shap": -0.04542959781327341
+          },
+          {
+            "feature": "Sleep_Quality",
+            "value": 5.0,
+            "shap": 0.03201095998959577
+          },
+          {
+            "feature": "10 other features",
+            "value": null,
+            "shap": 0.005275365781068799
+          }
+        ],
+        "sum_contributions": 0.297683769305281,
+        "output": -1.0252758883176252,
+        "class_index": 1,
+        "class_name": "Mild_Stress"
+      }
+    },
+    {
+      "sample_index": 112,
+      "probabilities": [
+        0.3111713165989737,
+        0.3894083255222197,
+        0.2509366451560175,
+        0.04848371272278915
+      ],
+      "waterfall": {
+        "base_value": -1.3229596576229061,
+        "items": [
+          {
+            "feature": "Facial_Emotion_Variance",
+            "value": 0.6209999918937683,
+            "shap": 0.1494336592259566
+          },
+          {
+            "feature": "Typing_Speed_WPM",
+            "value": 55.0,
+            "shap": 0.12262858901781547
+          },
+          {
+            "feature": "idle_usage_ratio",
+            "value": 0.3447204828262329,
+            "shap": -0.0916659024334373
+          },
+          {
+            "feature": "Session_Frequency",
+            "value": 1.0,
+            "shap": 0.08769849136746048
+          },
+          {
+            "feature": "Skin_Temperature",
+            "value": 34.11000061035156,
+            "shap": 0.06440362554251777
+          },
+          {
+            "feature": "MFCC_Variance",
+            "value": 10.425000190734863,
+            "shap": 0.061887595887907786
+          },
+          {
+            "feature": "Head_Motion_Index",
+            "value": 0.9639999866485596,
+            "shap": 0.06024366310251208
+          },
+          {
+            "feature": "Daily_App_Usage_Min",
+            "value": 322.0,
+            "shap": -0.04897972600234685
+          },
+          {
+            "feature": "Smile_Intensity",
+            "value": 0.4009999930858612,
+            "shap": 0.041218238654019156
+          },
+          {
+            "feature": "HRV_Index",
+            "value": 59.619998931884766,
+            "shap": -0.035717032799136274
+          },
+          {
+            "feature": "Idle_Time_Min",
+            "value": 111.0,
+            "shap": 0.03398324561881691
+          },
+          {
+            "feature": "GSR_Level",
+            "value": 3.936000108718872,
+            "shap": -0.0312916004649988
+          },
+          {
+            "feature": "10 other features",
+            "value": null,
+            "shap": 0.0751782324315328
+          }
+        ],
+        "sum_contributions": 0.4890210791486199,
+        "output": -0.8339385784742862,
+        "class_index": 1,
+        "class_name": "Mild_Stress"
+      }
+    },
+    {
+      "sample_index": 568,
+      "probabilities": [
+        0.28460297597743867,
+        0.3483057292086065,
+        0.2707606491378573,
+        0.0963306456760976
+      ],
+      "waterfall": {
+        "base_value": -1.3229596576229061,
+        "items": [
+          {
+            "feature": "Speech_Rate",
+            "value": 2.25,
+            "shap": -0.187487277591522
+          },
+          {
+            "feature": "GSR_Level",
+            "value": 1.3530000448226929,
+            "shap": 0.1154197835301986
+          },
+          {
+            "feature": "Skin_Temperature",
+            "value": 33.47999954223633,
+            "shap": 0.06909439334339894
+          },
+          {
+            "feature": "Head_Motion_Index",
+            "value": 0.6639999747276306,
+            "shap": -0.06051699921224474
+          },
+          {
+            "feature": "Facial_Emotion_Variance",
+            "value": 0.5239999890327454,
+            "shap": 0.045774661153207226
+          },
+          {
+            "feature": "Sleep_Quality",
+            "value": 5.0,
+            "shap": 0.04477403917666867
+          },
+          {
+            "feature": "engagement_composite",
+            "value": 0.24348682165145874,
+            "shap": -0.03088298871197985
+          },
+          {
+            "feature": "Social_Engagement",
+            "value": 5.0,
+            "shap": 0.029882686976556966
+          },
+          {
+            "feature": "HRV_Index",
+            "value": 66.2699966430664,
+            "shap": -0.027552286117887237
+          },
+          {
+            "feature": "Typing_Speed_WPM",
+            "value": 73.0,
+            "shap": 0.021166178715356938
+          },
+          {
+            "feature": "hrv_hr_ratio",
+            "value": 0.9604347944259644,
+            "shap": 0.01685778201664821
+          },
+          {
+            "feature": "Idle_Time_Min",
+            "value": 90.0,
+            "shap": 0.015185589884382709
+          },
+          {
+            "feature": "10 other features",
+            "value": null,
+            "shap": -0.030231957886610088
+          }
+        ],
+        "sum_contributions": 0.021483605276174322,
+        "output": -1.301476052346732,
+        "class_index": 1,
+        "class_name": "Mild_Stress"
+      }
+    },
+    {
+      "sample_index": 323,
+      "probabilities": [
+        0.1623791316658974,
+        0.5451973057181561,
+        0.1844375349004108,
+        0.10798602771553564
+      ],
+      "waterfall": {
+        "base_value": -1.3229596576229061,
+        "items": [
+          {
+            "feature": "Facial_Emotion_Variance",
+            "value": 0.9300000071525574,
+            "shap": 0.15813724063776782
+          },
+          {
+            "feature": "Speech_Rate",
+            "value": 2.009999990463257,
+            "shap": 0.09556656923283886
+          },
+          {
+            "feature": "physio_composite",
+            "value": 0.48514798283576965,
+            "shap": -0.0761359908489008
+          },
+          {
+            "feature": "engagement_composite",
+            "value": 1.0325496196746826,
+            "shap": 0.07532339599746536
+          },
+          {
+            "feature": "Session_Frequency",
+            "value": 17.0,
+            "shap": -0.0748215367972594
+          },
+          {
+            "feature": "MFCC_Mean",
+            "value": 46.35900115966797,
+            "shap": 0.07375958681565557
+          },
+          {
+            "feature": "Social_Engagement",
+            "value": 5.0,
+            "shap": 0.07272606781274112
+          },
+          {
+            "feature": "Skin_Temperature",
+            "value": 34.45000076293945,
+            "shap": 0.0691919850056535
+          },
+          {
+            "feature": "MFCC_Variance",
+            "value": 24.452999114990234,
+            "shap": 0.06377856615085357
+          },
+          {
+            "feature": "GSR_Level",
+            "value": 4.699999809265137,
+            "shap": 0.05526186256270087
+          },
+          {
+            "feature": "Sleep_Quality",
+            "value": 5.0,
+            "shap": 0.04763251171629712
+          },
+          {
+            "feature": "Head_Motion_Index",
+            "value": 0.4790000021457672,
+            "shap": 0.03263810633714387
+          },
+          {
+            "feature": "10 other features",
+            "value": null,
+            "shap": 0.041090899571050415
+          }
+        ],
+        "sum_contributions": 0.6341492641940079,
+        "output": -0.6888103934288983,
+        "class_index": 1,
+        "class_name": "Mild_Stress"
+      }
+    },
+    {
+      "sample_index": 475,
+      "probabilities": [
+        0.31938477341544325,
+        0.24935919778747642,
+        0.35734117676416954,
+        0.0739148520329108
+      ],
+      "waterfall": {
+        "base_value": -1.3943108676445906,
+        "items": [
+          {
+            "feature": "Daily_App_Usage_Min",
+            "value": 435.0,
+            "shap": 0.1107426434047959
+          },
+          {
+            "feature": "physio_composite",
+            "value": 0.843061089515686,
+            "shap": 0.06331542661674514
+          },
+          {
+            "feature": "Typing_Speed_WPM",
+            "value": 53.0,
+            "shap": 0.06206810364724688
+          },
+          {
+            "feature": "Head_Motion_Index",
+            "value": 0.8690000176429749,
+            "shap": -0.05701751527498605
+          },
+          {
+            "feature": "Social_Engagement",
+            "value": 3.0,
+            "shap": 0.056927439440435636
+          },
+          {
+            "feature": "GSR_Level",
+            "value": 2.1670000553131104,
+            "shap": -0.05113876879581838
+          },
+          {
+            "feature": "Session_Frequency",
+            "value": 3.0,
+            "shap": 0.039118134667695884
+          },
+          {
+            "feature": "Pitch_Mean",
+            "value": 167.3300018310547,
+            "shap": 0.036701977677919814
+          },
+          {
+            "feature": "engagement_composite",
+            "value": -0.57527095079422,
+            "shap": -0.03288691388020102
+          },
+          {
+            "feature": "MFCC_Mean",
+            "value": -36.65999984741211,
+            "shap": -0.03271146313302458
+          },
+          {
+            "feature": "Skin_Temperature",
+            "value": 36.16999816894531,
+            "shap": 0.032641872214640495
+          },
+          {
+            "feature": "hrv_hr_ratio",
+            "value": 0.2714655101299286,
+            "shap": -0.02478601717542166
+          },
+          {
+            "feature": "10 other features",
+            "value": null,
+            "shap": -0.048128998164365645
+          }
+        ],
+        "sum_contributions": 0.1548459212456624,
+        "output": -1.2394649463989282,
+        "class_index": 2,
+        "class_name": "Moderate_Stress"
+      }
+    },
+    {
+      "sample_index": 97,
+      "probabilities": [
+        0.36555330358308136,
+        0.2568784917440748,
+        0.2801211174752362,
+        0.09744708719760782
+      ],
+      "waterfall": {
+        "base_value": -1.2288954721574321,
+        "items": [
+          {
+            "feature": "Eye_Blink_Rate",
+            "value": 10.0,
+            "shap": 0.16294203912616423
+          },
+          {
+            "feature": "idle_usage_ratio",
+            "value": 0.4384615421295166,
+            "shap": -0.10012666956615211
+          },
+          {
+            "feature": "hrv_hr_ratio",
+            "value": 0.6439999938011169,
+            "shap": -0.08317562525209383
+          },
+          {
+            "feature": "Pitch_Mean",
+            "value": 268.6600036621094,
+            "shap": 0.07517833282420368
+          },
+          {
+            "feature": "HRV_Index",
+            "value": 64.4000015258789,
+            "shap": -0.07089549182255564
+          },
+          {
+            "feature": "Typing_Speed_WPM",
+            "value": 32.0,
+            "shap": -0.06175778969026109
+          },
+          {
+            "feature": "Idle_Time_Min",
+            "value": 57.0,
+            "shap": -0.0458515677115896
+          },
+          {
+            "feature": "MFCC_Variance",
+            "value": 28.798999786376953,
+            "shap": 0.04404984788545434
+          },
+          {
+            "feature": "Sleep_Quality",
+            "value": 1.0,
+            "shap": 0.03633023156384774
+          },
+          {
+            "feature": "MFCC_Mean",
+            "value": 35.9640007019043,
+            "shap": 0.02875721173913698
+          },
+          {
+            "feature": "Facial_Emotion_Variance",
+            "value": 0.4189999997615814,
+            "shap": 0.026042470042480302
+          },
+          {
+            "feature": "Speech_Rate",
+            "value": 5.010000228881836,
+            "shap": 0.024577615155843623
+          },
+          {
+            "feature": "10 other features",
+            "value": null,
+            "shap": -0.030483575884672078
+          }
+        ],
+        "sum_contributions": 0.005587028409806502,
+        "output": -1.2233084437476256,
+        "class_index": 0,
+        "class_name": "Healthy"
+      }
+    },
+    {
+      "sample_index": 389,
+      "probabilities": [
+        0.3467442814599455,
+        0.1979317396036625,
+        0.40456721769636667,
+        0.0507567612400252
+      ],
+      "waterfall": {
+        "base_value": -1.3943108676445906,
+        "items": [
+          {
+            "feature": "Skin_Temperature",
+            "value": 32.040000915527344,
+            "shap": 0.3066785551257007
+          },
+          {
+            "feature": "Speech_Rate",
+            "value": 4.880000114440918,
+            "shap": -0.29841956378434703
+          },
+          {
+            "feature": "Head_Motion_Index",
+            "value": 0.009999999776482582,
+            "shap": 0.15400894118934394
+          },
+          {
+            "feature": "Smile_Intensity",
+            "value": 0.012000000104308128,
+            "shap": 0.11776535289763634
+          },
+          {
+            "feature": "HRV_Index",
+            "value": 16.549999237060547,
+            "shap": 0.10297199490752765
+          },
+          {
+            "feature": "Pitch_Mean",
+            "value": 270.29998779296875,
+            "shap": -0.09099617854076326
+          },
+          {
+            "feature": "hrv_hr_ratio",
+            "value": 0.1591346114873886,
+            "shap": -0.0716084696430427
+          },
+          {
+            "feature": "Idle_Time_Min",
+            "value": 111.0,
+            "shap": -0.06862729937505462
+          },
+          {
+            "feature": "MFCC_Variance",
+            "value": 16.33300018310547,
+            "shap": 0.05463343395747227
+          },
+          {
+            "feature": "Facial_Emotion_Variance",
+            "value": 0.3019999861717224,
+            "shap": 0.047574747648032906
+          },
+          {
+            "feature": "Social_Engagement",
+            "value": 4.0,
+            "shap": 0.0401907538171424
+          },
+          {
+            "feature": "MFCC_Mean",
+            "value": 29.099000930786133,
+            "shap": -0.03597520310467151
+          },
+          {
+            "feature": "10 other features",
+            "value": null,
+            "shap": 0.007661189475484334
+          }
+        ],
+        "sum_contributions": 0.26585825457046136,
+        "output": -1.1284526130741293,
+        "class_index": 2,
+        "class_name": "Moderate_Stress"
+      }
+    },
+    {
+      "sample_index": 519,
+      "probabilities": [
+        0.30044563814802266,
+        0.3737098424155529,
+        0.27247914729560696,
+        0.053365372140817546
+      ],
+      "waterfall": {
+        "base_value": -1.3229596576229061,
+        "items": [
+          {
+            "feature": "Idle_Time_Min",
+            "value": 178.0,
+            "shap": -0.4308336848036551
+          },
+          {
+            "feature": "MFCC_Mean",
+            "value": -48.03200149536133,
+            "shap": 0.2710497319517046
+          },
+          {
+            "feature": "Smile_Intensity",
+            "value": 0.03999999910593033,
+            "shap": 0.14949728432560438
+          },
+          {
+            "feature": "physio_composite",
+            "value": 0.3423389196395874,
+            "shap": 0.09693751947986677
+          },
+          {
+            "feature": "MFCC_Variance",
+            "value": 17.43400001525879,
+            "shap": -0.07258158150568506
+          },
+          {
+            "feature": "GSR_Level",
+            "value": 4.639999866485596,
+            "shap": -0.06590199969442698
+          },
+          {
+            "feature": "idle_usage_ratio",
+            "value": 0.6544117331504822,
+            "shap": -0.05857311229595099
+          },
+          {
+            "feature": "Speech_Rate",
+            "value": 4.150000095367432,
+            "shap": 0.057358300131176834
+          },
+          {
+            "feature": "Typing_Speed_WPM",
+            "value": 74.0,
+            "shap": 0.05328676524167618
+          },
+          {
+            "feature": "Daily_App_Usage_Min",
+            "value": 272.0,
+            "shap": -0.04524142647707661
+          },
+          {
+            "feature": "Facial_Emotion_Variance",
+            "value": 0.38499999046325684,
+            "shap": 0.04515745453124244
+          },
+          {
+            "feature": "Pitch_Mean",
+            "value": 93.80999755859375,
+            "shap": 0.03786844440799923
+          },
+          {
+            "feature": "10 other features",
+            "value": null,
+            "shap": 0.07460697421089431
+          }
+        ],
+        "sum_contributions": 0.11263066950337003,
+        "output": -1.210328988119536,
+        "class_index": 1,
+        "class_name": "Mild_Stress"
+      }
+    },
+    {
+      "sample_index": 534,
+      "probabilities": [
+        0.27346409089812995,
+        0.2991857637001193,
+        0.3944708922571777,
+        0.0328792531445731
+      ],
+      "waterfall": {
+        "base_value": -1.3943108676445906,
+        "items": [
+          {
+            "feature": "Eye_Blink_Rate",
+            "value": 10.0,
+            "shap": 0.09542003354559583
+          },
+          {
+            "feature": "Heart_Rate_BPM",
+            "value": 58.0,
+            "shap": 0.07221837028398713
+          },
+          {
+            "feature": "Smile_Intensity",
+            "value": 0.24500000476837158,
+            "shap": 0.06585129152292143
+          },
+          {
+            "feature": "physio_composite",
+            "value": -1.0862963199615479,
+            "shap": 0.06149643965523168
+          },
+          {
+            "feature": "MFCC_Variance",
+            "value": 17.152000427246094,
+            "shap": 0.05207182849357079
+          },
+          {
+            "feature": "Social_Engagement",
+            "value": 3.0,
+            "shap": 0.05104879237727839
+          },
+          {
+            "feature": "hrv_hr_ratio",
+            "value": 1.2901723384857178,
+            "shap": -0.04444482717291751
+          },
+          {
+            "feature": "MFCC_Mean",
+            "value": -18.70800018310547,
+            "shap": 0.039297714759845497
+          },
+          {
+            "feature": "Speech_Rate",
+            "value": 4.460000038146973,
+            "shap": 0.03422549414529921
+          },
+          {
+            "feature": "idle_usage_ratio",
+            "value": 0.1972476989030838,
+            "shap": -0.032419865596320825
+          },
+          {
+            "feature": "GSR_Level",
+            "value": 0.3330000042915344,
+            "shap": -0.03119433242863476
+          },
+          {
+            "feature": "Facial_Emotion_Variance",
+            "value": 0.7210000157356262,
+            "shap": -0.02078033942589736
+          },
+          {
+            "feature": "10 other features",
+            "value": null,
+            "shap": 0.04429239932541483
+          }
+        ],
+        "sum_contributions": 0.3870829994853743,
+        "output": -1.0072278681592164,
+        "class_index": 2,
+        "class_name": "Moderate_Stress"
+      }
+    },
+    {
+      "sample_index": 243,
+      "probabilities": [
+        0.34721463599766683,
+        0.35244254871997954,
+        0.19639500707487786,
+        0.10394780820747576
+      ],
+      "waterfall": {
+        "base_value": -1.3229596576229061,
+        "items": [
+          {
+            "feature": "Speech_Rate",
+            "value": 5.340000152587891,
+            "shap": 0.14078136105478284
+          },
+          {
+            "feature": "Pitch_Mean",
+            "value": 97.0199966430664,
+            "shap": 0.13050729967461963
+          },
+          {
+            "feature": "MFCC_Mean",
+            "value": -47.23500061035156,
+            "shap": 0.11252942753563448
+          },
+          {
+            "feature": "Skin_Temperature",
+            "value": 36.33000183105469,
+            "shap": -0.07004399071410354
+          },
+          {
+            "feature": "Head_Motion_Index",
+            "value": 0.9020000100135803,
+            "shap": -0.06566840041768668
+          },
+          {
+            "feature": "Typing_Speed_WPM",
+            "value": 31.0,
+            "shap": -0.061967315745356355
+          },
+          {
+            "feature": "MFCC_Variance",
+            "value": 13.093000411987305,
+            "shap": -0.05691300169120323
+          },
+          {
+            "feature": "Idle_Time_Min",
+            "value": 38.0,
+            "shap": 0.04462493878480586
+          },
+          {
+            "feature": "Sleep_Quality",
+            "value": 5.0,
+            "shap": 0.039208944671178525
+          },
+          {
+            "feature": "GSR_Level",
+            "value": 0.7289999723434448,
+            "shap": -0.038961355828525154
+          },
+          {
+            "feature": "Heart_Rate_BPM",
+            "value": 90.0,
+            "shap": 0.034751388370983016
+          },
+          {
+            "feature": "Session_Frequency",
+            "value": 19.0,
+            "shap": 0.028438693754602676
+          },
+          {
+            "feature": "10 other features",
+            "value": null,
+            "shap": -0.03484021129659774
+          }
+        ],
+        "sum_contributions": 0.20244777815313428,
+        "output": -1.120511879469772,
+        "class_index": 1,
+        "class_name": "Mild_Stress"
+      }
+    },
+    {
+      "sample_index": 53,
+      "probabilities": [
+        0.2633282554323178,
+        0.282639467586098,
+        0.41851865735770677,
+        0.03551361962387737
+      ],
+      "waterfall": {
+        "base_value": -1.3943108676445906,
+        "items": [
+          {
+            "feature": "Speech_Rate",
+            "value": 2.4600000381469727,
+            "shap": 0.14226367947572752
+          },
+          {
+            "feature": "Head_Motion_Index",
+            "value": 0.0020000000949949026,
+            "shap": 0.09509065187459519
+          },
+          {
+            "feature": "engagement_composite",
+            "value": -1.126136064529419,
+            "shap": 0.09211750064968682
+          },
+          {
+            "feature": "Smile_Intensity",
+            "value": 0.21899999678134918,
+            "shap": 0.08490058984639269
+          },
+          {
+            "feature": "GSR_Level",
+            "value": 3.7760000228881836,
+            "shap": 0.07552086081603374
+          },
+          {
+            "feature": "Heart_Rate_BPM",
+            "value": 71.0,
+            "shap": 0.060974436554890564
+          },
+          {
+            "feature": "Facial_Emotion_Variance",
+            "value": 0.984000027179718,
+            "shap": 0.05266251488568246
+          },
+          {
+            "feature": "Daily_App_Usage_Min",
+            "value": 391.0,
+            "shap": 0.051772002723792815
+          },
+          {
+            "feature": "hrv_hr_ratio",
+            "value": 0.9543662071228027,
+            "shap": -0.05112598496258967
+          },
+          {
+            "feature": "Eye_Blink_Rate",
+            "value": 29.0,
+            "shap": 0.04956604768725243
+          },
+          {
+            "feature": "Social_Engagement",
+            "value": 1.0,
+            "shap": -0.04881641059734389
+          },
+          {
+            "feature": "idle_usage_ratio",
+            "value": 0.3734015226364136,
+            "shap": -0.04404979848380512
+          },
+          {
+            "feature": "10 other features",
+            "value": null,
+            "shap": 0.06458943132343048
+          }
+        ],
+        "sum_contributions": 0.6254655217937461,
+        "output": -0.7688453458508444,
+        "class_index": 2,
+        "class_name": "Moderate_Stress"
+      }
+    },
+    {
+      "sample_index": 477,
+      "probabilities": [
+        0.2895592468314698,
+        0.33853297016192296,
+        0.1776522471871567,
+        0.19425553581945057
+      ],
+      "waterfall": {
+        "base_value": -1.3229596576229061,
+        "items": [
+          {
+            "feature": "Skin_Temperature",
+            "value": 32.25,
+            "shap": -0.15861706878415144
+          },
+          {
+            "feature": "Speech_Rate",
+            "value": 5.309999942779541,
+            "shap": 0.12095037292892652
+          },
+          {
+            "feature": "physio_composite",
+            "value": -0.4054878056049347,
+            "shap": 0.11079749187304638
+          },
+          {
+            "feature": "MFCC_Mean",
+            "value": 42.125999450683594,
+            "shap": 0.07890639368162759
+          },
+          {
+            "feature": "Eye_Blink_Rate",
+            "value": 23.0,
+            "shap": -0.036835504994063815
+          },
+          {
+            "feature": "Head_Motion_Index",
+            "value": 0.29100000858306885,
+            "shap": -0.036547941102832826
+          },
+          {
+            "feature": "engagement_composite",
+            "value": 1.0199350118637085,
+            "shap": 0.03574971387519496
+          },
+          {
+            "feature": "idle_usage_ratio",
+            "value": 0.1582491546869278,
+            "shap": -0.03513558931105614
+          },
+          {
+            "feature": "Typing_Speed_WPM",
+            "value": 85.0,
+            "shap": 0.03228160391648229
+          },
+          {
+            "feature": "Social_Engagement",
+            "value": 5.0,
+            "shap": 0.031942902434333655
+          },
+          {
+            "feature": "Smile_Intensity",
+            "value": 0.8880000114440918,
+            "shap": -0.03187160713952108
+          },
+          {
+            "feature": "HRV_Index",
+            "value": 49.060001373291016,
+            "shap": -0.02724383737932953
+          },
+          {
+            "feature": "10 other features",
+            "value": null,
+            "shap": -0.09216054935312402
+          }
+        ],
+        "sum_contributions": -0.007783619354467475,
+        "output": -1.3307432769773735,
+        "class_index": 1,
+        "class_name": "Mild_Stress"
+      }
+    },
+    {
+      "sample_index": 531,
+      "probabilities": [
+        0.2710562715225823,
+        0.26116297374904773,
+        0.4254409395405617,
+        0.042339815187808334
+      ],
+      "waterfall": {
+        "base_value": -1.3943108676445906,
+        "items": [
+          {
+            "feature": "Head_Motion_Index",
+            "value": 0.04699999839067459,
+            "shap": 0.1493395525376843
+          },
+          {
+            "feature": "Speech_Rate",
+            "value": 3.4700000286102295,
+            "shap": 0.11309545619921087
+          },
+          {
+            "feature": "HRV_Index",
+            "value": 93.88999938964844,
+            "shap": 0.07247135609274638
+          },
+          {
+            "feature": "Pitch_Mean",
+            "value": 146.08999633789062,
+            "shap": -0.07115547208476761
+          },
+          {
+            "feature": "MFCC_Mean",
+            "value": -6.810999870300293,
+            "shap": 0.0694698579940227
+          },
+          {
+            "feature": "physio_composite",
+            "value": 0.0017851543379947543,
+            "shap": 0.06658408416621332
+          },
+          {
+            "feature": "Eye_Blink_Rate",
+            "value": 11.0,
+            "shap": 0.05921125510711644
+          },
+          {
+            "feature": "GSR_Level",
+            "value": 2.611999988555908,
+            "shap": 0.05607030070654244
+          },
+          {
+            "feature": "Social_Engagement",
+            "value": 3.0,
+            "shap": 0.051898732856983355
+          },
+          {
+            "feature": "Session_Frequency",
+            "value": 4.0,
+            "shap": 0.03970345772313719
+          },
+          {
+            "feature": "Smile_Intensity",
+            "value": 0.2939999997615814,
+            "shap": 0.03158673483032057
+          },
+          {
+            "feature": "MFCC_Variance",
+            "value": 13.574000358581543,
+            "shap": -0.03143673076648071
+          },
+          {
+            "feature": "10 other features",
+            "value": null,
+            "shap": -0.03011447038490747
+          }
+        ],
+        "sum_contributions": 0.5767241149778217,
+        "output": -0.8175867526667688,
+        "class_index": 2,
+        "class_name": "Moderate_Stress"
+      }
+    },
+    {
+      "sample_index": 372,
+      "probabilities": [
+        0.3971464019790625,
+        0.32917122819520933,
+        0.24860192692142377,
+        0.025080442904304456
+      ],
+      "waterfall": {
+        "base_value": -1.2288954721574321,
+        "items": [
+          {
+            "feature": "Head_Motion_Index",
+            "value": 0.9290000200271606,
+            "shap": 0.10139969403617843
+          },
+          {
+            "feature": "Idle_Time_Min",
+            "value": 152.0,
+            "shap": 0.08284097424292747
+          },
+          {
+            "feature": "HRV_Index",
+            "value": 72.12000274658203,
+            "shap": 0.061115408066036755
+          },
+          {
+            "feature": "Pitch_Mean",
+            "value": 230.6699981689453,
+            "shap": 0.055628658416232206
+          },
+          {
+            "feature": "physio_composite",
+            "value": -0.2545146048069,
+            "shap": 0.05513329266436606
+          },
+          {
+            "feature": "MFCC_Mean",
+            "value": 36.30799865722656,
+            "shap": 0.0485915570602452
+          },
+          {
+            "feature": "Eye_Blink_Rate",
+            "value": 31.0,
+            "shap": 0.04422847871027347
+          },
+          {
+            "feature": "Typing_Speed_WPM",
+            "value": 55.0,
+            "shap": 0.04123535140554257
+          },
+          {
+            "feature": "Speech_Rate",
+            "value": 2.4600000381469727,
+            "shap": -0.03346221609960158
+          },
+          {
+            "feature": "hrv_hr_ratio",
+            "value": 0.9616000056266785,
+            "shap": 0.0325778027733872
+          },
+          {
+            "feature": "Smile_Intensity",
+            "value": 0.08500000089406967,
+            "shap": 0.027892881322078292
+          },
+          {
+            "feature": "Facial_Emotion_Variance",
+            "value": 0.8059999942779541,
+            "shap": 0.0269753421083387
+          },
+          {
+            "feature": "10 other features",
+            "value": null,
+            "shap": 0.02108459147549736
+          }
+        ],
+        "sum_contributions": 0.565241816181502,
+        "output": -0.6636536559759301,
+        "class_index": 0,
+        "class_name": "Healthy"
+      }
+    },
+    {
+      "sample_index": 361,
+      "probabilities": [
+        0.3929962895599005,
+        0.33732510142320743,
+        0.22726022298165685,
+        0.042418386035235206
+      ],
+      "waterfall": {
+        "base_value": -1.2288954721574321,
+        "items": [
+          {
+            "feature": "Eye_Blink_Rate",
+            "value": 13.0,
+            "shap": 0.18471119420461019
+          },
+          {
+            "feature": "Daily_App_Usage_Min",
+            "value": 476.0,
+            "shap": -0.17204321191333685
+          },
+          {
+            "feature": "Typing_Speed_WPM",
+            "value": 68.0,
+            "shap": 0.08168391234425768
+          },
+          {
+            "feature": "hrv_hr_ratio",
+            "value": 0.8248304724693298,
+            "shap": -0.08135296293253629
+          },
+          {
+            "feature": "Pitch_Mean",
+            "value": 112.5,
+            "shap": -0.07782111588304459
+          },
+          {
+            "feature": "HRV_Index",
+            "value": 97.33000183105469,
+            "shap": -0.0754295659016373
+          },
+          {
+            "feature": "Heart_Rate_BPM",
+            "value": 118.0,
+            "shap": 0.06808231655264761
+          },
+          {
+            "feature": "Skin_Temperature",
+            "value": 36.529998779296875,
+            "shap": 0.055980148518770076
+          },
+          {
+            "feature": "engagement_composite",
+            "value": 0.360256552696228,
+            "shap": 0.03719506951258814
+          },
+          {
+            "feature": "Idle_Time_Min",
+            "value": 59.0,
+            "shap": -0.035379305826091695
+          },
+          {
+            "feature": "MFCC_Mean",
+            "value": 24.04800033569336,
+            "shap": 0.03303540998677122
+          },
+          {
+            "feature": "Head_Motion_Index",
+            "value": 0.597000002861023,
+            "shap": -0.03097812067010724
+          },
+          {
+            "feature": "10 other features",
+            "value": null,
+            "shap": -0.012594039834720752
+          }
+        ],
+        "sum_contributions": -0.024910271841829805,
+        "output": -1.2538057439992618,
+        "class_index": 0,
+        "class_name": "Healthy"
+      }
+    },
+    {
+      "sample_index": 414,
+      "probabilities": [
+        0.4064085449808041,
+        0.3439626646884138,
+        0.19100266692358941,
+        0.05862612340719256
+      ],
+      "waterfall": {
+        "base_value": -1.2288954721574321,
+        "items": [
+          {
+            "feature": "Pitch_Mean",
+            "value": 217.27000427246094,
+            "shap": 0.10926791614626744
+          },
+          {
+            "feature": "HRV_Index",
+            "value": 71.76000213623047,
+            "shap": 0.07589621157871393
+          },
+          {
+            "feature": "Facial_Emotion_Variance",
+            "value": 0.5490000247955322,
+            "shap": 0.05992962252657077
+          },
+          {
+            "feature": "hrv_hr_ratio",
+            "value": 0.7397937774658203,
+            "shap": -0.05672329635536318
+          },
+          {
+            "feature": "Eye_Blink_Rate",
+            "value": 20.0,
+            "shap": -0.05526354529716604
+          },
+          {
+            "feature": "Daily_App_Usage_Min",
+            "value": 369.0,
+            "shap": 0.05087612322746028
+          },
+          {
+            "feature": "GSR_Level",
+            "value": 2.184000015258789,
+            "shap": -0.04923168071658221
+          },
+          {
+            "feature": "Heart_Rate_BPM",
+            "value": 97.0,
+            "shap": 0.04646425701828092
+          },
+          {
+            "feature": "Session_Frequency",
+            "value": 17.0,
+            "shap": -0.03234130534800252
+          },
+          {
+            "feature": "MFCC_Variance",
+            "value": 12.414999961853027,
+            "shap": -0.030937342417441595
+          },
+          {
+            "feature": "physio_composite",
+            "value": 0.272214412689209,
+            "shap": 0.0236748718771538
+          },
+          {
+            "feature": "Sleep_Quality",
+            "value": 4.0,
+            "shap": 0.023308077988000876
+          },
+          {
+            "feature": "10 other features",
+            "value": null,
+            "shap": -0.02109243721217908
+          }
+        ],
+        "sum_contributions": 0.1438274730157134,
+        "output": -1.0850679991417187,
+        "class_index": 0,
+        "class_name": "Healthy"
+      }
+    },
+    {
+      "sample_index": 261,
+      "probabilities": [
+        0.4432589210140813,
+        0.19460443776488656,
+        0.2876739543658624,
+        0.07446268685516978
+      ],
+      "waterfall": {
+        "base_value": -1.2288954721574321,
+        "items": [
+          {
+            "feature": "MFCC_Variance",
+            "value": 2.5250000953674316,
+            "shap": 0.2608872602547498
+          },
+          {
+            "feature": "idle_usage_ratio",
+            "value": 3.470588207244873,
+            "shap": -0.13060297567192825
+          },
+          {
+            "feature": "HRV_Index",
+            "value": 73.97000122070312,
+            "shap": 0.09598802604580348
+          },
+          {
+            "feature": "Skin_Temperature",
+            "value": 36.459999084472656,
+            "shap": 0.07946252490106835
+          },
+          {
+            "feature": "Typing_Speed_WPM",
+            "value": 30.0,
+            "shap": -0.05385415741058748
+          },
+          {
+            "feature": "Idle_Time_Min",
+            "value": 177.0,
+            "shap": 0.040596181314007246
+          },
+          {
+            "feature": "Speech_Rate",
+            "value": 4.010000228881836,
+            "shap": -0.040220514298147415
+          },
+          {
+            "feature": "Facial_Emotion_Variance",
+            "value": 0.6629999876022339,
+            "shap": 0.03966452234097619
+          },
+          {
+            "feature": "physio_composite",
+            "value": -0.3217313289642334,
+            "shap": 0.03280258318863535
+          },
+          {
+            "feature": "Eye_Blink_Rate",
+            "value": 22.0,
+            "shap": -0.029897797475951945
+          },
+          {
+            "feature": "Heart_Rate_BPM",
+            "value": 69.0,
+            "shap": -0.0258298631927736
+          },
+          {
+            "feature": "Daily_App_Usage_Min",
+            "value": 51.0,
+            "shap": -0.02449436229065995
+          },
+          {
+            "feature": "10 other features",
+            "value": null,
+            "shap": -0.060038192520539685
+          }
+        ],
+        "sum_contributions": 0.18446323518465207,
+        "output": -1.04443223697278,
+        "class_index": 0,
+        "class_name": "Healthy"
+      }
+    },
+    {
+      "sample_index": 548,
+      "probabilities": [
+        0.24692335928143602,
+        0.12182569530817966,
+        0.5268273136847509,
+        0.10442363172563347
+      ],
+      "waterfall": {
+        "base_value": -1.3943108676445906,
+        "items": [
+          {
+            "feature": "Facial_Emotion_Variance",
+            "value": 0.10899999737739563,
+            "shap": 0.2749866104564211
+          },
+          {
+            "feature": "GSR_Level",
+            "value": 0.5600000023841858,
+            "shap": 0.1441426086840281
+          },
+          {
+            "feature": "Eye_Blink_Rate",
+            "value": 29.0,
+            "shap": 0.13969064464152436
+          },
+          {
+            "feature": "Speech_Rate",
+            "value": 2.5199999809265137,
+            "shap": 0.09014867448620228
+          },
+          {
+            "feature": "Pitch_Mean",
+            "value": 146.0500030517578,
+            "shap": -0.08233330844646491
+          },
+          {
+            "feature": "engagement_composite",
+            "value": -1.0367820262908936,
+            "shap": 0.08017964549179012
+          },
+          {
+            "feature": "Typing_Speed_WPM",
+            "value": 35.0,
+            "shap": 0.06692170555416212
+          },
+          {
+            "feature": "Social_Engagement",
+            "value": 1.0,
+            "shap": -0.06173227620021186
+          },
+          {
+            "feature": "Smile_Intensity",
+            "value": 0.41100001335144043,
+            "shap": -0.05642433659332697
+          },
+          {
+            "feature": "Idle_Time_Min",
+            "value": 179.0,
+            "shap": 0.05147413129222608
+          },
+          {
+            "feature": "MFCC_Variance",
+            "value": 18.177000045776367,
+            "shap": 0.04806618728873241
+          },
+          {
+            "feature": "hrv_hr_ratio",
+            "value": 0.9458695650100708,
+            "shap": -0.04095620984353025
+          },
+          {
+            "feature": "10 other features",
+            "value": null,
+            "shap": -0.014909322208137201
+          }
+        ],
+        "sum_contributions": 0.6392547546034154,
+        "output": -0.7550561130411751,
+        "class_index": 2,
+        "class_name": "Moderate_Stress"
+      }
+    },
+    {
+      "sample_index": 405,
+      "probabilities": [
+        0.5249258914890506,
+        0.20677665762743971,
+        0.23988154745118712,
+        0.0284159034323227
+      ],
+      "waterfall": {
+        "base_value": -1.2288954721574321,
+        "items": [
+          {
+            "feature": "Facial_Emotion_Variance",
+            "value": 0.9459999799728394,
+            "shap": 0.1454860435347596
+          },
+          {
+            "feature": "HRV_Index",
+            "value": 89.38999938964844,
+            "shap": 0.1418939418125436
+          },
+          {
+            "feature": "Skin_Temperature",
+            "value": 36.880001068115234,
+            "shap": 0.11468961836448399
+          },
+          {
+            "feature": "Idle_Time_Min",
+            "value": 20.0,
+            "shap": -0.09605967930733099
+          },
+          {
+            "feature": "MFCC_Mean",
+            "value": 31.357999801635742,
+            "shap": 0.07331145286040017
+          },
+          {
+            "feature": "Speech_Rate",
+            "value": 2.5199999809265137,
+            "shap": -0.07324017252809442
+          },
+          {
+            "feature": "Head_Motion_Index",
+            "value": 0.9200000166893005,
+            "shap": 0.05634320767513805
+          },
+          {
+            "feature": "MFCC_Variance",
+            "value": 13.37399959564209,
+            "shap": -0.05497609994897064
+          },
+          {
+            "feature": "Session_Frequency",
+            "value": 3.0,
+            "shap": 0.05234737221042243
+          },
+          {
+            "feature": "Pitch_Mean",
+            "value": 153.16000366210938,
+            "shap": -0.05054493889141082
+          },
+          {
+            "feature": "Eye_Blink_Rate",
+            "value": 19.0,
+            "shap": -0.05022390690080457
+          },
+          {
+            "feature": "GSR_Level",
+            "value": 2.503000020980835,
+            "shap": -0.0438250953164695
+          },
+          {
+            "feature": "10 other features",
+            "value": null,
+            "shap": 0.026299999980926168
+          }
+        ],
+        "sum_contributions": 0.24150174354559312,
+        "output": -0.987393728611839,
+        "class_index": 0,
+        "class_name": "Healthy"
+      }
+    },
+    {
+      "sample_index": 37,
+      "probabilities": [
+        0.45241658822939446,
+        0.2158389610045869,
+        0.2958178826256556,
+        0.03592656814036299
+      ],
+      "waterfall": {
+        "base_value": -1.2288954721574321,
+        "items": [
+          {
+            "feature": "Heart_Rate_BPM",
+            "value": 119.0,
+            "shap": 0.2098118403175248
+          },
+          {
+            "feature": "Facial_Emotion_Variance",
+            "value": 0.9520000219345093,
+            "shap": 0.1620633372790179
+          },
+          {
+            "feature": "Eye_Blink_Rate",
+            "value": 11.0,
+            "shap": 0.13396925733701284
+          },
+          {
+            "feature": "Pitch_Mean",
+            "value": 209.66000366210938,
+            "shap": 0.13023653477742675
+          },
+          {
+            "feature": "MFCC_Variance",
+            "value": 29.48900032043457,
+            "shap": 0.08474127121029418
+          },
+          {
+            "feature": "Idle_Time_Min",
+            "value": 23.0,
+            "shap": -0.07914784497911317
+          },
+          {
+            "feature": "HRV_Index",
+            "value": 46.720001220703125,
+            "shap": -0.06084517720125751
+          },
+          {
+            "feature": "engagement_composite",
+            "value": 0.39056193828582764,
+            "shap": 0.046877018254947896
+          },
+          {
+            "feature": "MFCC_Mean",
+            "value": -44.83599853515625,
+            "shap": -0.03333495436590631
+          },
+          {
+            "feature": "GSR_Level",
+            "value": 1.2669999599456787,
+            "shap": 0.03306616783141889
+          },
+          {
+            "feature": "Daily_App_Usage_Min",
+            "value": 132.0,
+            "shap": -0.027901696330998198
+          },
+          {
+            "feature": "Smile_Intensity",
+            "value": 0.3050000071525574,
+            "shap": 0.02708785097500576
+          },
+          {
+            "feature": "10 other features",
+            "value": null,
+            "shap": 0.005230219379907999
+          }
+        ],
+        "sum_contributions": 0.6318538244852818,
+        "output": -0.5970416476721503,
+        "class_index": 0,
+        "class_name": "Healthy"
+      }
+    },
+    {
+      "sample_index": 429,
+      "probabilities": [
+        0.305917317772799,
+        0.14987122607712267,
+        0.19321330366373293,
+        0.3509981524863454
+      ],
+      "waterfall": {
+        "base_value": -3.0652188321869382,
+        "items": [
+          {
+            "feature": "Smile_Intensity",
+            "value": 0.6579999923706055,
+            "shap": 0.31368857117225923
+          },
+          {
+            "feature": "Skin_Temperature",
+            "value": 32.20000076293945,
+            "shap": 0.3049898751114953
+          },
+          {
+            "feature": "Heart_Rate_BPM",
+            "value": 119.0,
+            "shap": 0.2909305952575123
+          },
+          {
+            "feature": "HRV_Index",
+            "value": 62.84000015258789,
+            "shap": 0.2053629631240464
+          },
+          {
+            "feature": "MFCC_Variance",
+            "value": 14.385000228881836,
+            "shap": 0.1677629004312826
+          },
+          {
+            "feature": "hrv_hr_ratio",
+            "value": 0.5280672311782837,
+            "shap": 0.15199282436606076
+          },
+          {
+            "feature": "Facial_Emotion_Variance",
+            "value": 0.1599999964237213,
+            "shap": 0.13435674333351125
+          },
+          {
+            "feature": "engagement_composite",
+            "value": -0.030872249975800514,
+            "shap": -0.0937689254524442
+          },
+          {
+            "feature": "idle_usage_ratio",
+            "value": 0.957446813583374,
+            "shap": -0.06453386246766346
+          },
+          {
+            "feature": "Head_Motion_Index",
+            "value": 0.6299999952316284,
+            "shap": 0.061214100776738806
+          },
+          {
+            "feature": "MFCC_Mean",
+            "value": 6.750999927520752,
+            "shap": 0.06056596152013459
+          },
+          {
+            "feature": "Eye_Blink_Rate",
+            "value": 25.0,
+            "shap": 0.05531033131503406
+          },
+          {
+            "feature": "10 other features",
+            "value": null,
+            "shap": 0.07051441877265316
+          }
+        ],
+        "sum_contributions": 1.6583864972606208,
+        "output": -1.4068323349263174,
+        "class_index": 3,
+        "class_name": "Severe_Stress"
+      }
+    },
+    {
+      "sample_index": 257,
+      "probabilities": [
+        0.41046680932917656,
+        0.2681719821197489,
+        0.2956052217408958,
+        0.0257559868101787
+      ],
+      "waterfall": {
+        "base_value": -1.2288954721574321,
+        "items": [
+          {
+            "feature": "hrv_hr_ratio",
+            "value": 0.17262135446071625,
+            "shap": 0.2087503258836105
+          },
+          {
+            "feature": "HRV_Index",
+            "value": 17.780000686645508,
+            "shap": 0.13485857874903318
+          },
+          {
+            "feature": "Eye_Blink_Rate",
+            "value": 11.0,
+            "shap": 0.10061420628098323
+          },
+          {
+            "feature": "Facial_Emotion_Variance",
+            "value": 0.22100000083446503,
+            "shap": 0.05781090810607382
+          },
+          {
+            "feature": "Skin_Temperature",
+            "value": 35.790000915527344,
+            "shap": -0.0518926012211526
+          },
+          {
+            "feature": "Smile_Intensity",
+            "value": 0.47600001096725464,
+            "shap": 0.038939082830005155
+          },
+          {
+            "feature": "Typing_Speed_WPM",
+            "value": 20.0,
+            "shap": 0.03853016654104518
+          },
+          {
+            "feature": "MFCC_Mean",
+            "value": 21.530000686645508,
+            "shap": -0.03553642789419525
+          },
+          {
+            "feature": "Pitch_Mean",
+            "value": 121.18000030517578,
+            "shap": -0.03464494163028973
+          },
+          {
+            "feature": "MFCC_Variance",
+            "value": 15.355999946594238,
+            "shap": -0.033615505149750945
+          },
+          {
+            "feature": "Daily_App_Usage_Min",
+            "value": 172.0,
+            "shap": 0.026489875350343726
+          },
+          {
+            "feature": "Idle_Time_Min",
+            "value": 116.0,
+            "shap": -0.023850804498089503
+          },
+          {
+            "feature": "10 other features",
+            "value": null,
+            "shap": 0.021021696190681314
+          }
+        ],
+        "sum_contributions": 0.44747455953829807,
+        "output": -0.781420912619134,
+        "class_index": 0,
+        "class_name": "Healthy"
+      }
+    },
+    {
+      "sample_index": 503,
+      "probabilities": [
+        0.35142702797268827,
+        0.3432278139431244,
+        0.24498099317381142,
+        0.06036416491037589
+      ],
+      "waterfall": {
+        "base_value": -1.2288954721574321,
+        "items": [
+          {
+            "feature": "Eye_Blink_Rate",
+            "value": 13.0,
+            "shap": 0.2230650703460107
+          },
+          {
+            "feature": "Pitch_Mean",
+            "value": 207.4199981689453,
+            "shap": 0.08701679281095426
+          },
+          {
+            "feature": "Facial_Emotion_Variance",
+            "value": 0.5519999861717224,
+            "shap": 0.07386519598966565
+          },
+          {
+            "feature": "Idle_Time_Min",
+            "value": 9.0,
+            "shap": -0.07302990530198225
+          },
+          {
+            "feature": "Typing_Speed_WPM",
+            "value": 61.0,
+            "shap": 0.06804602691237793
+          },
+          {
+            "feature": "Heart_Rate_BPM",
+            "value": 113.0,
+            "shap": 0.0624854873268927
+          },
+          {
+            "feature": "Speech_Rate",
+            "value": 2.2699999809265137,
+            "shap": -0.06058402930929259
+          },
+          {
+            "feature": "GSR_Level",
+            "value": 0.7300000190734863,
+            "shap": 0.05607461137345641
+          },
+          {
+            "feature": "Smile_Intensity",
+            "value": 0.9269999861717224,
+            "shap": 0.05261583754157864
+          },
+          {
+            "feature": "HRV_Index",
+            "value": 69.79000091552734,
+            "shap": -0.052141398597847805
+          },
+          {
+            "feature": "MFCC_Mean",
+            "value": -14.595000267028809,
+            "shap": -0.04288458659634957
+          },
+          {
+            "feature": "Sleep_Quality",
+            "value": 1.0,
+            "shap": 0.035530142196061265
+          },
+          {
+            "feature": "10 other features",
+            "value": null,
+            "shap": -0.006990617639229668
+          }
+        ],
+        "sum_contributions": 0.4230686270522957,
+        "output": -0.8058268451051365,
+        "class_index": 0,
+        "class_name": "Healthy"
+      }
+    },
+    {
+      "sample_index": 315,
+      "probabilities": [
+        0.24529934546625365,
+        0.3475638387096244,
+        0.3303440055972966,
+        0.07679281022682555
+      ],
+      "waterfall": {
+        "base_value": -1.3229596576229061,
+        "items": [
+          {
+            "feature": "Facial_Emotion_Variance",
+            "value": 0.7049999833106995,
+            "shap": 0.1199573913664746
+          },
+          {
+            "feature": "Skin_Temperature",
+            "value": 33.619998931884766,
+            "shap": 0.05867925470038091
+          },
+          {
+            "feature": "Speech_Rate",
+            "value": 4.489999771118164,
+            "shap": -0.053992451883887835
+          },
+          {
+            "feature": "Sleep_Quality",
+            "value": 5.0,
+            "shap": 0.044920603078569744
+          },
+          {
+            "feature": "Eye_Blink_Rate",
+            "value": 15.0,
+            "shap": -0.0373929946511971
+          },
+          {
+            "feature": "Daily_App_Usage_Min",
+            "value": 99.0,
+            "shap": -0.03614400670624674
+          },
+          {
+            "feature": "Social_Engagement",
+            "value": 2.0,
+            "shap": 0.033972143722463065
+          },
+          {
+            "feature": "HRV_Index",
+            "value": 64.0199966430664,
+            "shap": -0.03178091667768059
+          },
+          {
+            "feature": "MFCC_Mean",
+            "value": -2.0160000324249268,
+            "shap": -0.023440723449432762
+          },
+          {
+            "feature": "physio_composite",
+            "value": 0.08404386788606644,
+            "shap": 0.02300275936242542
+          },
+          {
+            "feature": "Pitch_Mean",
+            "value": 181.83999633789062,
+            "shap": -0.020977179910805367
+          },
+          {
+            "feature": "Idle_Time_Min",
+            "value": 119.0,
+            "shap": 0.01921699681488362
+          },
+          {
+            "feature": "10 other features",
+            "value": null,
+            "shap": -0.04517928732512381
+          }
+        ],
+        "sum_contributions": 0.05084158844082314,
+        "output": -1.272118069182083,
+        "class_index": 1,
+        "class_name": "Mild_Stress"
+      }
+    },
+    {
+      "sample_index": 132,
+      "probabilities": [
+        0.38376306294977164,
+        0.2984770610250102,
+        0.2350121967881992,
+        0.08274767923701887
+      ],
+      "waterfall": {
+        "base_value": -1.2288954721574321,
+        "items": [
+          {
+            "feature": "GSR_Level",
+            "value": 0.23600000143051147,
+            "shap": -0.2392559902205426
+          },
+          {
+            "feature": "MFCC_Variance",
+            "value": 1.340999960899353,
+            "shap": 0.15931063336466408
+          },
+          {
+            "feature": "Facial_Emotion_Variance",
+            "value": 0.5249999761581421,
+            "shap": 0.09603949619731923
+          },
+          {
+            "feature": "idle_usage_ratio",
+            "value": 0.7638888955116272,
+            "shap": 0.08701455434599181
+          },
+          {
+            "feature": "HRV_Index",
+            "value": 98.22000122070312,
+            "shap": -0.07332369433550281
+          },
+          {
+            "feature": "Eye_Blink_Rate",
+            "value": 34.0,
+            "shap": -0.060723029152296444
+          },
+          {
+            "feature": "Idle_Time_Min",
+            "value": 165.0,
+            "shap": 0.058112312886485586
+          },
+          {
+            "feature": "physio_composite",
+            "value": -0.6414883136749268,
+            "shap": 0.042203423977141385
+          },
+          {
+            "feature": "hrv_hr_ratio",
+            "value": 0.884864866733551,
+            "shap": -0.03705378692795477
+          },
+          {
+            "feature": "Head_Motion_Index",
+            "value": 0.7509999871253967,
+            "shap": 0.034898627294808256
+          },
+          {
+            "feature": "Typing_Speed_WPM",
+            "value": 69.0,
+            "shap": 0.0340143833819798
+          },
+          {
+            "feature": "MFCC_Mean",
+            "value": 16.18400001525879,
+            "shap": -0.031097783879437853
+          },
+          {
+            "feature": "10 other features",
+            "value": null,
+            "shap": -0.10649545722058641
+          }
+        ],
+        "sum_contributions": -0.03635631028793074,
+        "output": -1.2652517824453628,
+        "class_index": 0,
+        "class_name": "Healthy"
+      }
+    },
+    {
+      "sample_index": 47,
+      "probabilities": [
+        0.2200339552103462,
+        0.3676621110839878,
+        0.3832124563195981,
+        0.02909147738606785
+      ],
+      "waterfall": {
+        "base_value": -1.3943108676445906,
+        "items": [
+          {
+            "feature": "Speech_Rate",
+            "value": 3.069999933242798,
+            "shap": 0.16466377453103298
+          },
+          {
+            "feature": "Daily_App_Usage_Min",
+            "value": 447.0,
+            "shap": 0.07681564378658423
+          },
+          {
+            "feature": "Eye_Blink_Rate",
+            "value": 23.0,
+            "shap": -0.06057168792491302
+          },
+          {
+            "feature": "GSR_Level",
+            "value": 3.930000066757202,
+            "shap": 0.05822832252768753
+          },
+          {
+            "feature": "idle_usage_ratio",
+            "value": 0.1230425089597702,
+            "shap": 0.058186020167110664
+          },
+          {
+            "feature": "physio_composite",
+            "value": 0.1948661506175995,
+            "shap": -0.05409972824094064
+          },
+          {
+            "feature": "Typing_Speed_WPM",
+            "value": 62.0,
+            "shap": 0.04898794468776024
+          },
+          {
+            "feature": "MFCC_Mean",
+            "value": -11.53499984741211,
+            "shap": 0.03620517924151966
+          },
+          {
+            "feature": "HRV_Index",
+            "value": 59.56999969482422,
+            "shap": -0.032825420147243434
+          },
+          {
+            "feature": "hrv_hr_ratio",
+            "value": 0.6847126483917236,
+            "shap": -0.03279460839427016
+          },
+          {
+            "feature": "Sleep_Quality",
+            "value": 5.0,
+            "shap": 0.022173056393261063
+          },
+          {
+            "feature": "Heart_Rate_BPM",
+            "value": 87.0,
+            "shap": 0.021035702631243353
+          },
+          {
+            "feature": "10 other features",
+            "value": null,
+            "shap": 0.03416273860688464
+          }
+        ],
+        "sum_contributions": 0.3401669378657171,
+        "output": -1.0541439297788735,
+        "class_index": 2,
+        "class_name": "Moderate_Stress"
+      }
+    },
+    {
+      "sample_index": 449,
+      "probabilities": [
+        0.436395976691506,
+        0.16763219634156798,
+        0.3567118193625229,
+        0.03926000760440316
+      ],
+      "waterfall": {
+        "base_value": -1.2288954721574321,
+        "items": [
+          {
+            "feature": "Skin_Temperature",
+            "value": 36.33000183105469,
+            "shap": 0.19039185083507068
+          },
+          {
+            "feature": "MFCC_Variance",
+            "value": 6.27400016784668,
+            "shap": -0.14682092880865574
+          },
+          {
+            "feature": "Typing_Speed_WPM",
+            "value": 76.0,
+            "shap": 0.10359483893987521
+          },
+          {
+            "feature": "Eye_Blink_Rate",
+            "value": 13.0,
+            "shap": 0.09903076055143677
+          },
+          {
+            "feature": "MFCC_Mean",
+            "value": 35.11399841308594,
+            "shap": 0.08379519327341635
+          },
+          {
+            "feature": "Pitch_Mean",
+            "value": 234.5800018310547,
+            "shap": 0.08193518167796207
+          },
+          {
+            "feature": "hrv_hr_ratio",
+            "value": 1.241166591644287,
+            "shap": 0.06940664511538551
+          },
+          {
+            "feature": "Heart_Rate_BPM",
+            "value": 60.0,
+            "shap": 0.05818327348435863
+          },
+          {
+            "feature": "Daily_App_Usage_Min",
+            "value": 121.0,
+            "shap": 0.05453369794386763
+          },
+          {
+            "feature": "Facial_Emotion_Variance",
+            "value": 0.7239999771118164,
+            "shap": -0.05208154382651511
+          },
+          {
+            "feature": "idle_usage_ratio",
+            "value": 1.0247933864593506,
+            "shap": 0.04627011990791219
+          },
+          {
+            "feature": "HRV_Index",
+            "value": 74.47000122070312,
+            "shap": 0.03871431742171763
+          },
+          {
+            "feature": "10 other features",
+            "value": null,
+            "shap": -0.01695154496566606
+          }
+        ],
+        "sum_contributions": 0.6100018615501658,
+        "output": -0.6188936106072663,
+        "class_index": 0,
+        "class_name": "Healthy"
+      }
+    },
+    {
+      "sample_index": 427,
+      "probabilities": [
+        0.34070907475950335,
+        0.2621568358904244,
+        0.3686233319223031,
+        0.02851075742776932
+      ],
+      "waterfall": {
+        "base_value": -1.3943108676445906,
+        "items": [
+          {
+            "feature": "Daily_App_Usage_Min",
+            "value": 429.0,
+            "shap": 0.14421259912441461
+          },
+          {
+            "feature": "Pitch_Mean",
+            "value": 294.92999267578125,
+            "shap": 0.0896137710315611
+          },
+          {
+            "feature": "idle_usage_ratio",
+            "value": 0.27039626240730286,
+            "shap": 0.08411308716820426
+          },
+          {
+            "feature": "MFCC_Mean",
+            "value": 5.046000003814697,
+            "shap": 0.08201141901205072
+          },
+          {
+            "feature": "Speech_Rate",
+            "value": 2.990000009536743,
+            "shap": 0.05610972819235497
+          },
+          {
+            "feature": "MFCC_Variance",
+            "value": 8.72700023651123,
+            "shap": -0.048240185431100896
+          },
+          {
+            "feature": "Head_Motion_Index",
+            "value": 0.3610000014305115,
+            "shap": 0.04778582112455543
+          },
+          {
+            "feature": "Facial_Emotion_Variance",
+            "value": 0.6740000247955322,
+            "shap": -0.04467250608153826
+          },
+          {
+            "feature": "Session_Frequency",
+            "value": 19.0,
+            "shap": 0.04315261568095188
+          },
+          {
+            "feature": "Heart_Rate_BPM",
+            "value": 98.0,
+            "shap": -0.04162878768625527
+          },
+          {
+            "feature": "HRV_Index",
+            "value": 84.7699966430664,
+            "shap": 0.040140927026681456
+          },
+          {
+            "feature": "Skin_Temperature",
+            "value": 35.540000915527344,
+            "shap": 0.03931278519879297
+          },
+          {
+            "feature": "10 other features",
+            "value": null,
+            "shap": -0.026518933742687593
+          }
+        ],
+        "sum_contributions": 0.4653923406179855,
+        "output": -0.928918527026605,
+        "class_index": 2,
+        "class_name": "Moderate_Stress"
+      }
+    },
+    {
+      "sample_index": 104,
+      "probabilities": [
+        0.273075706581124,
+        0.2789617197904201,
+        0.4107298024587517,
+        0.03723277116970418
+      ],
+      "waterfall": {
+        "base_value": -1.3943108676445906,
+        "items": [
+          {
+            "feature": "Speech_Rate",
+            "value": 3.430000066757202,
+            "shap": 0.18725093135041854
+          },
+          {
+            "feature": "idle_usage_ratio",
+            "value": 0.02459016442298889,
+            "shap": 0.1784069397667501
+          },
+          {
+            "feature": "Idle_Time_Min",
+            "value": 9.0,
+            "shap": 0.11683248515806793
+          },
+          {
+            "feature": "Head_Motion_Index",
+            "value": 0.9139999747276306,
+            "shap": -0.09345043145481222
+          },
+          {
+            "feature": "Pitch_Mean",
+            "value": 136.17999267578125,
+            "shap": -0.08342586266523352
+          },
+          {
+            "feature": "Social_Engagement",
+            "value": 4.0,
+            "shap": 0.06905799306058201
+          },
+          {
+            "feature": "Daily_App_Usage_Min",
+            "value": 366.0,
+            "shap": -0.042837514786285606
+          },
+          {
+            "feature": "HRV_Index",
+            "value": 94.83000183105469,
+            "shap": 0.037977416802542116
+          },
+          {
+            "feature": "physio_composite",
+            "value": -0.3421071767807007,
+            "shap": -0.035729411872058296
+          },
+          {
+            "feature": "Skin_Temperature",
+            "value": 35.5099983215332,
+            "shap": 0.0336010213489057
+          },
+          {
+            "feature": "Typing_Speed_WPM",
+            "value": 81.0,
+            "shap": -0.020976069509934397
+          },
+          {
+            "feature": "engagement_composite",
+            "value": 1.098273515701294,
+            "shap": 0.019000926313911756
+          },
+          {
+            "feature": "10 other features",
+            "value": null,
+            "shap": -0.004999218956210201
+          }
+        ],
+        "sum_contributions": 0.3607092045566439,
+        "output": -1.0336016630879468,
+        "class_index": 2,
+        "class_name": "Moderate_Stress"
+      }
+    },
+    {
+      "sample_index": 212,
+      "probabilities": [
+        0.3115321032494677,
+        0.391842040523005,
+        0.17937282673160448,
+        0.11725302949592285
+      ],
+      "waterfall": {
+        "base_value": -1.3229596576229061,
+        "items": [
+          {
+            "feature": "MFCC_Mean",
+            "value": -40.946998596191406,
+            "shap": 0.20701000102832942
+          },
+          {
+            "feature": "idle_usage_ratio",
+            "value": 0.025586353614926338,
+            "shap": -0.20642079902090157
+          },
+          {
+            "feature": "GSR_Level",
+            "value": 0.9129999876022339,
+            "shap": -0.17512166840562982
+          },
+          {
+            "feature": "Daily_App_Usage_Min",
+            "value": 469.0,
+            "shap": 0.15684361699884278
+          },
+          {
+            "feature": "Head_Motion_Index",
+            "value": 0.08299999684095383,
+            "shap": 0.10334556479428476
+          },
+          {
+            "feature": "Speech_Rate",
+            "value": 4.920000076293945,
+            "shap": 0.0883292430481732
+          },
+          {
+            "feature": "Idle_Time_Min",
+            "value": 12.0,
+            "shap": 0.07170179635098874
+          },
+          {
+            "feature": "Heart_Rate_BPM",
+            "value": 67.0,
+            "shap": -0.06339270877388739
+          },
+          {
+            "feature": "Skin_Temperature",
+            "value": 35.9900016784668,
+            "shap": -0.058606951550343095
+          },
+          {
+            "feature": "Social_Engagement",
+            "value": 5.0,
+            "shap": 0.04987732778979824
+          },
+          {
+            "feature": "Pitch_Mean",
+            "value": 181.3000030517578,
+            "shap": -0.042052777876789585
+          },
+          {
+            "feature": "Typing_Speed_WPM",
+            "value": 75.0,
+            "shap": 0.04147329834428495
+          },
+          {
+            "feature": "10 other features",
+            "value": null,
+            "shap": 0.005769636968244331
+          }
+        ],
+        "sum_contributions": 0.17875557969539488,
+        "output": -1.1442040779275113,
+        "class_index": 1,
+        "class_name": "Mild_Stress"
+      }
+    },
+    {
+      "sample_index": 72,
+      "probabilities": [
+        0.35997202299344655,
+        0.15094648041137798,
+        0.45971763010156236,
+        0.029363866493613118
+      ],
+      "waterfall": {
+        "base_value": -1.3943108676445906,
+        "items": [
+          {
+            "feature": "Facial_Emotion_Variance",
+            "value": 0.17000000178813934,
+            "shap": 0.22781023455929267
+          },
+          {
+            "feature": "GSR_Level",
+            "value": 0.5540000200271606,
+            "shap": 0.20844573015824747
+          },
+          {
+            "feature": "Eye_Blink_Rate",
+            "value": 33.0,
+            "shap": 0.12055170477550871
+          },
+          {
+            "feature": "Speech_Rate",
+            "value": 3.130000114440918,
+            "shap": 0.11166794845492016
+          },
+          {
+            "feature": "Smile_Intensity",
+            "value": 0.8610000014305115,
+            "shap": 0.06994646789838765
+          },
+          {
+            "feature": "Session_Frequency",
+            "value": 13.0,
+            "shap": -0.06112989717824206
+          },
+          {
+            "feature": "MFCC_Mean",
+            "value": 8.284000396728516,
+            "shap": 0.05079376970019205
+          },
+          {
+            "feature": "idle_usage_ratio",
+            "value": 0.4159663915634155,
+            "shap": -0.047238185468507166
+          },
+          {
+            "feature": "Typing_Speed_WPM",
+            "value": 80.0,
+            "shap": 0.04438557257383082
+          },
+          {
+            "feature": "MFCC_Variance",
+            "value": 7.379000186920166,
+            "shap": -0.03981368050090068
+          },
+          {
+            "feature": "Pitch_Mean",
+            "value": 261.1400146484375,
+            "shap": -0.036946603297966014
+          },
+          {
+            "feature": "Heart_Rate_BPM",
+            "value": 63.0,
+            "shap": 0.03597514396198968
+          },
+          {
+            "feature": "10 other features",
+            "value": null,
+            "shap": -0.016061610714748136
+          }
+        ],
+        "sum_contributions": 0.6683865949220051,
+        "output": -0.7259242727225854,
+        "class_index": 2,
+        "class_name": "Moderate_Stress"
+      }
+    },
+    {
+      "sample_index": 52,
+      "probabilities": [
+        0.402051919078782,
+        0.27071437742761684,
+        0.28979102408336466,
+        0.037442679410236546
+      ],
+      "waterfall": {
+        "base_value": -1.2288954721574321,
+        "items": [
+          {
+            "feature": "HRV_Index",
+            "value": 83.36000061035156,
+            "shap": 0.21082273658885584
+          },
+          {
+            "feature": "Eye_Blink_Rate",
+            "value": 22.0,
+            "shap": -0.06135676254654887
+          },
+          {
+            "feature": "Skin_Temperature",
+            "value": 32.849998474121094,
+            "shap": 0.05763056686347686
+          },
+          {
+            "feature": "Idle_Time_Min",
+            "value": 155.0,
+            "shap": 0.04988444015872842
+          },
+          {
+            "feature": "physio_composite",
+            "value": -0.5403693318367004,
+            "shap": 0.04758690665185081
+          },
+          {
+            "feature": "MFCC_Mean",
+            "value": -3.3910000324249268,
+            "shap": -0.047423906233599926
+          },
+          {
+            "feature": "Smile_Intensity",
+            "value": 0.24199999868869781,
+            "shap": -0.04572827066795966
+          },
+          {
+            "feature": "Typing_Speed_WPM",
+            "value": 54.0,
+            "shap": 0.04205109748959415
+          },
+          {
+            "feature": "Social_Engagement",
+            "value": 4.0,
+            "shap": 0.03483029398368033
+          },
+          {
+            "feature": "hrv_hr_ratio",
+            "value": 0.7790654301643372,
+            "shap": -0.03419756558758255
+          },
+          {
+            "feature": "Pitch_Mean",
+            "value": 163.05999755859375,
+            "shap": -0.026965495734727122
+          },
+          {
+            "feature": "Daily_App_Usage_Min",
+            "value": 290.0,
+            "shap": -0.026771515018557523
+          },
+          {
+            "feature": "10 other features",
+            "value": null,
+            "shap": 0.02971553139583289
+          }
+        ],
+        "sum_contributions": 0.23007805734304365,
+        "output": -0.9988174148143885,
+        "class_index": 0,
+        "class_name": "Healthy"
+      }
+    },
+    {
+      "sample_index": 486,
+      "probabilities": [
+        0.5168228906103732,
+        0.20189217475846566,
+        0.2642053784250253,
+        0.01707955620613582
+      ],
+      "waterfall": {
+        "base_value": -1.2288954721574321,
+        "items": [
+          {
+            "feature": "hrv_hr_ratio",
+            "value": 0.20225490629673004,
+            "shap": 0.389322364647308
+          },
+          {
+            "feature": "Idle_Time_Min",
+            "value": 173.0,
+            "shap": 0.17467992489848203
+          },
+          {
+            "feature": "MFCC_Mean",
+            "value": 44.32400131225586,
+            "shap": 0.0990730051953265
+          },
+          {
+            "feature": "HRV_Index",
+            "value": 20.6299991607666,
+            "shap": 0.09178673413207145
+          },
+          {
+            "feature": "Typing_Speed_WPM",
+            "value": 43.0,
+            "shap": -0.08191339446623237
+          },
+          {
+            "feature": "physio_composite",
+            "value": 0.33713868260383606,
+            "shap": 0.06922634539213389
+          },
+          {
+            "feature": "MFCC_Variance",
+            "value": 20.176000595092773,
+            "shap": -0.04417006564178521
+          },
+          {
+            "feature": "Smile_Intensity",
+            "value": 0.2240000069141388,
+            "shap": -0.04249303787175411
+          },
+          {
+            "feature": "Skin_Temperature",
+            "value": 35.09000015258789,
+            "shap": 0.03902214475125516
+          },
+          {
+            "feature": "Head_Motion_Index",
+            "value": 0.7319999933242798,
+            "shap": 0.0380252136407704
+          },
+          {
+            "feature": "Daily_App_Usage_Min",
+            "value": 333.0,
+            "shap": 0.037319320461670275
+          },
+          {
+            "feature": "Speech_Rate",
+            "value": 5.96999979019165,
+            "shap": 0.037240356640284245
+          },
+          {
+            "feature": "10 other features",
+            "value": null,
+            "shap": 0.10510631691576779
+          }
+        ],
+        "sum_contributions": 0.9122252286952981,
+        "output": -0.316670243462134,
+        "class_index": 0,
+        "class_name": "Healthy"
+      }
+    }
+  ],
+  "n": 50,
+  "feature_names": [
+    "Sleep_Quality",
+    "Social_Engagement",
+    "Daily_App_Usage_Min",
+    "Typing_Speed_WPM",
+    "Session_Frequency",
+    "Idle_Time_Min",
+    "Facial_Emotion_Variance",
+    "Eye_Blink_Rate",
+    "Smile_Intensity",
+    "Head_Motion_Index",
+    "MFCC_Mean",
+    "MFCC_Variance",
+    "Pitch_Mean",
+    "Speech_Rate",
+    "Heart_Rate_BPM",
+    "HRV_Index",
+    "Skin_Temperature",
+    "GSR_Level",
+    "idle_usage_ratio",
+    "hrv_hr_ratio",
+    "physio_composite",
+    "engagement_composite"
+  ]
+}

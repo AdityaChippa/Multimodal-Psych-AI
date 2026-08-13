@@ -1,0 +1,105 @@
+# =============================================================================
+# multimodal-psych-ai
+# =============================================================================
+
+# --- Python ------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+.installed.cfg
+*.egg
+
+# virtual environments
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# testing / typing caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+
+# notebooks
+.ipynb_checkpoints/
+notebooks/*.nbconvert.ipynb
+
+# --- Datasets (never committed; see data/raw/README.md) ----------------------
+data/raw/*
+!data/raw/README.md
+data/processed/*
+!data/processed/.gitkeep
+
+# --- Training outputs --------------------------------------------------------
+artifacts/models/*
+!artifacts/models/.gitkeep
+artifacts/metrics/*
+!artifacts/metrics/.gitkeep
+artifacts/figures/*
+!artifacts/figures/.gitkeep
+artifacts/web/*
+!artifacts/web/.gitkeep
+artifacts/logs/
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.joblib
+*.onnx
+*.parquet
+
+# Placeholder web artifacts ARE tracked so `npm run dev` works before training.
+# Real artifacts overwrite them locally; the overwrite stays local.
+web/public/artifacts/gradcam_samples/*.png
+web/public/artifacts/speech_saliency_samples/*.png
+web/public/artifacts/models/*.onnx
+web/public/artifacts/sample_gallery/
+
+# --- Node / Next.js ----------------------------------------------------------
+node_modules/
+.next/
+out/
+.vercel/
+.turbo/
+next-env.d.ts
+*.tsbuildinfo
+.eslintcache
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# --- Environment / secrets ---------------------------------------------------
+.env
+.env.*
+!.env.example
+!web/.env.example
+
+# --- OS / editor -------------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# --- Misc --------------------------------------------------------------------
+*.log
+*.zip
+!multimodal-psych-ai.zip
+tmp/
+.cache/

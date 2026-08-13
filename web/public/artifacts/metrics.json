@@ -1,0 +1,3076 @@
+{
+  "headline_metric": "macro_f1",
+  "headline_rationale": "Macro-F1 gives equal weight to all four classes. With the facial set imbalanced 16.5:1, accuracy rewards a model for ignoring the rare classes, so it is never used as a headline figure here.",
+  "classes": [
+    "Healthy",
+    "Mild_Stress",
+    "Moderate_Stress",
+    "Severe_Stress"
+  ],
+  "regression_targets": [
+    "Depression_Score",
+    "Anxiety_Score",
+    "Stress_Score"
+  ],
+  "regression_ranges": {
+    "Depression_Score": [
+      0,
+      34
+    ],
+    "Anxiety_Score": [
+      0,
+      24
+    ],
+    "Stress_Score": [
+      0,
+      39
+    ]
+  },
+  "branches": {
+    "numeric": {
+      "n_features": 22,
+      "feature_names": [
+        "Sleep_Quality",
+        "Social_Engagement",
+        "Daily_App_Usage_Min",
+        "Typing_Speed_WPM",
+        "Session_Frequency",
+        "Idle_Time_Min",
+        "Facial_Emotion_Variance",
+        "Eye_Blink_Rate",
+        "Smile_Intensity",
+        "Head_Motion_Index",
+        "MFCC_Mean",
+        "MFCC_Variance",
+        "Pitch_Mean",
+        "Speech_Rate",
+        "Heart_Rate_BPM",
+        "HRV_Index",
+        "Skin_Temperature",
+        "GSR_Level",
+        "idle_usage_ratio",
+        "hrv_hr_ratio",
+        "physio_composite",
+        "engagement_composite"
+      ],
+      "excluded_from_classifier": [
+        "Depression_Score",
+        "Anxiety_Score",
+        "Stress_Score"
+      ],
+      "lightgbm": {
+        "macro_f1": 0.26271938952824053,
+        "weighted_f1": 0.35485765699164534,
+        "accuracy": 0.3616666666666667,
+        "roc_auc": 0.5036171273058472
+      },
+      "catboost": {
+        "macro_f1": 0.20022044511769826,
+        "weighted_f1": 0.257098662831376,
+        "accuracy": 0.22833333333333333,
+        "roc_auc": 0.4715148637953742
+      },
+      "mlp": {
+        "macro_f1": 0.19440478246679377,
+        "weighted_f1": 0.24977532296031937,
+        "accuracy": 0.21166666666666667,
+        "roc_auc": 0.4356875106667451,
+        "training": {
+          "history": [
+            {
+              "epoch": 1,
+              "seconds": 11.33,
+              "train_loss_cls": 1.4712090600620618,
+              "train_loss_reg": 0.5072247954932126,
+              "train_loss": 1.724821464581923,
+              "lr": 0.000998458666866564,
+              "val_loss_cls": 1.3893806219100953,
+              "val_loss_reg": 0.4533205986022949,
+              "val_loss": 1.6160409450531006,
+              "val_macro_f1": 0.19959111734884022,
+              "val_accuracy": 0.215,
+              "val_mae_standardised": 0.8501545786857605
+            },
+            {
+              "epoch": 2,
+              "seconds": 0.21,
+              "train_loss_cls": 1.4055525985631077,
+              "train_loss_reg": 0.49068637598644604,
+              "train_loss": 1.6508957852016797,
+              "lr": 0.0009938441702975688,
+              "val_loss_cls": 1.41379234790802,
+              "val_loss_reg": 0.45434423089027404,
+              "val_loss": 1.6409644842147828,
+              "val_macro_f1": 0.20587973400678772,
+              "val_accuracy": 0.22166666666666668,
+              "val_mae_standardised": 0.8504713177680969
+            },
+            {
+              "epoch": 3,
+              "seconds": 0.22,
+              "train_loss_cls": 1.3568951216610996,
+              "train_loss_reg": 0.48366529562256555,
+              "train_loss": 1.5987277572805232,
+              "lr": 0.0009861849601988384,
+              "val_loss_cls": 1.4161410570144652,
+              "val_loss_reg": 0.4535414516925812,
+              "val_loss": 1.6429117679595948,
+              "val_macro_f1": 0.20446521364693937,
+              "val_accuracy": 0.21833333333333332,
+              "val_mae_standardised": 0.8490569591522217
+            },
+            {
+              "epoch": 4,
+              "seconds": 0.21,
+              "train_loss_cls": 1.3393649133768948,
+              "train_loss_reg": 0.4793862754648382,
+              "train_loss": 1.579058051109314,
+              "lr": 0.0009755282581475768,
+              "val_loss_cls": 1.4319814920425415,
+              "val_loss_reg": 0.4533300757408142,
+              "val_loss": 1.658646535873413,
+              "val_macro_f1": 0.19997773171276498,
+              "val_accuracy": 0.215,
+              "val_mae_standardised": 0.8491011261940002
+            },
+            {
+              "epoch": 5,
+              "seconds": 0.21,
+              "train_loss_cls": 1.3217865066094832,
+              "train_loss_reg": 0.47346164557066833,
+              "train_loss": 1.558517342264002,
+              "lr": 0.0009619397662556434,
+              "val_loss_cls": 1.4407960653305054,
+              "val_loss_reg": 0.45355795621871947,
+              "val_loss": 1.6675750494003296,
+              "val_macro_f1": 0.19424616804588823,
+              "val_accuracy": 0.21166666666666667,
+              "val_mae_standardised": 0.8492941856384277
+            },
+            {
+              "epoch": 6,
+              "seconds": 0.22,
+              "train_loss_cls": 1.2964750094847246,
+              "train_loss_reg": 0.4648263833739541,
+              "train_loss": 1.5288881984623997,
+              "lr": 0.0009455032620941839,
+              "val_loss_cls": 1.465577244758606,
+              "val_loss_reg": 0.45343133211135866,
+              "val_loss": 1.692292904853821,
+              "val_macro_f1": 0.19958820433203736,
+              "val_accuracy": 0.21833333333333332,
+              "val_mae_standardised": 0.8496025204658508
+            },
+            {
+              "epoch": 7,
+              "seconds": 0.25,
+              "train_loss_cls": 1.2782025391405278,
+              "train_loss_reg": 0.4641120420260863,
+              "train_loss": 1.5102585608308965,
+              "lr": 0.0009263200821770461,
+              "val_loss_cls": 1.471893072128296,
+              "val_loss_reg": 0.45208526849746705,
+              "val_loss": 1.697935700416565,
+              "val_macro_f1": 0.20897023918142515,
+              "val_accuracy": 0.225,
+              "val_mae_standardised": 0.847931444644928
+            },
+            {
+              "epoch": 8,
+              "seconds": 0.22,
+              "train_loss_cls": 1.280526421286843,
+              "train_loss_reg": 0.46483227610588074,
+              "train_loss": 1.5129425579851323,
+              "lr": 0.0009045084971874737,
+              "val_loss_cls": 1.477877640724182,
+              "val_loss_reg": 0.45275245904922484,
+              "val_loss": 1.704253888130188,
+              "val_macro_f1": 0.19810531953888266,
+              "val_accuracy": 0.21333333333333335,
+              "val_mae_standardised": 0.8488557934761047
+            },
+            {
+              "epoch": 9,
+              "seconds": 0.22,
+              "train_loss_cls": 1.2430071288889104,
+              "train_loss_reg": 0.45937431129542267,
+              "train_loss": 1.4726942831819707,
+              "lr": 0.0008802029828000156,
+              "val_loss_cls": 1.4989685773849488,
+              "val_loss_reg": 0.4543558657169342,
+              "val_loss": 1.7261465311050415,
+              "val_macro_f1": 0.20007414724360748,
+              "val_accuracy": 0.215,
+              "val_mae_standardised": 0.8508796095848083
+            },
+            {
+              "epoch": 10,
+              "seconds": 0.21,
+              "train_loss_cls": 1.2432974685322156,
+              "train_loss_reg": 0.46072395552288403,
+              "train_loss": 1.4736594557762146,
+              "lr": 0.0008535533905932737,
+              "val_loss_cls": 1.5194766759872436,
+              "val_loss_reg": 0.454316234588623,
+              "val_loss": 1.7466347932815551,
+              "val_macro_f1": 0.19736641192446722,
+              "val_accuracy": 0.215,
+              "val_mae_standardised": 0.8519579172134399
+            },
+            {
+              "epoch": 11,
+              "seconds": 0.22,
+              "train_loss_cls": 1.2053097107193687,
+              "train_loss_reg": 0.4603658670728857,
+              "train_loss": 1.4354926401918584,
+              "lr": 0.0008247240241650918,
+              "val_loss_cls": 1.5312240600585938,
+              "val_loss_reg": 0.45459541082382204,
+              "val_loss": 1.7585217475891113,
+              "val_macro_f1": 0.19221823073238656,
+              "val_accuracy": 0.20833333333333334,
+              "val_mae_standardised": 0.8518927097320557
+            },
+            {
+              "epoch": 12,
+              "seconds": 0.22,
+              "train_loss_cls": 1.2020077109336853,
+              "train_loss_reg": 0.45915632898157294,
+              "train_loss": 1.4315858700058677,
+              "lr": 0.0007938926261462366,
+              "val_loss_cls": 1.5536389589309691,
+              "val_loss_reg": 0.45448951721191405,
+              "val_loss": 1.7808837175369263,
+              "val_macro_f1": 0.1882549076830181,
+              "val_accuracy": 0.20666666666666667,
+              "val_mae_standardised": 0.8521884679794312
+            },
+            {
+              "epoch": 13,
+              "seconds": 0.21,
+              "train_loss_cls": 1.1929627440192483,
+              "train_loss_reg": 0.45777523111213336,
+              "train_loss": 1.4218503670258955,
+              "lr": 0.0007612492823579744,
+              "val_loss_cls": 1.563301396369934,
+              "val_loss_reg": 0.45380733609199525,
+              "val_loss": 1.7902050733566284,
+              "val_macro_f1": 0.20241301263484082,
+              "val_accuracy": 0.22333333333333333,
+              "val_mae_standardised": 0.8510591387748718
+            },
+            {
+              "epoch": 14,
+              "seconds": 0.21,
+              "train_loss_cls": 1.1750713695179333,
+              "train_loss_reg": 0.45787136256694794,
+              "train_loss": 1.4040070284496655,
+              "lr": 0.0007269952498697733,
+              "val_loss_cls": 1.5825878143310548,
+              "val_loss_reg": 0.45444670915603635,
+              "val_loss": 1.8098111629486084,
+              "val_macro_f1": 0.2019683147251484,
+              "val_accuracy": 0.225,
+              "val_mae_standardised": 0.851250946521759
+            },
+            {
+              "epoch": 15,
+              "seconds": 0.21,
+              "train_loss_cls": 1.1574639678001404,
+              "train_loss_reg": 0.4558066481893713,
+              "train_loss": 1.385367285121571,
+              "lr": 0.000691341716182545,
+              "val_loss_cls": 1.6109279155731202,
+              "val_loss_reg": 0.45443488359451295,
+              "val_loss": 1.8381453275680542,
+              "val_macro_f1": 0.20183790145524558,
+              "val_accuracy": 0.23166666666666666,
+              "val_mae_standardised": 0.8507915139198303
+            }
+          ],
+          "best_metric": 0.20897023918142515,
+          "best_epoch": 7,
+          "stopped_early": true
+        }
+      },
+      "ensemble": {
+        "macro_f1": 0.25275946939601,
+        "weighted_f1": 0.34281658251833447,
+        "accuracy": 0.3466666666666667,
+        "roc_auc": 0.4669530186879979,
+        "members": [
+          "lightgbm",
+          "catboost",
+          "mlp"
+        ]
+      },
+      "regression_lightgbm": {
+        "per_target": {
+          "Depression_Score": {
+            "mae": 8.574049949645996,
+            "mse": 98.54993438720703,
+            "rmse": 9.927231788635254,
+            "r2": -0.0027952194213867188,
+            "explained_variance": -0.0024476051330566406
+          },
+          "Anxiety_Score": {
+            "mae": 6.347667694091797,
+            "mse": 53.67080307006836,
+            "rmse": 7.326035976409912,
+            "r2": -0.008511066436767578,
+            "explained_variance": -0.0016309022903442383
+          },
+          "Stress_Score": {
+            "mae": 9.833663940429688,
+            "mse": 127.99279022216797,
+            "rmse": 11.313389778137207,
+            "r2": 3.337860107421875e-05,
+            "explained_variance": 0.00016874074935913086
+          }
+        },
+        "averaged": {
+          "mae": 8.25179386138916,
+          "mse": 93.40450922648112,
+          "rmse": 9.522219181060791,
+          "r2": -0.003757635752360026,
+          "explained_variance": -0.001303255558013916
+        }
+      }
+    },
+    "speech": {
+      "split": "by_actor",
+      "test_actors": [
+        22,
+        23,
+        24
+      ],
+      "emotion_8class": {
+        "macro_f1": 0.387613670092537,
+        "weighted_f1": 0.39678791476537273,
+        "accuracy": 0.45
+      },
+      "stress_4class": {
+        "macro_f1": 0.48549370383909485,
+        "accuracy": 0.5444444444444444
+      },
+      "training": {
+        "history": [
+          {
+            "epoch": 1,
+            "seconds": 213.69,
+            "train_loss_cls": 2.0974647020226094,
+            "train_loss": 2.0974647020226094,
+            "lr": 0.00010149253731343282,
+            "val_loss_cls": 2.021649976571401,
+            "val_loss": 2.021649976571401,
+            "val_macro_f1": 0.08986782902137233,
+            "val_accuracy": 0.12222222222222222
+          },
+          {
+            "epoch": 2,
+            "seconds": 165.7,
+            "train_loss_cls": 1.963665510291484,
+            "train_loss": 1.963665510291484,
+            "lr": 0.00020149253731343284,
+            "val_loss_cls": 1.9029335379600525,
+            "val_loss": 1.9029335379600525,
+            "val_macro_f1": 0.2056475453027177,
+            "val_accuracy": 0.2611111111111111
+          },
+          {
+            "epoch": 3,
+            "seconds": 168.89,
+            "train_loss_cls": 1.8596173507064135,
+            "train_loss": 1.8596173507064135,
+            "lr": 0.0003,
+            "val_loss_cls": 2.73880128065745,
+            "val_loss": 2.73880128065745,
+            "val_macro_f1": 0.16265151515151516,
+            "val_accuracy": 0.2222222222222222
+          },
+          {
+            "epoch": 4,
+            "seconds": 171.26,
+            "train_loss_cls": 1.7890965191286001,
+            "train_loss": 1.7890965191286001,
+            "lr": 0.0002713525491562421,
+            "val_loss_cls": 1.910963813463847,
+            "val_loss": 1.910963813463847,
+            "val_macro_f1": 0.2823405571314994,
+            "val_accuracy": 0.3333333333333333
+          },
+          {
+            "epoch": 5,
+            "seconds": 163.27,
+            "train_loss_cls": 1.6821770116464416,
+            "train_loss": 1.6821770116464416,
+            "lr": 0.0001963525491562421,
+            "val_loss_cls": 1.6079355577627819,
+            "val_loss": 1.6079355577627819,
+            "val_macro_f1": 0.3973351579491119,
+            "val_accuracy": 0.4222222222222222
+          },
+          {
+            "epoch": 6,
+            "seconds": 162.46,
+            "train_loss_cls": 1.56840769568486,
+            "train_loss": 1.56840769568486,
+            "lr": 0.0001036474508437579,
+            "val_loss_cls": 1.5698404411474864,
+            "val_loss": 1.5698404411474864,
+            "val_macro_f1": 0.4114043106303168,
+            "val_accuracy": 0.4444444444444444
+          },
+          {
+            "epoch": 7,
+            "seconds": 198.88,
+            "train_loss_cls": 1.5259881571157654,
+            "train_loss": 1.5259881571157654,
+            "lr": 2.8647450843757897e-05,
+            "val_loss_cls": 1.5334094266096752,
+            "val_loss": 1.5334094266096752,
+            "val_macro_f1": 0.43102908997206846,
+            "val_accuracy": 0.45555555555555555
+          },
+          {
+            "epoch": 8,
+            "seconds": 161.3,
+            "train_loss_cls": 1.4688665653342632,
+            "train_loss": 1.4688665653342632,
+            "lr": 0.0,
+            "val_loss_cls": 1.5435643394788106,
+            "val_loss": 1.5435643394788106,
+            "val_macro_f1": 0.4365541648837541,
+            "val_accuracy": 0.45555555555555555
+          }
+        ],
+        "best_metric": 0.4365541648837541,
+        "best_epoch": 8,
+        "stopped_early": false
+      },
+      "n_parameters": 2912552,
+      "gbm_baseline": {
+        "macro_f1": 0.4156794543619663,
+        "accuracy": 0.43333333333333335,
+        "n_features": 282
+      }
+    },
+    "facial": {
+      "backbone": "resnet18",
+      "pretrained_loaded": true,
+      "tta": "horizontal_flip",
+      "emotion_7class": {
+        "macro_f1": 0.22462580359042197,
+        "weighted_f1": 0.2521273825897163,
+        "accuracy": 0.2448624172762104
+      },
+      "stress_4class": {
+        "macro_f1": 0.3042232810228831,
+        "accuracy": 0.35179380006966215
+      },
+      "per_class_recall": {
+        "Angry": 0.065,
+        "Disgust": 0.813953488372093,
+        "Fear": 0.09024390243902439,
+        "Happy": 0.27977839335180055,
+        "Sad": 0.08074534161490683,
+        "Surprise": 0.7192429022082019,
+        "Neutral": 0.27419354838709675
+      },
+      "train_class_counts": {
+        "Angry": 700,
+        "Disgust": 349,
+        "Fear": 700,
+        "Happy": 700,
+        "Sad": 700,
+        "Surprise": 700,
+        "Neutral": 700
+      },
+      "imbalance_ratio": 2.005730659025788,
+      "training": {
+        "history": [
+          {
+            "epoch": 1,
+            "seconds": 70.1,
+            "train_loss_cls": 2.017611443156927,
+            "train_loss": 2.017611443156927,
+            "lr": 0.000152112676056338,
+            "val_loss_cls": 1.7161981768078274,
+            "val_loss": 1.7161981768078274,
+            "val_macro_f1": 0.14413900922135836,
+            "val_accuracy": 0.163357715081853
+          },
+          {
+            "epoch": 2,
+            "seconds": 58.75,
+            "train_loss_cls": 1.859964902971832,
+            "train_loss": 1.859964902971832,
+            "lr": 0.0003,
+            "val_loss_cls": 1.6325449850824145,
+            "val_loss": 1.6325449850824145,
+            "val_macro_f1": 0.18902532404638572,
+            "val_accuracy": 0.21281783350748867
+          },
+          {
+            "epoch": 3,
+            "seconds": 58.52,
+            "train_loss_cls": 1.7473946927298962,
+            "train_loss": 1.7473946927298962,
+            "lr": 0.0,
+            "val_loss_cls": 1.6015137208832635,
+            "val_loss": 1.6015137208832635,
+            "val_macro_f1": 0.22020831380389758,
+            "val_accuracy": 0.23719958202716823
+          }
+        ],
+        "best_metric": 0.22020831380389758,
+        "best_epoch": 3,
+        "stopped_early": false
+      },
+      "n_parameters": 11243335
+    }
+  },
+  "fusion": {
+    "calibration": {
+      "temperature": 0.7247312068939209,
+      "nll_before": 1.0738319158554077,
+      "nll_after": 1.0502921342849731,
+      "ece_before": 0.12175892462333042,
+      "ece_after": 0.09957896813750267,
+      "note": "Temperature scaling is monotone, so it cannot change the predicted class. Accuracy and macro-F1 are identical before and after; only the confidence values change."
+    },
+    "training": {
+      "history": [
+        {
+          "epoch": 1,
+          "seconds": 1.11,
+          "train_loss_cls": 0.768727429535078,
+          "train_loss_reg": 0.5459934693315754,
+          "train_loss": 1.0417241674402486,
+          "lr": 0.00012771739130434785,
+          "val_loss_cls": 0.6520047545433044,
+          "val_loss_reg": 0.4860607773065567,
+          "val_loss": 0.8950351476669312,
+          "val_macro_f1": 0.48507235391549114,
+          "val_accuracy": 0.48833333333333334,
+          "val_mae_standardised": 0.8976367115974426
+        },
+        {
+          "epoch": 2,
+          "seconds": 1.04,
+          "train_loss_cls": 0.5418502643056538,
+          "train_loss_reg": 0.4693973414275957,
+          "train_loss": 0.7765489363152048,
+          "lr": 0.0002527173913043478,
+          "val_loss_cls": 0.5313253283500672,
+          "val_loss_reg": 0.3855097502470016,
+          "val_loss": 0.7240802049636841,
+          "val_macro_f1": 0.5612120699501384,
+          "val_accuracy": 0.5666666666666667,
+          "val_mae_standardised": 0.7719875574111938
+        },
+        {
+          "epoch": 3,
+          "seconds": 1.07,
+          "train_loss_cls": 0.3905380122039629,
+          "train_loss_reg": 0.4066015870674797,
+          "train_loss": 0.5938388044419496,
+          "lr": 0.0003777173913043478,
+          "val_loss_cls": 0.5624529153108597,
+          "val_loss_reg": 0.3838392078876495,
+          "val_loss": 0.7543725192546844,
+          "val_macro_f1": 0.5305123306352552,
+          "val_accuracy": 0.5333333333333333,
+          "val_mae_standardised": 0.7718627452850342
+        },
+        {
+          "epoch": 4,
+          "seconds": 1.0,
+          "train_loss_cls": 0.3140901058264401,
+          "train_loss_reg": 0.37566176639950793,
+          "train_loss": 0.5019209896740706,
+          "lr": 0.0005,
+          "val_loss_cls": 0.6817421436309814,
+          "val_loss_reg": 0.41061397194862365,
+          "val_loss": 0.8870491325855255,
+          "val_macro_f1": 0.4612449597893796,
+          "val_accuracy": 0.4666666666666667,
+          "val_mae_standardised": 0.8076796531677246
+        },
+        {
+          "epoch": 5,
+          "seconds": 1.02,
+          "train_loss_cls": 0.25088468388370844,
+          "train_loss_reg": 0.366504131451897,
+          "train_loss": 0.4341367489617804,
+          "lr": 0.0004972077065562821,
+          "val_loss_cls": 0.7201796293258667,
+          "val_loss_reg": 0.3984014540910721,
+          "val_loss": 0.9193803548812867,
+          "val_macro_f1": 0.4569836888632495,
+          "val_accuracy": 0.4683333333333333,
+          "val_mae_standardised": 0.7914332151412964
+        },
+        {
+          "epoch": 6,
+          "seconds": 1.08,
+          "train_loss_cls": 0.19988664531189462,
+          "train_loss_reg": 0.3428162122550218,
+          "train_loss": 0.37129475143940555,
+          "lr": 0.0004888932014465352,
+          "val_loss_cls": 0.7264392793178558,
+          "val_loss_reg": 0.3863267481327057,
+          "val_loss": 0.9196026563644409,
+          "val_macro_f1": 0.477533863256406,
+          "val_accuracy": 0.49666666666666665,
+          "val_mae_standardised": 0.7739089727401733
+        },
+        {
+          "epoch": 7,
+          "seconds": 0.97,
+          "train_loss_cls": 0.17362683395976605,
+          "train_loss_reg": 0.3338252597528955,
+          "train_loss": 0.3405394644840904,
+          "lr": 0.00047524221697560476,
+          "val_loss_cls": 0.7932798802852631,
+          "val_loss_reg": 0.3991121292114258,
+          "val_loss": 0.9928359448909759,
+          "val_macro_f1": 0.4416501379565584,
+          "val_accuracy": 0.4583333333333333,
+          "val_mae_standardised": 0.7908897995948792
+        },
+        {
+          "epoch": 8,
+          "seconds": 1.0,
+          "train_loss_cls": 0.14458485028666,
+          "train_loss_reg": 0.33032930286034295,
+          "train_loss": 0.30974950058304745,
+          "lr": 0.00045655969357899875,
+          "val_loss_cls": 0.8175809621810913,
+          "val_loss_reg": 0.3928343832492828,
+          "val_loss": 1.013998144865036,
+          "val_macro_f1": 0.46800719612406755,
+          "val_accuracy": 0.48333333333333334,
+          "val_mae_standardised": 0.7825000882148743
+        },
+        {
+          "epoch": 9,
+          "seconds": 1.0,
+          "train_loss_cls": 0.1266821504611036,
+          "train_loss_reg": 0.32104807249877765,
+          "train_loss": 0.28720618654852326,
+          "lr": 0.00043326296795745655,
+          "val_loss_cls": 0.8433836340904236,
+          "val_loss_reg": 0.3806703895330429,
+          "val_loss": 1.0337188303470612,
+          "val_macro_f1": 0.43558153859373167,
+          "val_accuracy": 0.45166666666666666,
+          "val_mae_standardised": 0.759984016418457
+        },
+        {
+          "epoch": 10,
+          "seconds": 1.03,
+          "train_loss_cls": 0.11801729910075665,
+          "train_loss_reg": 0.31681427035642706,
+          "train_loss": 0.2764244351698005,
+          "lr": 0.0004058724504646834,
+          "val_loss_cls": 0.8803351998329163,
+          "val_loss_reg": 0.3947152137756348,
+          "val_loss": 1.0776928246021271,
+          "val_macro_f1": 0.4109488041671793,
+          "val_accuracy": 0.43333333333333335,
+          "val_mae_standardised": 0.7791129350662231
+        }
+      ],
+      "best_metric": 0.5612120699501384,
+      "best_epoch": 2,
+      "stopped_early": true
+    },
+    "n_parameters": 192520,
+    "test": {
+      "macro_f1": 0.5177869962068217,
+      "weighted_f1": 0.5177869962068217,
+      "accuracy": 0.5316666666666666,
+      "mean_confidence": 0.5329179167747498,
+      "mean_alpha": {
+        "numeric": 0.22961461544036865,
+        "speech": 0.5681011080741882,
+        "facial": 0.20228424668312073
+      }
+    },
+    "test_shuffled": {
+      "macro_f1": 0.2332497959195376,
+      "weighted_f1": 0.2942642463149177,
+      "accuracy": 0.2816666666666667,
+      "mean_confidence": 0.5411198735237122,
+      "mean_alpha": {
+        "numeric": 0.23467369377613068,
+        "speech": 0.557968020439148,
+        "facial": 0.2073582410812378
+      }
+    },
+    "control_experiment": {
+      "macro_f1_conditioned": 0.5177869962068217,
+      "macro_f1_shuffled": 0.2332497959195376,
+      "absolute_drop": 0.2845372002872841,
+      "relative_drop": 0.549525581700067,
+      "interpretation": "The two test sets differ only in the pairing rule. The drop measures how much of the headline fusion number depended on modalities agreeing by construction rather than on evidence. Read alongside the numeric-only ablation row."
+    }
+  },
+  "ablation": {
+    "rows": [
+      {
+        "id": "numeric_only",
+        "modalities": [
+          "numeric"
+        ],
+        "fusion": "none",
+        "modality_dropout": false,
+        "test_set": "standard",
+        "macro_f1": 0.16843757434315598,
+        "accuracy": 0.17166666666666666,
+        "weighted_f1": 0.16843757434315595,
+        "roc_auc": 0.41216296296296295,
+        "regression": {
+          "Depression_Score": {
+            "mae": 9.54639425754547,
+            "mse": 117.58240284216372,
+            "rmse": 10.843541987845287,
+            "r2": -0.18154797193009853,
+            "explained_variance": -0.12427616923500828
+          },
+          "Anxiety_Score": {
+            "mae": 7.131412947972615,
+            "mse": 67.14028625242723,
+            "rmse": 8.193917637639961,
+            "r2": -0.24581514049192243,
+            "explained_variance": -0.11422181599542092
+          },
+          "Stress_Score": {
+            "mae": 11.52093622048696,
+            "mse": 170.3129446914278,
+            "rmse": 13.0504001736126,
+            "r2": -0.24634923717047785,
+            "explained_variance": -0.13920565540149865
+          }
+        },
+        "regression_averaged": {
+          "mae": 9.399581142001681,
+          "mse": 118.34521126200623,
+          "rmse": 10.69595326636595,
+          "r2": -0.2245707831974996,
+          "explained_variance": -0.12590121354397596
+        },
+        "mean_alpha": {
+          "numeric": 1.0
+        },
+        "classification_full": {
+          "accuracy": 0.17166666666666666,
+          "macro_f1": 0.16843757434315598,
+          "weighted_f1": 0.16843757434315595,
+          "precision_macro": 0.16607817142335324,
+          "recall_macro": 0.1716666666666667,
+          "roc_auc_ovr_macro": 0.41216296296296295,
+          "per_class": {
+            "Healthy": {
+              "precision": 0.17714285714285713,
+              "recall": 0.20666666666666667,
+              "f1": 0.19076923076923077,
+              "support": 150
+            },
+            "Mild_Stress": {
+              "precision": 0.21656050955414013,
+              "recall": 0.22666666666666666,
+              "f1": 0.22149837133550487,
+              "support": 150
+            },
+            "Moderate_Stress": {
+              "precision": 0.2222222222222222,
+              "recall": 0.21333333333333335,
+              "f1": 0.21768707482993196,
+              "support": 150
+            },
+            "Severe_Stress": {
+              "precision": 0.04838709677419355,
+              "recall": 0.04,
+              "f1": 0.043795620437956206,
+              "support": 150
+            }
+          },
+          "confusion_matrix": [
+            [
+              31,
+              43,
+              31,
+              45
+            ],
+            [
+              45,
+              34,
+              34,
+              37
+            ],
+            [
+              38,
+              44,
+              32,
+              36
+            ],
+            [
+              61,
+              36,
+              47,
+              6
+            ]
+          ],
+          "class_names": [
+            "Healthy",
+            "Mild_Stress",
+            "Moderate_Stress",
+            "Severe_Stress"
+          ],
+          "n_samples": 600
+        },
+        "train_seconds": 7.5,
+        "best_epoch": 2
+      },
+      {
+        "id": "speech_only",
+        "modalities": [
+          "speech"
+        ],
+        "fusion": "none",
+        "modality_dropout": false,
+        "test_set": "standard",
+        "macro_f1": 0.5741740503540866,
+        "accuracy": 0.5833333333333334,
+        "weighted_f1": 0.5741740503540865,
+        "roc_auc": 0.8271148148148149,
+        "regression": {
+          "Depression_Score": {
+            "mae": 7.442373728752136,
+            "mse": 84.63606331613089,
+            "rmse": 9.19978604730191,
+            "r2": 0.1495192601433858,
+            "explained_variance": 0.1504655214018379
+          },
+          "Anxiety_Score": {
+            "mae": 5.88738323132197,
+            "mse": 49.283344290585056,
+            "rmse": 7.020209704174445,
+            "r2": 0.08552763298551813,
+            "explained_variance": 0.10207879395933528
+          },
+          "Stress_Score": {
+            "mae": 8.755775144894917,
+            "mse": 111.7970366686717,
+            "rmse": 10.573411779963537,
+            "r2": 0.18186987123984544,
+            "explained_variance": 0.1963825808764028
+          }
+        },
+        "regression_averaged": {
+          "mae": 7.361844034989676,
+          "mse": 81.90548142512921,
+          "rmse": 8.931135843813296,
+          "r2": 0.1389722547895831,
+          "explained_variance": 0.14964229874585866
+        },
+        "mean_alpha": {
+          "speech": 1.0
+        },
+        "classification_full": {
+          "accuracy": 0.5833333333333334,
+          "macro_f1": 0.5741740503540866,
+          "weighted_f1": 0.5741740503540865,
+          "precision_macro": 0.5829810340146608,
+          "recall_macro": 0.5833333333333334,
+          "roc_auc_ovr_macro": 0.8271148148148149,
+          "per_class": {
+            "Healthy": {
+              "precision": 0.5157894736842106,
+              "recall": 0.6533333333333333,
+              "f1": 0.5764705882352941,
+              "support": 150
+            },
+            "Mild_Stress": {
+              "precision": 0.5368421052631579,
+              "recall": 0.34,
+              "f1": 0.4163265306122449,
+              "support": 150
+            },
+            "Moderate_Stress": {
+              "precision": 0.6271186440677966,
+              "recall": 0.74,
+              "f1": 0.6788990825688074,
+              "support": 150
+            },
+            "Severe_Stress": {
+              "precision": 0.6521739130434783,
+              "recall": 0.6,
+              "f1": 0.625,
+              "support": 150
+            }
+          },
+          "confusion_matrix": [
+            [
+              98,
+              38,
+              10,
+              4
+            ],
+            [
+              46,
+              51,
+              16,
+              37
+            ],
+            [
+              26,
+              6,
+              111,
+              7
+            ],
+            [
+              20,
+              0,
+              40,
+              90
+            ]
+          ],
+          "class_names": [
+            "Healthy",
+            "Mild_Stress",
+            "Moderate_Stress",
+            "Severe_Stress"
+          ],
+          "n_samples": 600
+        },
+        "train_seconds": 12.0,
+        "best_epoch": 8
+      },
+      {
+        "id": "facial_only",
+        "modalities": [
+          "facial"
+        ],
+        "fusion": "none",
+        "modality_dropout": false,
+        "test_set": "standard",
+        "macro_f1": 0.3341511598183265,
+        "accuracy": 0.33666666666666667,
+        "weighted_f1": 0.3341511598183265,
+        "roc_auc": 0.6084222222222222,
+        "regression": {
+          "Depression_Score": {
+            "mae": 9.013247590065003,
+            "mse": 115.73048016898895,
+            "rmse": 10.757810193946952,
+            "r2": -0.16293859309644554,
+            "explained_variance": -0.1583630660057027
+          },
+          "Anxiety_Score": {
+            "mae": 6.649432286421458,
+            "mse": 58.867476337422886,
+            "rmse": 7.672514342601315,
+            "r2": -0.09230980976135061,
+            "explained_variance": -0.05260184838103088
+          },
+          "Stress_Score": {
+            "mae": 10.539315814971923,
+            "mse": 152.61999827124345,
+            "rmse": 12.353946667816057,
+            "r2": -0.11687234794137158,
+            "explained_variance": -0.09114294640356269
+          }
+        },
+        "regression_averaged": {
+          "mae": 8.733998563819462,
+          "mse": 109.07265159255176,
+          "rmse": 10.261423734788108,
+          "r2": -0.12404025026638925,
+          "explained_variance": -0.10070262026343209
+        },
+        "mean_alpha": {
+          "facial": 1.0
+        },
+        "classification_full": {
+          "accuracy": 0.33666666666666667,
+          "macro_f1": 0.3341511598183265,
+          "weighted_f1": 0.3341511598183265,
+          "precision_macro": 0.33463934440369864,
+          "recall_macro": 0.33666666666666667,
+          "roc_auc_ovr_macro": 0.6084222222222222,
+          "per_class": {
+            "Healthy": {
+              "precision": 0.36875,
+              "recall": 0.3933333333333333,
+              "f1": 0.38064516129032255,
+              "support": 150
+            },
+            "Mild_Stress": {
+              "precision": 0.3575757575757576,
+              "recall": 0.3933333333333333,
+              "f1": 0.3746031746031746,
+              "support": 150
+            },
+            "Moderate_Stress": {
+              "precision": 0.3018867924528302,
+              "recall": 0.32,
+              "f1": 0.3106796116504854,
+              "support": 150
+            },
+            "Severe_Stress": {
+              "precision": 0.3103448275862069,
+              "recall": 0.24,
+              "f1": 0.2706766917293233,
+              "support": 150
+            }
+          },
+          "confusion_matrix": [
+            [
+              59,
+              36,
+              31,
+              24
+            ],
+            [
+              29,
+              59,
+              40,
+              22
+            ],
+            [
+              31,
+              37,
+              48,
+              34
+            ],
+            [
+              41,
+              33,
+              40,
+              36
+            ]
+          ],
+          "class_names": [
+            "Healthy",
+            "Mild_Stress",
+            "Moderate_Stress",
+            "Severe_Stress"
+          ],
+          "n_samples": 600
+        },
+        "train_seconds": 18.9,
+        "best_epoch": 20
+      },
+      {
+        "id": "numeric_speech",
+        "modalities": [
+          "numeric",
+          "speech"
+        ],
+        "fusion": "attention",
+        "modality_dropout": false,
+        "test_set": "standard",
+        "macro_f1": 0.48547946283662247,
+        "accuracy": 0.5066666666666667,
+        "weighted_f1": 0.4854794628366224,
+        "roc_auc": 0.7559962962962963,
+        "regression": {
+          "Depression_Score": {
+            "mae": 9.070612853368123,
+            "mse": 106.45108643326797,
+            "rmse": 10.31751357805106,
+            "r2": -0.06969293231589901,
+            "explained_variance": 0.06628818621061816
+          },
+          "Anxiety_Score": {
+            "mae": 6.574547195434571,
+            "mse": 56.29388736311863,
+            "rmse": 7.502925253733948,
+            "r2": -0.044555826444435453,
+            "explained_variance": 0.04936437567158669
+          },
+          "Stress_Score": {
+            "mae": 10.399426697095235,
+            "mse": 139.22252763633168,
+            "rmse": 11.799259622380196,
+            "r2": -0.018829728009637225,
+            "explained_variance": 0.056944327703028264
+          }
+        },
+        "regression_averaged": {
+          "mae": 8.68152891529931,
+          "mse": 100.65583381090609,
+          "rmse": 9.873232818055067,
+          "r2": -0.04435949558999056,
+          "explained_variance": 0.05753229652841104
+        },
+        "mean_alpha": {
+          "numeric": 0.4208967983722687,
+          "speech": 0.5791031718254089
+        },
+        "classification_full": {
+          "accuracy": 0.5066666666666667,
+          "macro_f1": 0.48547946283662247,
+          "weighted_f1": 0.4854794628366224,
+          "precision_macro": 0.5025085595247917,
+          "recall_macro": 0.5066666666666666,
+          "roc_auc_ovr_macro": 0.7559962962962963,
+          "per_class": {
+            "Healthy": {
+              "precision": 0.5955882352941176,
+              "recall": 0.54,
+              "f1": 0.5664335664335665,
+              "support": 150
+            },
+            "Mild_Stress": {
+              "precision": 0.42857142857142855,
+              "recall": 0.18,
+              "f1": 0.2535211267605634,
+              "support": 150
+            },
+            "Moderate_Stress": {
+              "precision": 0.4423963133640553,
+              "recall": 0.64,
+              "f1": 0.5231607629427792,
+              "support": 150
+            },
+            "Severe_Stress": {
+              "precision": 0.5434782608695652,
+              "recall": 0.6666666666666666,
+              "f1": 0.5988023952095808,
+              "support": 150
+            }
+          },
+          "confusion_matrix": [
+            [
+              81,
+              13,
+              38,
+              18
+            ],
+            [
+              42,
+              27,
+              39,
+              42
+            ],
+            [
+              13,
+              17,
+              96,
+              24
+            ],
+            [
+              0,
+              6,
+              44,
+              100
+            ]
+          ],
+          "class_names": [
+            "Healthy",
+            "Mild_Stress",
+            "Moderate_Stress",
+            "Severe_Stress"
+          ],
+          "n_samples": 600
+        },
+        "train_seconds": 7.9,
+        "best_epoch": 1
+      },
+      {
+        "id": "numeric_facial",
+        "modalities": [
+          "numeric",
+          "facial"
+        ],
+        "fusion": "attention",
+        "modality_dropout": false,
+        "test_set": "standard",
+        "macro_f1": 0.2600061700156261,
+        "accuracy": 0.29,
+        "weighted_f1": 0.26000617001562604,
+        "roc_auc": 0.5201518518518519,
+        "regression": {
+          "Depression_Score": {
+            "mae": 9.744354020754496,
+            "mse": 130.14850747476314,
+            "rmse": 11.408264875727735,
+            "r2": -0.30782073966422696,
+            "explained_variance": -0.23994855238783175
+          },
+          "Anxiety_Score": {
+            "mae": 6.955690779685974,
+            "mse": 64.07152413378559,
+            "rmse": 8.004469010108389,
+            "r2": -0.1888730193994077,
+            "explained_variance": -0.10053054775839687
+          },
+          "Stress_Score": {
+            "mae": 11.130008263587952,
+            "mse": 161.45118678046373,
+            "rmse": 12.706344351561693,
+            "r2": -0.18149893919500393,
+            "explained_variance": -0.08439065775179211
+          }
+        },
+        "regression_averaged": {
+          "mae": 9.27668435467614,
+          "mse": 118.55707279633748,
+          "rmse": 10.706359412465938,
+          "r2": -0.22606423275287954,
+          "explained_variance": -0.14162325263267359
+        },
+        "mean_alpha": {
+          "numeric": 0.5796861052513123,
+          "facial": 0.4203139841556549
+        },
+        "classification_full": {
+          "accuracy": 0.29,
+          "macro_f1": 0.2600061700156261,
+          "weighted_f1": 0.26000617001562604,
+          "precision_macro": 0.24180671749600702,
+          "recall_macro": 0.29000000000000004,
+          "roc_auc_ovr_macro": 0.5201518518518519,
+          "per_class": {
+            "Healthy": {
+              "precision": 0.3128205128205128,
+              "recall": 0.4066666666666667,
+              "f1": 0.3536231884057971,
+              "support": 150
+            },
+            "Mild_Stress": {
+              "precision": 0.33170731707317075,
+              "recall": 0.4533333333333333,
+              "f1": 0.38309859154929576,
+              "support": 150
+            },
+            "Moderate_Stress": {
+              "precision": 0.2792207792207792,
+              "recall": 0.2866666666666667,
+              "f1": 0.28289473684210525,
+              "support": 150
+            },
+            "Severe_Stress": {
+              "precision": 0.043478260869565216,
+              "recall": 0.013333333333333334,
+              "f1": 0.02040816326530612,
+              "support": 150
+            }
+          },
+          "confusion_matrix": [
+            [
+              61,
+              45,
+              28,
+              16
+            ],
+            [
+              43,
+              68,
+              27,
+              12
+            ],
+            [
+              30,
+              61,
+              43,
+              16
+            ],
+            [
+              61,
+              31,
+              56,
+              2
+            ]
+          ],
+          "class_names": [
+            "Healthy",
+            "Mild_Stress",
+            "Moderate_Stress",
+            "Severe_Stress"
+          ],
+          "n_samples": 600
+        },
+        "train_seconds": 13.0,
+        "best_epoch": 7
+      },
+      {
+        "id": "speech_facial",
+        "modalities": [
+          "speech",
+          "facial"
+        ],
+        "fusion": "attention",
+        "modality_dropout": false,
+        "test_set": "standard",
+        "macro_f1": 0.5221451616784885,
+        "accuracy": 0.5483333333333333,
+        "weighted_f1": 0.5221451616784885,
+        "roc_auc": 0.7951222222222222,
+        "regression": {
+          "Depression_Score": {
+            "mae": 8.312700826327006,
+            "mse": 95.5676197781086,
+            "rmse": 9.775869259462741,
+            "r2": 0.03967154436718179,
+            "explained_variance": 0.04081756386530133
+          },
+          "Anxiety_Score": {
+            "mae": 6.5218225685755415,
+            "mse": 55.6702381956722,
+            "rmse": 7.461249104250052,
+            "r2": -0.032983764147309635,
+            "explained_variance": 0.027803108266391208
+          },
+          "Stress_Score": {
+            "mae": 10.696358127593994,
+            "mse": 148.9206246900446,
+            "rmse": 12.203303843223956,
+            "r2": -0.08980035145109033,
+            "explained_variance": 0.05805328422023215
+          }
+        },
+        "regression_averaged": {
+          "mae": 8.510293840832182,
+          "mse": 100.05282755460847,
+          "rmse": 9.813474068978916,
+          "r2": -0.02770419041040606,
+          "explained_variance": 0.04222465211730823
+        },
+        "mean_alpha": {
+          "speech": 0.6024507880210876,
+          "facial": 0.39754927158355713
+        },
+        "classification_full": {
+          "accuracy": 0.5483333333333333,
+          "macro_f1": 0.5221451616784885,
+          "weighted_f1": 0.5221451616784885,
+          "precision_macro": 0.5159966982157291,
+          "recall_macro": 0.5483333333333333,
+          "roc_auc_ovr_macro": 0.7951222222222222,
+          "per_class": {
+            "Healthy": {
+              "precision": 0.6357615894039735,
+              "recall": 0.64,
+              "f1": 0.6378737541528239,
+              "support": 150
+            },
+            "Mild_Stress": {
+              "precision": 0.3116883116883117,
+              "recall": 0.16,
+              "f1": 0.21145374449339208,
+              "support": 150
+            },
+            "Moderate_Stress": {
+              "precision": 0.46368715083798884,
+              "recall": 0.5533333333333333,
+              "f1": 0.5045592705167173,
+              "support": 150
+            },
+            "Severe_Stress": {
+              "precision": 0.6528497409326425,
+              "recall": 0.84,
+              "f1": 0.7346938775510204,
+              "support": 150
+            }
+          },
+          "confusion_matrix": [
+            [
+              96,
+              18,
+              26,
+              10
+            ],
+            [
+              34,
+              24,
+              56,
+              36
+            ],
+            [
+              13,
+              33,
+              83,
+              21
+            ],
+            [
+              8,
+              2,
+              14,
+              126
+            ]
+          ],
+          "class_names": [
+            "Healthy",
+            "Mild_Stress",
+            "Moderate_Stress",
+            "Severe_Stress"
+          ],
+          "n_samples": 600
+        },
+        "train_seconds": 7.9,
+        "best_epoch": 1
+      },
+      {
+        "id": "all_concat",
+        "modalities": [
+          "numeric",
+          "speech",
+          "facial"
+        ],
+        "fusion": "concat",
+        "modality_dropout": false,
+        "test_set": "standard",
+        "macro_f1": 0.4658051356707159,
+        "accuracy": 0.4816666666666667,
+        "weighted_f1": 0.4658051356707159,
+        "roc_auc": 0.7663592592592592,
+        "regression": {
+          "Depression_Score": {
+            "mae": 7.771814250946045,
+            "mse": 87.7780403291244,
+            "rmse": 9.368993560096218,
+            "r2": 0.11794653771368013,
+            "explained_variance": 0.13674326444114893
+          },
+          "Anxiety_Score": {
+            "mae": 6.803194123903911,
+            "mse": 61.819389494044955,
+            "rmse": 7.862530730880799,
+            "r2": -0.14708375114894978,
+            "explained_variance": 0.002190030141959176
+          },
+          "Stress_Score": {
+            "mae": 9.399247501691182,
+            "mse": 118.66008217740276,
+            "rmse": 10.89312086490381,
+            "r2": 0.1316461401548661,
+            "explained_variance": 0.13697323374456838
+          }
+        },
+        "regression_averaged": {
+          "mae": 7.991418625513712,
+          "mse": 89.41917066685737,
+          "rmse": 9.374881718626943,
+          "r2": 0.03416964223986548,
+          "explained_variance": 0.09196884277589217
+        },
+        "mean_alpha": {
+          "numeric": 0.3333333134651184,
+          "speech": 0.3333333134651184,
+          "facial": 0.3333333134651184
+        },
+        "classification_full": {
+          "accuracy": 0.4816666666666667,
+          "macro_f1": 0.4658051356707159,
+          "weighted_f1": 0.4658051356707159,
+          "precision_macro": 0.5013601509250243,
+          "recall_macro": 0.4816666666666667,
+          "roc_auc_ovr_macro": 0.7663592592592592,
+          "per_class": {
+            "Healthy": {
+              "precision": 0.558974358974359,
+              "recall": 0.7266666666666667,
+              "f1": 0.6318840579710145,
+              "support": 150
+            },
+            "Mild_Stress": {
+              "precision": 0.5625,
+              "recall": 0.3,
+              "f1": 0.391304347826087,
+              "support": 150
+            },
+            "Moderate_Stress": {
+              "precision": 0.38396624472573837,
+              "recall": 0.6066666666666667,
+              "f1": 0.4702842377260982,
+              "support": 150
+            },
+            "Severe_Stress": {
+              "precision": 0.5,
+              "recall": 0.29333333333333333,
+              "f1": 0.3697478991596639,
+              "support": 150
+            }
+          },
+          "confusion_matrix": [
+            [
+              109,
+              16,
+              16,
+              9
+            ],
+            [
+              40,
+              45,
+              48,
+              17
+            ],
+            [
+              22,
+              19,
+              91,
+              18
+            ],
+            [
+              24,
+              0,
+              82,
+              44
+            ]
+          ],
+          "class_names": [
+            "Healthy",
+            "Mild_Stress",
+            "Moderate_Stress",
+            "Severe_Stress"
+          ],
+          "n_samples": 600
+        },
+        "train_seconds": 6.0,
+        "best_epoch": 2
+      },
+      {
+        "id": "all_attention",
+        "modalities": [
+          "numeric",
+          "speech",
+          "facial"
+        ],
+        "fusion": "attention",
+        "modality_dropout": false,
+        "test_set": "standard",
+        "macro_f1": 0.5187068314524157,
+        "accuracy": 0.5416666666666666,
+        "weighted_f1": 0.5187068314524157,
+        "roc_auc": 0.7912592592592593,
+        "regression": {
+          "Depression_Score": {
+            "mae": 7.346873356501262,
+            "mse": 81.94725535249421,
+            "rmse": 9.052472333704987,
+            "r2": 0.17653823168633842,
+            "explained_variance": 0.17897190304231403
+          },
+          "Anxiety_Score": {
+            "mae": 6.099705777168274,
+            "mse": 50.317081877509544,
+            "rmse": 7.093453452128204,
+            "r2": 0.06634621436236543,
+            "explained_variance": 0.08990880396524159
+          },
+          "Stress_Score": {
+            "mae": 10.274447595278422,
+            "mse": 138.49319489593924,
+            "rmse": 11.768313171221237,
+            "r2": -0.013492474835613777,
+            "explained_variance": 0.15734877497050503
+          }
+        },
+        "regression_averaged": {
+          "mae": 7.90700890964932,
+          "mse": 90.25251070864766,
+          "rmse": 9.304746319018143,
+          "r2": 0.07646399040436336,
+          "explained_variance": 0.14207649399268688
+        },
+        "mean_alpha": {
+          "numeric": 0.2181839495897293,
+          "speech": 0.5740428566932678,
+          "facial": 0.20777320861816406
+        },
+        "classification_full": {
+          "accuracy": 0.5416666666666666,
+          "macro_f1": 0.5187068314524157,
+          "weighted_f1": 0.5187068314524157,
+          "precision_macro": 0.5275738675650468,
+          "recall_macro": 0.5416666666666667,
+          "roc_auc_ovr_macro": 0.7912592592592593,
+          "per_class": {
+            "Healthy": {
+              "precision": 0.55,
+              "recall": 0.7333333333333333,
+              "f1": 0.6285714285714286,
+              "support": 150
+            },
+            "Mild_Stress": {
+              "precision": 0.44776119402985076,
+              "recall": 0.2,
+              "f1": 0.2764976958525346,
+              "support": 150
+            },
+            "Moderate_Stress": {
+              "precision": 0.5088757396449705,
+              "recall": 0.5733333333333334,
+              "f1": 0.5391849529780565,
+              "support": 150
+            },
+            "Severe_Stress": {
+              "precision": 0.6036585365853658,
+              "recall": 0.66,
+              "f1": 0.6305732484076433,
+              "support": 150
+            }
+          },
+          "confusion_matrix": [
+            [
+              110,
+              18,
+              11,
+              11
+            ],
+            [
+              49,
+              30,
+              37,
+              34
+            ],
+            [
+              26,
+              18,
+              86,
+              20
+            ],
+            [
+              15,
+              1,
+              35,
+              99
+            ]
+          ],
+          "class_names": [
+            "Healthy",
+            "Mild_Stress",
+            "Moderate_Stress",
+            "Severe_Stress"
+          ],
+          "n_samples": 600
+        },
+        "train_seconds": 9.7,
+        "best_epoch": 2
+      },
+      {
+        "id": "all_attention_mdrop",
+        "modalities": [
+          "numeric",
+          "speech",
+          "facial"
+        ],
+        "fusion": "attention",
+        "modality_dropout": true,
+        "test_set": "standard",
+        "macro_f1": 0.5329151317445825,
+        "accuracy": 0.55,
+        "weighted_f1": 0.5329151317445824,
+        "roc_auc": 0.8086814814814816,
+        "regression": {
+          "Depression_Score": {
+            "mae": 7.5498770570755,
+            "mse": 83.12113928911084,
+            "rmse": 9.11707953728116,
+            "r2": 0.16474224732928677,
+            "explained_variance": 0.17931487579343452
+          },
+          "Anxiety_Score": {
+            "mae": 6.267894539833069,
+            "mse": 52.250137016126914,
+            "rmse": 7.228425624997944,
+            "r2": 0.03047759518429083,
+            "explained_variance": 0.09974018607307678
+          },
+          "Stress_Score": {
+            "mae": 9.665957036018371,
+            "mse": 124.69131107854477,
+            "rmse": 11.166526365819621,
+            "r2": 0.08750963864725492,
+            "explained_variance": 0.15348836385951448
+          }
+        },
+        "regression_averaged": {
+          "mae": 7.82790954430898,
+          "mse": 86.68752912792752,
+          "rmse": 9.170677176032909,
+          "r2": 0.09424316038694418,
+          "explained_variance": 0.14418114190867526
+        },
+        "mean_alpha": {
+          "numeric": 0.20387178659439087,
+          "speech": 0.5780160427093506,
+          "facial": 0.21811218559741974
+        },
+        "classification_full": {
+          "accuracy": 0.55,
+          "macro_f1": 0.5329151317445825,
+          "weighted_f1": 0.5329151317445824,
+          "precision_macro": 0.5461657882396934,
+          "recall_macro": 0.55,
+          "roc_auc_ovr_macro": 0.8086814814814816,
+          "per_class": {
+            "Healthy": {
+              "precision": 0.5536723163841808,
+              "recall": 0.6533333333333333,
+              "f1": 0.599388379204893,
+              "support": 150
+            },
+            "Mild_Stress": {
+              "precision": 0.5,
+              "recall": 0.24,
+              "f1": 0.32432432432432434,
+              "support": 150
+            },
+            "Moderate_Stress": {
+              "precision": 0.5076142131979695,
+              "recall": 0.6666666666666666,
+              "f1": 0.5763688760806917,
+              "support": 150
+            },
+            "Severe_Stress": {
+              "precision": 0.6233766233766234,
+              "recall": 0.64,
+              "f1": 0.631578947368421,
+              "support": 150
+            }
+          },
+          "confusion_matrix": [
+            [
+              98,
+              17,
+              21,
+              14
+            ],
+            [
+              50,
+              36,
+              30,
+              34
+            ],
+            [
+              22,
+              18,
+              100,
+              10
+            ],
+            [
+              7,
+              1,
+              46,
+              96
+            ]
+          ],
+          "class_names": [
+            "Healthy",
+            "Mild_Stress",
+            "Moderate_Stress",
+            "Severe_Stress"
+          ],
+          "n_samples": 600
+        },
+        "train_seconds": 11.0,
+        "best_epoch": 2
+      },
+      {
+        "id": "shuffled_control",
+        "modalities": [
+          "numeric",
+          "speech",
+          "facial"
+        ],
+        "fusion": "attention",
+        "modality_dropout": true,
+        "test_set": "shuffled",
+        "macro_f1": 0.22350668094186502,
+        "accuracy": 0.2683333333333333,
+        "weighted_f1": 0.27571272504759087,
+        "roc_auc": 0.486416712703319,
+        "regression": {
+          "Depression_Score": {
+            "mae": 9.196162932713827,
+            "mse": 123.48450812181764,
+            "rmse": 11.112358351035015,
+            "r2": -0.27650631132537673,
+            "explained_variance": -0.25660394106655793
+          },
+          "Anxiety_Score": {
+            "mae": 6.735964628855387,
+            "mse": 60.78689698823952,
+            "rmse": 7.7965952176728734,
+            "r2": -0.1417896179917706,
+            "explained_variance": -0.13245138715888038
+          },
+          "Stress_Score": {
+            "mae": 10.617449474334716,
+            "mse": 156.684503746627,
+            "rmse": 12.517368083851613,
+            "r2": -0.1882130580910788,
+            "explained_variance": -0.17218171012089645
+          }
+        },
+        "regression_averaged": {
+          "mae": 8.849859011967977,
+          "mse": 113.65196961889473,
+          "rmse": 10.475440550853166,
+          "r2": -0.2021696624694087,
+          "explained_variance": -0.1870790127821116
+        },
+        "mean_alpha": {
+          "numeric": 0.20991845428943634,
+          "speech": 0.5764952301979065,
+          "facial": 0.2135862410068512
+        },
+        "classification_full": {
+          "accuracy": 0.2683333333333333,
+          "macro_f1": 0.22350668094186502,
+          "weighted_f1": 0.27571272504759087,
+          "precision_macro": 0.2496370283326805,
+          "recall_macro": 0.25477920418521766,
+          "roc_auc_ovr_macro": 0.486416712703319,
+          "per_class": {
+            "Healthy": {
+              "precision": 0.4106280193236715,
+              "recall": 0.36637931034482757,
+              "f1": 0.38724373576309795,
+              "support": 232
+            },
+            "Mild_Stress": {
+              "precision": 0.32,
+              "recall": 0.11707317073170732,
+              "f1": 0.17142857142857143,
+              "support": 205
+            },
+            "Moderate_Stress": {
+              "precision": 0.2318840579710145,
+              "recall": 0.3356643356643357,
+              "f1": 0.2742857142857143,
+              "support": 143
+            },
+            "Severe_Stress": {
+              "precision": 0.036036036036036036,
+              "recall": 0.2,
+              "f1": 0.061068702290076333,
+              "support": 20
+            }
+          },
+          "confusion_matrix": [
+            [
+              85,
+              24,
+              75,
+              48
+            ],
+            [
+              67,
+              24,
+              76,
+              38
+            ],
+            [
+              50,
+              24,
+              48,
+              21
+            ],
+            [
+              5,
+              3,
+              8,
+              4
+            ]
+          ],
+          "class_names": [
+            "Healthy",
+            "Mild_Stress",
+            "Moderate_Stress",
+            "Severe_Stress"
+          ],
+          "n_samples": 600
+        },
+        "train_seconds": 0.1,
+        "best_epoch": 2
+      }
+    ],
+    "highlight_row": "shuffled_control",
+    "control_experiment": {
+      "macro_f1_conditioned": 0.5329151317445825,
+      "macro_f1_shuffled": 0.22350668094186502,
+      "absolute_drop": 0.3094084508027175,
+      "relative_drop": 0.5805961069069661
+    },
+    "missing_modality": {
+      "all_present": {
+        "accuracy": 0.55,
+        "macro_f1": 0.5329151317445825,
+        "weighted_f1": 0.5329151317445824,
+        "precision_macro": 0.5461657882396934,
+        "recall_macro": 0.55,
+        "roc_auc_ovr_macro": 0.8086814814814816,
+        "per_class": {
+          "Healthy": {
+            "precision": 0.5536723163841808,
+            "recall": 0.6533333333333333,
+            "f1": 0.599388379204893,
+            "support": 150
+          },
+          "Mild_Stress": {
+            "precision": 0.5,
+            "recall": 0.24,
+            "f1": 0.32432432432432434,
+            "support": 150
+          },
+          "Moderate_Stress": {
+            "precision": 0.5076142131979695,
+            "recall": 0.6666666666666666,
+            "f1": 0.5763688760806917,
+            "support": 150
+          },
+          "Severe_Stress": {
+            "precision": 0.6233766233766234,
+            "recall": 0.64,
+            "f1": 0.631578947368421,
+            "support": 150
+          }
+        },
+        "confusion_matrix": [
+          [
+            98,
+            17,
+            21,
+            14
+          ],
+          [
+            50,
+            36,
+            30,
+            34
+          ],
+          [
+            22,
+            18,
+            100,
+            10
+          ],
+          [
+            7,
+            1,
+            46,
+            96
+          ]
+        ],
+        "class_names": [
+          "Healthy",
+          "Mild_Stress",
+          "Moderate_Stress",
+          "Severe_Stress"
+        ],
+        "n_samples": 600
+      },
+      "without_numeric": {
+        "accuracy": 0.6083333333333333,
+        "macro_f1": 0.5853445265949456,
+        "weighted_f1": 0.5853445265949456,
+        "precision_macro": 0.6136594154977979,
+        "recall_macro": 0.6083333333333333,
+        "roc_auc_ovr_macro": 0.8377592592592593,
+        "per_class": {
+          "Healthy": {
+            "precision": 0.5520833333333334,
+            "recall": 0.7066666666666667,
+            "f1": 0.6198830409356725,
+            "support": 150
+          },
+          "Mild_Stress": {
+            "precision": 0.6206896551724138,
+            "recall": 0.24,
+            "f1": 0.34615384615384615,
+            "support": 150
+          },
+          "Moderate_Stress": {
+            "precision": 0.5806451612903226,
+            "recall": 0.72,
+            "f1": 0.6428571428571429,
+            "support": 150
+          },
+          "Severe_Stress": {
+            "precision": 0.7012195121951219,
+            "recall": 0.7666666666666667,
+            "f1": 0.732484076433121,
+            "support": 150
+          }
+        },
+        "confusion_matrix": [
+          [
+            106,
+            10,
+            21,
+            13
+          ],
+          [
+            54,
+            36,
+            30,
+            30
+          ],
+          [
+            25,
+            11,
+            108,
+            6
+          ],
+          [
+            7,
+            1,
+            27,
+            115
+          ]
+        ],
+        "class_names": [
+          "Healthy",
+          "Mild_Stress",
+          "Moderate_Stress",
+          "Severe_Stress"
+        ],
+        "n_samples": 600,
+        "delta_macro_f1": 0.05242939485036313,
+        "mean_alpha": {
+          "numeric": 0.0,
+          "speech": 0.721078634262085,
+          "facial": 0.27892136573791504
+        }
+      },
+      "without_speech": {
+        "accuracy": 0.26,
+        "macro_f1": 0.2537702961355111,
+        "weighted_f1": 0.2537702961355111,
+        "precision_macro": 0.2599675507868186,
+        "recall_macro": 0.26,
+        "roc_auc_ovr_macro": 0.487388888888889,
+        "per_class": {
+          "Healthy": {
+            "precision": 0.36,
+            "recall": 0.24,
+            "f1": 0.288,
+            "support": 150
+          },
+          "Mild_Stress": {
+            "precision": 0.3087557603686636,
+            "recall": 0.44666666666666666,
+            "f1": 0.3651226158038147,
+            "support": 150
+          },
+          "Moderate_Stress": {
+            "precision": 0.25517241379310346,
+            "recall": 0.24666666666666667,
+            "f1": 0.25084745762711863,
+            "support": 150
+          },
+          "Severe_Stress": {
+            "precision": 0.11594202898550725,
+            "recall": 0.10666666666666667,
+            "f1": 0.1111111111111111,
+            "support": 150
+          }
+        },
+        "confusion_matrix": [
+          [
+            36,
+            49,
+            27,
+            38
+          ],
+          [
+            16,
+            67,
+            25,
+            42
+          ],
+          [
+            20,
+            51,
+            37,
+            42
+          ],
+          [
+            28,
+            50,
+            56,
+            16
+          ]
+        ],
+        "class_names": [
+          "Healthy",
+          "Mild_Stress",
+          "Moderate_Stress",
+          "Severe_Stress"
+        ],
+        "n_samples": 600,
+        "delta_macro_f1": -0.2791448356090714,
+        "mean_alpha": {
+          "numeric": 0.48503535985946655,
+          "speech": 0.0,
+          "facial": 0.5149646401405334
+        }
+      },
+      "without_facial": {
+        "accuracy": 0.5016666666666667,
+        "macro_f1": 0.45116139110312203,
+        "weighted_f1": 0.451161391103122,
+        "precision_macro": 0.4619541897476479,
+        "recall_macro": 0.5016666666666667,
+        "roc_auc_ovr_macro": 0.7927333333333333,
+        "per_class": {
+          "Healthy": {
+            "precision": 0.515,
+            "recall": 0.6866666666666666,
+            "f1": 0.5885714285714285,
+            "support": 150
+          },
+          "Mild_Stress": {
+            "precision": 0.2916666666666667,
+            "recall": 0.04666666666666667,
+            "f1": 0.08045977011494253,
+            "support": 150
+          },
+          "Moderate_Stress": {
+            "precision": 0.452914798206278,
+            "recall": 0.6733333333333333,
+            "f1": 0.5415549597855228,
+            "support": 150
+          },
+          "Severe_Stress": {
+            "precision": 0.5882352941176471,
+            "recall": 0.6,
+            "f1": 0.594059405940594,
+            "support": 150
+          }
+        },
+        "confusion_matrix": [
+          [
+            103,
+            6,
+            24,
+            17
+          ],
+          [
+            61,
+            7,
+            47,
+            35
+          ],
+          [
+            27,
+            11,
+            101,
+            11
+          ],
+          [
+            9,
+            0,
+            51,
+            90
+          ]
+        ],
+        "class_names": [
+          "Healthy",
+          "Mild_Stress",
+          "Moderate_Stress",
+          "Severe_Stress"
+        ],
+        "n_samples": 600,
+        "delta_macro_f1": -0.08175374064146046,
+        "mean_alpha": {
+          "numeric": 0.26397329568862915,
+          "speech": 0.7360267043113708,
+          "facial": 0.0
+        }
+      },
+      "note": "The model was trained with all three modalities and modality dropout p=0.15, then evaluated with one branch zeroed and masked out of the attention softmax. This measures graceful degradation of the deployed system, which is a different question from training without a modality (the single-modality ablation rows answer that)."
+    },
+    "protocol": "Every row is trained and evaluated on the identical test participants, through the same fusion trunk and heads, so the only difference between rows is the ablated component. The control row is the same model as all_attention_mdrop evaluated on the label-shuffled test set."
+  },
+  "confidence_intervals": {
+    "macro_f1": {
+      "point": 0.5329151317445825,
+      "lower": 0.491006442851098,
+      "upper": 0.570918691188057,
+      "std": 0.02015967346242597,
+      "confidence": 0.95,
+      "n_resamples": 300,
+      "n_skipped": 0,
+      "stratified": true
+    },
+    "accuracy": {
+      "point": 0.55,
+      "lower": 0.5107916666666668,
+      "upper": 0.5866666666666667,
+      "std": 0.019408414237383657,
+      "confidence": 0.95,
+      "n_resamples": 300,
+      "n_skipped": 0,
+      "stratified": true
+    },
+    "weighted_f1": {
+      "point": 0.5329151317445824,
+      "lower": 0.491006442851098,
+      "upper": 0.570918691188057,
+      "std": 0.020159673462425972,
+      "confidence": 0.95,
+      "n_resamples": 300,
+      "n_skipped": 0,
+      "stratified": true
+    },
+    "roc_auc_ovr_macro": {
+      "point": 0.8086814814814816,
+      "lower": 0.7851175,
+      "upper": 0.8305529629629629,
+      "std": 0.011276155225330674,
+      "confidence": 0.95,
+      "n_resamples": 300,
+      "n_skipped": 0,
+      "stratified": true
+    }
+  },
+  "regression_confidence_intervals": {
+    "Depression_Score": {
+      "mae": {
+        "point": 7.549877166748047,
+        "lower": 7.146104121208191,
+        "upper": 7.9050155758857725,
+        "std": 0.19259238798958062,
+        "confidence": 0.95,
+        "n_resamples": 300,
+        "n_skipped": 0,
+        "stratified": false
+      },
+      "r2": {
+        "point": 0.16474223136901855,
+        "lower": 0.09909469932317734,
+        "upper": 0.2277866721153259,
+        "std": 0.0348149521757752,
+        "confidence": 0.95,
+        "n_resamples": 300,
+        "n_skipped": 0,
+        "stratified": false
+      }
+    },
+    "Anxiety_Score": {
+      "mae": {
+        "point": 6.267894744873047,
+        "lower": 6.002574610710144,
+        "upper": 6.52308452129364,
+        "std": 0.1350413802137775,
+        "confidence": 0.95,
+        "n_resamples": 300,
+        "n_skipped": 0,
+        "stratified": false
+      },
+      "r2": {
+        "point": 0.030477583408355713,
+        "lower": -0.035681930184364274,
+        "upper": 0.09523204714059826,
+        "std": 0.03455804023620569,
+        "confidence": 0.95,
+        "n_resamples": 300,
+        "n_skipped": 0,
+        "stratified": false
+      }
+    },
+    "Stress_Score": {
+      "mae": {
+        "point": 9.6659574508667,
+        "lower": 9.173881769180298,
+        "upper": 10.132734394073486,
+        "std": 0.241439636651313,
+        "confidence": 0.95,
+        "n_resamples": 300,
+        "n_skipped": 0,
+        "stratified": false
+      },
+      "r2": {
+        "point": 0.08750969171524048,
+        "lower": 0.018153771758079536,
+        "upper": 0.15442673861980438,
+        "std": 0.0345984926804163,
+        "confidence": 0.95,
+        "n_resamples": 300,
+        "n_skipped": 0,
+        "stratified": false
+      }
+    }
+  },
+  "comparisons": {
+    "pairs": {
+      "attention vs concat fusion": {
+        "a": "all_attention",
+        "b": "all_concat",
+        "delta": 0.05290169578169979
+      },
+      "modality dropout": {
+        "a": "all_attention_mdrop",
+        "b": "all_attention",
+        "delta": 0.014208300292166798
+      },
+      "fusion vs numeric alone": {
+        "a": "all_attention_mdrop",
+        "b": "numeric_only",
+        "delta": 0.3644775574014265
+      },
+      "pairing-rule dependence": {
+        "a": "all_attention_mdrop",
+        "b": "shuffled_control",
+        "delta": 0.3094084508027175
+      }
+    },
+    "notes": [
+      "attention vs concat fusion       all_attention 0.5187 vs all_concat 0.4658  delta +0.0529",
+      "modality dropout                 all_attention_mdrop 0.5329 vs all_attention 0.5187  delta +0.0142",
+      "fusion vs numeric alone          all_attention_mdrop 0.5329 vs numeric_only 0.1684  delta +0.3645",
+      "pairing-rule dependence          all_attention_mdrop 0.5329 vs shuffled_control 0.2235  delta +0.3094"
+    ],
+    "caveat": "Deltas smaller than the width of the bootstrap interval on macro-F1 are not resolvable at this test-set size and are not claimed as improvements in the report."
+  },
+  "control_experiment": {
+    "macro_f1_conditioned": 0.5329151317445825,
+    "macro_f1_shuffled": 0.22350668094186502,
+    "absolute_drop": 0.3094084508027175,
+    "relative_drop": 0.5805961069069661
+  },
+  "missing_modality": {
+    "all_present": {
+      "accuracy": 0.55,
+      "macro_f1": 0.5329151317445825,
+      "weighted_f1": 0.5329151317445824,
+      "precision_macro": 0.5461657882396934,
+      "recall_macro": 0.55,
+      "roc_auc_ovr_macro": 0.8086814814814816,
+      "per_class": {
+        "Healthy": {
+          "precision": 0.5536723163841808,
+          "recall": 0.6533333333333333,
+          "f1": 0.599388379204893,
+          "support": 150
+        },
+        "Mild_Stress": {
+          "precision": 0.5,
+          "recall": 0.24,
+          "f1": 0.32432432432432434,
+          "support": 150
+        },
+        "Moderate_Stress": {
+          "precision": 0.5076142131979695,
+          "recall": 0.6666666666666666,
+          "f1": 0.5763688760806917,
+          "support": 150
+        },
+        "Severe_Stress": {
+          "precision": 0.6233766233766234,
+          "recall": 0.64,
+          "f1": 0.631578947368421,
+          "support": 150
+        }
+      },
+      "confusion_matrix": [
+        [
+          98,
+          17,
+          21,
+          14
+        ],
+        [
+          50,
+          36,
+          30,
+          34
+        ],
+        [
+          22,
+          18,
+          100,
+          10
+        ],
+        [
+          7,
+          1,
+          46,
+          96
+        ]
+      ],
+      "class_names": [
+        "Healthy",
+        "Mild_Stress",
+        "Moderate_Stress",
+        "Severe_Stress"
+      ],
+      "n_samples": 600
+    },
+    "without_numeric": {
+      "accuracy": 0.6083333333333333,
+      "macro_f1": 0.5853445265949456,
+      "weighted_f1": 0.5853445265949456,
+      "precision_macro": 0.6136594154977979,
+      "recall_macro": 0.6083333333333333,
+      "roc_auc_ovr_macro": 0.8377592592592593,
+      "per_class": {
+        "Healthy": {
+          "precision": 0.5520833333333334,
+          "recall": 0.7066666666666667,
+          "f1": 0.6198830409356725,
+          "support": 150
+        },
+        "Mild_Stress": {
+          "precision": 0.6206896551724138,
+          "recall": 0.24,
+          "f1": 0.34615384615384615,
+          "support": 150
+        },
+        "Moderate_Stress": {
+          "precision": 0.5806451612903226,
+          "recall": 0.72,
+          "f1": 0.6428571428571429,
+          "support": 150
+        },
+        "Severe_Stress": {
+          "precision": 0.7012195121951219,
+          "recall": 0.7666666666666667,
+          "f1": 0.732484076433121,
+          "support": 150
+        }
+      },
+      "confusion_matrix": [
+        [
+          106,
+          10,
+          21,
+          13
+        ],
+        [
+          54,
+          36,
+          30,
+          30
+        ],
+        [
+          25,
+          11,
+          108,
+          6
+        ],
+        [
+          7,
+          1,
+          27,
+          115
+        ]
+      ],
+      "class_names": [
+        "Healthy",
+        "Mild_Stress",
+        "Moderate_Stress",
+        "Severe_Stress"
+      ],
+      "n_samples": 600,
+      "delta_macro_f1": 0.05242939485036313,
+      "mean_alpha": {
+        "numeric": 0.0,
+        "speech": 0.721078634262085,
+        "facial": 0.27892136573791504
+      }
+    },
+    "without_speech": {
+      "accuracy": 0.26,
+      "macro_f1": 0.2537702961355111,
+      "weighted_f1": 0.2537702961355111,
+      "precision_macro": 0.2599675507868186,
+      "recall_macro": 0.26,
+      "roc_auc_ovr_macro": 0.487388888888889,
+      "per_class": {
+        "Healthy": {
+          "precision": 0.36,
+          "recall": 0.24,
+          "f1": 0.288,
+          "support": 150
+        },
+        "Mild_Stress": {
+          "precision": 0.3087557603686636,
+          "recall": 0.44666666666666666,
+          "f1": 0.3651226158038147,
+          "support": 150
+        },
+        "Moderate_Stress": {
+          "precision": 0.25517241379310346,
+          "recall": 0.24666666666666667,
+          "f1": 0.25084745762711863,
+          "support": 150
+        },
+        "Severe_Stress": {
+          "precision": 0.11594202898550725,
+          "recall": 0.10666666666666667,
+          "f1": 0.1111111111111111,
+          "support": 150
+        }
+      },
+      "confusion_matrix": [
+        [
+          36,
+          49,
+          27,
+          38
+        ],
+        [
+          16,
+          67,
+          25,
+          42
+        ],
+        [
+          20,
+          51,
+          37,
+          42
+        ],
+        [
+          28,
+          50,
+          56,
+          16
+        ]
+      ],
+      "class_names": [
+        "Healthy",
+        "Mild_Stress",
+        "Moderate_Stress",
+        "Severe_Stress"
+      ],
+      "n_samples": 600,
+      "delta_macro_f1": -0.2791448356090714,
+      "mean_alpha": {
+        "numeric": 0.48503535985946655,
+        "speech": 0.0,
+        "facial": 0.5149646401405334
+      }
+    },
+    "without_facial": {
+      "accuracy": 0.5016666666666667,
+      "macro_f1": 0.45116139110312203,
+      "weighted_f1": 0.451161391103122,
+      "precision_macro": 0.4619541897476479,
+      "recall_macro": 0.5016666666666667,
+      "roc_auc_ovr_macro": 0.7927333333333333,
+      "per_class": {
+        "Healthy": {
+          "precision": 0.515,
+          "recall": 0.6866666666666666,
+          "f1": 0.5885714285714285,
+          "support": 150
+        },
+        "Mild_Stress": {
+          "precision": 0.2916666666666667,
+          "recall": 0.04666666666666667,
+          "f1": 0.08045977011494253,
+          "support": 150
+        },
+        "Moderate_Stress": {
+          "precision": 0.452914798206278,
+          "recall": 0.6733333333333333,
+          "f1": 0.5415549597855228,
+          "support": 150
+        },
+        "Severe_Stress": {
+          "precision": 0.5882352941176471,
+          "recall": 0.6,
+          "f1": 0.594059405940594,
+          "support": 150
+        }
+      },
+      "confusion_matrix": [
+        [
+          103,
+          6,
+          24,
+          17
+        ],
+        [
+          61,
+          7,
+          47,
+          35
+        ],
+        [
+          27,
+          11,
+          101,
+          11
+        ],
+        [
+          9,
+          0,
+          51,
+          90
+        ]
+      ],
+      "class_names": [
+        "Healthy",
+        "Mild_Stress",
+        "Moderate_Stress",
+        "Severe_Stress"
+      ],
+      "n_samples": 600,
+      "delta_macro_f1": -0.08175374064146046,
+      "mean_alpha": {
+        "numeric": 0.26397329568862915,
+        "speech": 0.7360267043113708,
+        "facial": 0.0
+      }
+    },
+    "note": "The model was trained with all three modalities and modality dropout p=0.15, then evaluated with one branch zeroed and masked out of the attention softmax. This measures graceful degradation of the deployed system, which is a different question from training without a modality (the single-modality ablation rows answer that)."
+  },
+  "dataset": {
+    "numeric": {
+      "n_rows": 4000,
+      "n_features": 18,
+      "class_counts": {
+        "Healthy": 1629,
+        "Mild_Stress": 1237,
+        "Moderate_Stress": 1006,
+        "Severe_Stress": 128
+      },
+      "feature_stats": {
+        "Sleep_Quality": {
+          "mean": 3.00725,
+          "std": 1.4195778378833095,
+          "min": 1.0,
+          "max": 5.0,
+          "median": 3.0,
+          "n_missing": 0
+        },
+        "Social_Engagement": {
+          "mean": 2.95575,
+          "std": 1.4160837760581837,
+          "min": 1.0,
+          "max": 5.0,
+          "median": 3.0,
+          "n_missing": 0
+        },
+        "Daily_App_Usage_Min": {
+          "mean": 250.73375,
+          "std": 131.32402240509032,
+          "min": 30.0,
+          "max": 479.0,
+          "median": 248.0,
+          "n_missing": 0
+        },
+        "Typing_Speed_WPM": {
+          "mean": 53.662,
+          "std": 20.11405975555314,
+          "min": 20.0,
+          "max": 89.0,
+          "median": 53.0,
+          "n_missing": 0
+        },
+        "Session_Frequency": {
+          "mean": 10.1335,
+          "std": 5.398051731006535,
+          "min": 1.0,
+          "max": 19.0,
+          "median": 10.0,
+          "n_missing": 0
+        },
+        "Idle_Time_Min": {
+          "mean": 92.0035,
+          "std": 50.64161461715807,
+          "min": 5.0,
+          "max": 179.0,
+          "median": 91.0,
+          "n_missing": 0
+        },
+        "Facial_Emotion_Variance": {
+          "mean": 0.550444,
+          "std": 0.25765780844089053,
+          "min": 0.1,
+          "max": 1.0,
+          "median": 0.553,
+          "n_missing": 0
+        },
+        "Eye_Blink_Rate": {
+          "mean": 21.9405,
+          "std": 7.227725766445399,
+          "min": 10.0,
+          "max": 34.0,
+          "median": 22.0,
+          "n_missing": 0
+        },
+        "Smile_Intensity": {
+          "mean": 0.49873325,
+          "std": 0.28942338030591863,
+          "min": 0.0,
+          "max": 0.999,
+          "median": 0.501,
+          "n_missing": 0
+        },
+        "Head_Motion_Index": {
+          "mean": 0.50091225,
+          "std": 0.2903457235947172,
+          "min": 0.0,
+          "max": 1.0,
+          "median": 0.497,
+          "n_missing": 0
+        },
+        "MFCC_Mean": {
+          "mean": -0.43569874999999997,
+          "std": 28.91220260954589,
+          "min": -49.991,
+          "max": 49.997,
+          "median": -0.878,
+          "n_missing": 0
+        },
+        "MFCC_Variance": {
+          "mean": 15.39785075,
+          "std": 8.371849213333165,
+          "min": 1.003,
+          "max": 29.999,
+          "median": 15.407,
+          "n_missing": 0
+        },
+        "Pitch_Mean": {
+          "mean": 190.5683125,
+          "std": 63.214377923629144,
+          "min": 80.09,
+          "max": 299.97,
+          "median": 191.75,
+          "n_missing": 0
+        },
+        "Speech_Rate": {
+          "mean": 4.014705,
+          "std": 1.1533106018376307,
+          "min": 2.0,
+          "max": 6.0,
+          "median": 4.02,
+          "n_missing": 0
+        },
+        "Heart_Rate_BPM": {
+          "mean": 86.67775,
+          "std": 18.717638537903465,
+          "min": 55.0,
+          "max": 119.0,
+          "median": 87.0,
+          "n_missing": 0
+        },
+        "HRV_Index": {
+          "mean": 55.48150999999999,
+          "std": 26.315046183387338,
+          "min": 10.02,
+          "max": 99.97,
+          "median": 55.07,
+          "n_missing": 0
+        },
+        "Skin_Temperature": {
+          "mean": 34.5053175,
+          "std": 1.4461618668842218,
+          "min": 32.0,
+          "max": 37.0,
+          "median": 34.5,
+          "n_missing": 0
+        },
+        "GSR_Level": {
+          "mean": 2.52539925,
+          "std": 1.4259349236381897,
+          "min": 0.101,
+          "max": 4.999,
+          "median": 2.51,
+          "n_missing": 0
+        }
+      },
+      "target_stats": {
+        "Depression_Score": {
+          "mean": 17.26375,
+          "std": 10.109858468201312,
+          "min": 0.0,
+          "max": 34.0,
+          "declared_range": [
+            0,
+            34
+          ]
+        },
+        "Anxiety_Score": {
+          "mean": 12.211,
+          "std": 7.209020147903127,
+          "min": 0.0,
+          "max": 24.0,
+          "declared_range": [
+            0,
+            24
+          ]
+        },
+        "Stress_Score": {
+          "mean": 19.277,
+          "std": 11.345856208910737,
+          "min": 0.0,
+          "max": 39.0,
+          "declared_range": [
+            0,
+            39
+          ]
+        }
+      }
+    },
+    "speech": {
+      "n_files": 1440,
+      "emotion_counts": {
+        "calm": 192,
+        "happy": 192,
+        "sad": 192,
+        "angry": 192,
+        "fearful": 192,
+        "disgust": 192,
+        "surprised": 192,
+        "neutral": 96
+      },
+      "stress_counts": {
+        "Healthy": 480,
+        "Mild_Stress": 384,
+        "Moderate_Stress": 384,
+        "Severe_Stress": 192
+      },
+      "actor_counts": {
+        "1": 60,
+        "2": 60,
+        "23": 60,
+        "22": 60,
+        "21": 60,
+        "20": 60,
+        "19": 60,
+        "18": 60,
+        "17": 60,
+        "16": 60,
+        "15": 60,
+        "14": 60,
+        "13": 60,
+        "12": 60,
+        "11": 60,
+        "10": 60,
+        "9": 60,
+        "8": 60,
+        "7": 60,
+        "6": 60,
+        "5": 60,
+        "4": 60,
+        "3": 60,
+        "24": 60
+      },
+      "sex_counts": {
+        "male": 720,
+        "female": 720
+      },
+      "intensity_counts": {
+        "1": 768,
+        "2": 672
+      }
+    },
+    "facial": {
+      "n_images": 28709,
+      "emotion_counts": {
+        "Happy": 7215,
+        "Neutral": 4965,
+        "Sad": 4830,
+        "Fear": 4097,
+        "Angry": 3995,
+        "Surprise": 3171,
+        "Disgust": 436
+      },
+      "stress_counts": {
+        "Healthy": 12180,
+        "Mild_Stress": 8001,
+        "Moderate_Stress": 4533,
+        "Severe_Stress": 3995
+      },
+      "imbalance_ratio": 16.55
+    },
+    "mapping_note": "The organisers' speech and facial tables disagree on Angry and Disgust. Each table is applied to its own modality exactly as specified; the effect of harmonising them is quantified in reports/mapping_sensitivity.md.",
+    "profile": "fast"
+  },
+  "leakage": {
+    "is_derived": true,
+    "best_accuracy": 0.9892857142857142,
+    "best_probe": "logistic_regression",
+    "threshold": 0.97,
+    "tree_scores": {
+      "3": 0.6728571428571429,
+      "6": 0.8549999999999999,
+      "12": 0.9085714285714286,
+      "24": 0.9096428571428572
+    },
+    "linear_accuracy": 0.9892857142857142,
+    "ordinal_accuracy": 0.9835714285714285,
+    "ordinal_weights": {
+      "Depression_Score": 0.4310140515642253,
+      "Anxiety_Score": 0.21245057412201357,
+      "Stress_Score": 0.35653537431376114
+    },
+    "ordinal_cutpoints": [
+      0.4601696393189172,
+      0.6135099882095232,
+      0.8295458207241415
+    ],
+    "class_ranges": {
+      "Healthy": {
+        "Depression_Score": [
+          0.0,
+          34.0
+        ],
+        "Anxiety_Score": [
+          0.0,
+          24.0
+        ],
+        "Stress_Score": [
+          0.0,
+          39.0
+        ]
+      },
+      "Mild_Stress": {
+        "Depression_Score": [
+          0.0,
+          34.0
+        ],
+        "Anxiety_Score": [
+          0.0,
+          24.0
+        ],
+        "Stress_Score": [
+          0.0,
+          39.0
+        ]
+      },
+      "Moderate_Stress": {
+        "Depression_Score": [
+          6.0,
+          34.0
+        ],
+        "Anxiety_Score": [
+          0.0,
+          24.0
+        ],
+        "Stress_Score": [
+          0.0,
+          39.0
+        ]
+      },
+      "Severe_Stress": {
+        "Depression_Score": [
+          22.0,
+          34.0
+        ],
+        "Anxiety_Score": [
+          10.0,
+          24.0
+        ],
+        "Stress_Score": [
+          21.0,
+          39.0
+        ]
+      }
+    },
+    "n_train_rows": 2800,
+    "excluded_features": [
+      "Depression_Score",
+      "Anxiety_Score",
+      "Stress_Score"
+    ]
+  },
+  "mapping_sensitivity": {
+    "conflicts": [
+      {
+        "emotion": "angry",
+        "speech_table": "Moderate_Stress",
+        "facial_table": "Severe_Stress",
+        "harmonized": "Severe_Stress",
+        "n_speech_clips": 192,
+        "n_facial_images": 3995
+      },
+      {
+        "emotion": "disgust",
+        "speech_table": "Severe_Stress",
+        "facial_table": "Moderate_Stress",
+        "harmonized": "Moderate_Stress",
+        "n_speech_clips": 192,
+        "n_facial_images": 436
+      }
+    ],
+    "speech_changes": {
+      "n_changed": 384,
+      "n_total": 1440,
+      "fraction_changed": 0.26666666666666666,
+      "by_emotion": {
+        "angry": 192,
+        "disgust": 192
+      }
+    },
+    "facial_changes": {
+      "n_changed": 0,
+      "n_total": 28709,
+      "fraction_changed": 0.0,
+      "by_emotion": {}
+    },
+    "speech_distribution": {
+      "supplied": {
+        "Healthy": 480,
+        "Mild_Stress": 384,
+        "Moderate_Stress": 384,
+        "Severe_Stress": 192
+      },
+      "harmonized": {
+        "Healthy": 480,
+        "Mild_Stress": 384,
+        "Moderate_Stress": 384,
+        "Severe_Stress": 192
+      }
+    },
+    "facial_distribution": {
+      "supplied": {
+        "Healthy": 12180,
+        "Mild_Stress": 8001,
+        "Moderate_Stress": 4533,
+        "Severe_Stress": 3995
+      },
+      "harmonized": {
+        "Healthy": 12180,
+        "Mild_Stress": 8001,
+        "Moderate_Stress": 4533,
+        "Severe_Stress": 3995
+      }
+    },
+    "pairable_before": {
+      "Healthy": 480,
+      "Mild_Stress": 384,
+      "Moderate_Stress": 384,
+      "Severe_Stress": 192
+    },
+    "pairable_after": {
+      "Healthy": 480,
+      "Mild_Stress": 384,
+      "Moderate_Stress": 384,
+      "Severe_Stress": 192
+    },
+    "blocked_pairs": [
+      {
+        "emotion": "angry",
+        "reason": "a angry voice is labelled Moderate_Stress while a angry face is labelled Severe_Stress, so the two can never appear in the same virtual participant",
+        "clips_affected": 192,
+        "images_affected": 3995
+      },
+      {
+        "emotion": "disgust",
+        "reason": "a disgust voice is labelled Severe_Stress while a disgust face is labelled Moderate_Stress, so the two can never appear in the same virtual participant",
+        "clips_affected": 192,
+        "images_affected": 436
+      }
+    ]
+  },
+  "_meta": {
+    "generated_at": "2026-08-13T17:41:36",
+    "profile": "fast",
+    "demo_mode": false,
+    "headline_metric": "macro_f1"
+  }
+}

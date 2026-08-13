@@ -1,0 +1,767 @@
+# =============================================================================
+# multimodal-psych-ai — central configuration
+# Every hyperparameter, seed and path used anywhere in the pipeline lives here.
+# Nothing in src/ or scripts/ may hardcode a value that appears in this file.
+#
+# Two execution profiles exist: `fast` (CPU, ~20 min, what judges run first)
+# and `full` (GPU-aware). Profile overrides are applied on top of the base
+# values by src/config.py -> load_config(profile=...).
+# =============================================================================
+
+project:
+  name: multimodal-psych-ai
+  title: >-
+    Explainable Multimodal AI Framework for Psychiatric Evaluation and Mental
+    Health Assessment Using Facial, Speech, Behavioral, and Physiological
+    Indicators
+  version: 1.0.0
+
+# -----------------------------------------------------------------------------
+# Reproducibility
+# -----------------------------------------------------------------------------
+seed:
+  global: 42            # torch, numpy, random, CUDA all seeded from this
+  split_numeric: 42     # stratified split of the numeric table
+  split_speech: 42      # (actor assignment is deterministic, seed kept for shuffles)
+  split_facial: 42      # stratified split of FER2013
+  virtual_participants: 1337   # label-conditioned pairing
+  shuffled_control: 7331       # label-IGNORING pairing (control experiment)
+  bootstrap: 2024              # bootstrap CI resampling
+
+determinism:
+  torch_deterministic_algorithms: true
+  cudnn_deterministic: true
+  cudnn_benchmark: false
+  # Set PYTHONHASHSEED before interpreter start; src/config.py warns if unset.
+  pythonhashseed: 42
+
+# -----------------------------------------------------------------------------
+# Paths — all relative to the repository root, resolved by src/config.py
+# -----------------------------------------------------------------------------
+paths:
+  root: .
+  data_raw: data/raw
+  data_processed: data/processed
+
+  # Expected raw layout (documented in data/raw/README.md and SETUP.md)
+  numeric_csv: data/raw/numeric/mental_health_numeric.csv
+  speech_dir: data/raw/speech
+  facial_dir: data/raw/facial
+
+  # Processed intermediates (all caches are idempotent + hash-keyed)
+  cache_dir: data/processed/cache
+  numeric_processed: data/processed/numeric
+  speech_processed: data/processed/speech
+  facial_processed: data/processed/facial
+  virtual_participants: data/processed
+
+  # Outputs
+  artifacts: artifacts
+  models: artifacts/models
+  metrics: artifacts/metrics
+  figures: artifacts/figures
+  web_artifacts: artifacts/web
+  reports: reports
+  logs: artifacts/logs
+
+  # Website artifact destination (script 09 copies web_artifacts here)
+  web_public_artifacts: web/public/artifacts
+
+# -----------------------------------------------------------------------------
+# Label space — fixed by the organisers. Order is CANONICAL: every confusion
+# matrix, ROC curve, ONNX output and JSON artifact uses these indices.
+# -----------------------------------------------------------------------------
+labels:
+  stress_classes: [Healthy, Mild_Stress, Moderate_Stress, Severe_Stress]
+
+  # Ordinal severity ranks, used for the website's 4-step colour ramp and for
+  # ordinal-aware error reporting (adjacent vs. distant confusions).
+  stress_severity_rank:
+    Healthy: 0
+    Mild_Stress: 1
+    Moderate_Stress: 2
+    Severe_Stress: 3
+
+  regression_targets: [Depression_Score, Anxiety_Score, Stress_Score]
+  regression_ranges:
+    Depression_Score: [0, 34]
+    Anxiety_Score: [0, 24]
+    Stress_Score: [0, 39]
+
+  speech_emotions:      # RAVDESS filename code order (01..08)
+    - neutral
+    - calm
+    - happy
+    - sad
+    - angry
+    - fearful
+    - disgust
+    - surprised
+
+  facial_emotions:      # FER2013 folder index order (0..6)
+    - Angry
+    - Disgust
+    - Fear
+    - Happy
+    - Sad
+    - Surprise
+    - Neutral
+
+# -----------------------------------------------------------------------------
+# Emotion -> stress mappings. APPLIED EXACTLY AS SPECIFIED BY THE ORGANISERS.
+# The two tables disagree on Angry and Disgust; that contradiction is preserved
+# here on purpose and quantified in reports/mapping_sensitivity.md.
+# -----------------------------------------------------------------------------
+mappings:
+  speech_to_stress:
+    neutral: Healthy
+    calm: Healthy
+    happy: Healthy
+    sad: Mild_Stress
+    surprised: Mild_Stress
+    fearful: Moderate_Stress
+    angry: Moderate_Stress
+    disgust: Severe_Stress
+
+  facial_to_stress:
+    Happy: Healthy
+    Neutral: Healthy
+    Sad: Mild_Stress
+    Surprise: Mild_Stress
+    Fear: Moderate_Stress
+    Disgust: Moderate_Stress
+    Angry: Severe_Stress
+
+  # Harmonized variant used ONLY for the sensitivity analysis (issue 3.4).
+  # Rule: take the arousal-ordered consensus — Angry -> Severe (facial view,
+  # highest physiological arousal), Disgust -> Moderate (facial view, aversion
+  # rather than crisis). Applied to BOTH modalities in the sensitivity run.
+  harmonized_to_stress:
+    speech:
+      neutral: Healthy
+      calm: Healthy
+      happy: Healthy
+      sad: Mild_Stress
+      surprised: Mild_Stress
+      fearful: Moderate_Stress
+      angry: Severe_Stress
+      disgust: Moderate_Stress
+    facial:
+      Happy: Healthy
+      Neutral: Healthy
+      Sad: Mild_Stress
+      Surprise: Mild_Stress
+      Fear: Moderate_Stress
+      Disgust: Moderate_Stress
+      Angry: Severe_Stress
+
+# -----------------------------------------------------------------------------
+# Numeric dataset
+# -----------------------------------------------------------------------------
+numeric:
+  n_rows_expected: 4000
+  target_categorical: Mental_Health_Status
+
+  base_features:
+    - Sleep_Quality
+    - Social_Engagement
+    - Daily_App_Usage_Min
+    - Typing_Speed_WPM
+    - Session_Frequency
+    - Idle_Time_Min
+    - Facial_Emotion_Variance
+    - Eye_Blink_Rate
+    - Smile_Intensity
+    - Head_Motion_Index
+    - MFCC_Mean
+    - MFCC_Variance
+    - Pitch_Mean
+    - Speech_Rate
+    - Heart_Rate_BPM
+    - HRV_Index
+    - Skin_Temperature
+    - GSR_Level
+
+  # Grouping used for explainability aggregation (Objective 3)
+  feature_groups:
+    behavioral: [Sleep_Quality, Social_Engagement, Daily_App_Usage_Min,
+                 Typing_Speed_WPM, Session_Frequency, Idle_Time_Min]
+    facial_proxy: [Facial_Emotion_Variance, Eye_Blink_Rate, Smile_Intensity,
+                   Head_Motion_Index]
+    acoustic_proxy: [MFCC_Mean, MFCC_Variance, Pitch_Mean, Speech_Rate]
+    physiological: [Heart_Rate_BPM, HRV_Index, Skin_Temperature, GSR_Level]
+
+  # Engineered features (issue-driven, deliberately small and documented)
+  engineered_features:
+    idle_usage_ratio:
+      formula: Idle_Time_Min / (Daily_App_Usage_Min + 1e-6)
+      rationale: disengagement proxy independent of total usage volume
+    hrv_hr_ratio:
+      formula: HRV_Index / (Heart_Rate_BPM + 1e-6)
+      rationale: normalises autonomic variability by baseline heart rate
+    physio_composite:
+      formula: mean(z(Heart_Rate_BPM), -z(HRV_Index), z(GSR_Level), z(Skin_Temperature))
+      rationale: single sympathetic-arousal axis; HRV inverted (low HRV = stress)
+    engagement_composite:
+      formula: mean(z(Social_Engagement), z(Session_Frequency), -z(Idle_Time_Min))
+      rationale: single behavioural-engagement axis
+  # z-scores are fitted on TRAIN ONLY and reused for val/test/inference.
+
+  # Issue 3.3 — target leakage
+  leakage_test:
+    enabled: true
+    tree_max_depth: 6
+    accuracy_threshold: 0.97   # above this, the label is treated as derived
+    # A single shallow axis-aligned tree under-fits a DIAGONAL boundary (e.g. a
+    # label cut on a weighted SUM of the three scores), so depth 6 alone can
+    # report ~0.83 for a label that is in fact fully derived. Stage 03 sweeps
+    # these depths and takes the maximum, and additionally fits a linear model
+    # on the score simplex, so a diagonal rule cannot slip through.
+    tree_max_depth_sweep: [3, 6, 12, 24]
+    also_fit_linear_probe: true
+    cv_folds: 5
+    # These three are excluded from ALL classifier inputs regardless of outcome.
+    excluded_from_classifier: [Depression_Score, Anxiety_Score, Stress_Score]
+
+  split:
+    strategy: stratified
+    stratify_on: Mental_Health_Status
+    train: 0.70
+    val: 0.15
+    test: 0.15
+
+# -----------------------------------------------------------------------------
+# Speech dataset (RAVDESS)
+# -----------------------------------------------------------------------------
+speech:
+  n_files_expected: 1440
+  sample_rate: 22050
+  duration_sec: 3.0
+  trim_top_db: 30            # librosa.effects.trim threshold
+  pad_mode: constant
+
+  mel:
+    n_mels: 128
+    n_fft: 1024
+    hop_length: 256
+    win_length: 1024
+    fmin: 20
+    fmax: 11025
+    power: 2.0
+    to_db: true
+    top_db: 80
+
+  classical_features:        # for the GBM baseline
+    n_mfcc: 40
+    include_delta: true
+    include_delta2: true
+    include_chroma: true
+    include_spectral_contrast: true
+    include_zcr: true
+    include_rms: true
+
+  augment:                   # train split only
+    enabled: true
+    prob: 0.5                # per-sample probability any augmentation applies
+    gaussian_noise_snr_db: [15, 30]
+    time_shift_max_frac: 0.2
+    pitch_shift_semitones: [-2, 2]
+    speed_range: [0.9, 1.1]
+    specaugment:
+      enabled: true
+      n_freq_masks: 2
+      freq_mask_param: 16
+      n_time_masks: 2
+      time_mask_param: 24
+
+  # Issue 3.1 — NEVER random. Speaker-independent split by actor ID.
+  split:
+    strategy: group_by_actor
+    train_actors: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+    val_actors: [19, 20, 21]
+    test_actors: [22, 23, 24]
+
+  model:
+    type: cnn_bigru_attention
+    cnn_blocks: 4
+    cnn_channels: [32, 64, 128, 256]
+    cnn_kernel: 3
+    cnn_dropout: 0.2
+    # Every block halves the FREQUENCY axis. Only the blocks marked true also
+    # halve TIME. Keeping full time resolution through all four blocks costs
+    # ~2 GB of activations at batch 32 and gets the run OOM-killed on a modest
+    # laptop; pooling time in the last two blocks cuts that ~4x while leaving
+    # 65 attention frames over 3 s (~46 ms each), which is still fine enough to
+    # localise a moment in an utterance for the saliency overlay.
+    cnn_time_pool: [false, false, true, true]
+    gru_hidden: 128
+    gru_bidirectional: true
+    gru_layers: 1
+    attention_dim: 128
+    embedding_dim: 128        # exported for fusion
+    n_classes: 8
+
+  wav2vec2:
+    enabled: false            # --use-wav2vec2 flips this; skipped on CPU
+    checkpoint: facebook/wav2vec2-base
+    freeze_feature_encoder: true
+    lr: 1.0e-5
+
+  train:
+    epochs: 60
+    batch_size: 32
+    lr: 3.0e-4
+    weight_decay: 1.0e-4
+    optimizer: adamw
+    scheduler: cosine
+    warmup_epochs: 3
+    grad_clip: 1.0
+    label_smoothing: 0.05
+    class_weighting: balanced   # issue 3.5
+    early_stopping_patience: 12
+    monitor: val_macro_f1
+
+# -----------------------------------------------------------------------------
+# Facial dataset (FER2013)
+# -----------------------------------------------------------------------------
+facial:
+  n_images_expected: 28709
+  expected_counts:            # validated at load; mismatch fails loudly
+    Angry: 3995
+    Disgust: 436
+    Fear: 4097
+    Happy: 7215
+    Sad: 4830
+    Surprise: 3171
+    Neutral: 4965
+
+  input_size: 48
+  resize_to: 112
+  channels: 3                 # grayscale replicated to 3 for ImageNet backbones
+  normalize_mean: [0.485, 0.456, 0.406]
+  normalize_std: [0.229, 0.224, 0.225]
+
+  augment:
+    enabled: true
+    random_resized_crop_scale: [0.8, 1.0]
+    horizontal_flip_p: 0.5
+    rotation_degrees: 15
+    cutout:
+      enabled: true
+      n_holes: 1
+      length: 24
+    mixup:
+      enabled: true
+      alpha: 0.2
+
+  tta:
+    horizontal_flip: true     # inference-time
+
+  model:
+    backbone: resnet18        # or efficientnet_b0
+    pretrained: true
+    dropout: 0.3
+    embedding_dim: 128        # exported for fusion
+    n_classes: 7
+
+  split:
+    strategy: stratified
+    stratify_on: emotion
+    train: 0.80
+    val: 0.10
+    test: 0.10
+
+  train:
+    epochs: 30
+    batch_size: 128
+    lr: 3.0e-4
+    backbone_lr_mult: 0.1
+    weight_decay: 5.0e-4
+    optimizer: adamw
+    scheduler: cosine
+    warmup_epochs: 2
+    grad_clip: 1.0
+    label_smoothing: 0.1
+    imbalance_strategy: weighted_random_sampler   # issue 3.5
+    focal_loss:
+      enabled: true
+      gamma: 2.0
+      class_balanced_beta: 0.9999
+    early_stopping_patience: 8
+    monitor: val_macro_f1
+
+# -----------------------------------------------------------------------------
+# Numeric branch models
+# -----------------------------------------------------------------------------
+numeric_models:
+  cv_folds: 5
+  cv_strategy: stratified_kfold
+
+  lightgbm:
+    classifier:
+      objective: multiclass
+      num_class: 4
+      n_estimators: 800
+      learning_rate: 0.05
+      num_leaves: 31
+      max_depth: -1
+      min_child_samples: 20
+      subsample: 0.8
+      subsample_freq: 1
+      colsample_bytree: 0.8
+      reg_alpha: 0.1
+      reg_lambda: 0.1
+      class_weight: balanced
+      early_stopping_rounds: 50
+      verbosity: -1
+    regressor:
+      objective: regression
+      n_estimators: 800
+      learning_rate: 0.05
+      num_leaves: 31
+      min_child_samples: 20
+      subsample: 0.8
+      subsample_freq: 1
+      colsample_bytree: 0.8
+      reg_alpha: 0.1
+      reg_lambda: 0.1
+      early_stopping_rounds: 50
+      verbosity: -1
+
+  catboost:
+    classifier:
+      loss_function: MultiClass
+      iterations: 800
+      learning_rate: 0.05
+      depth: 6
+      l2_leaf_reg: 3.0
+      auto_class_weights: Balanced
+      early_stopping_rounds: 50
+      verbose: 0
+    regressor:
+      loss_function: MultiRMSE
+      iterations: 800
+      learning_rate: 0.05
+      depth: 6
+      l2_leaf_reg: 3.0
+      early_stopping_rounds: 50
+      verbose: 0
+
+  mlp:
+    hidden_dims: [256, 128, 64]
+    batch_norm: true
+    dropout: 0.3
+    activation: gelu
+    embedding_dim: 64          # penultimate layer, exported for fusion
+    epochs: 120
+    batch_size: 128
+    lr: 1.0e-3
+    weight_decay: 1.0e-4
+    optimizer: adamw
+    scheduler: cosine
+    grad_clip: 1.0
+    early_stopping_patience: 15
+    monitor: val_macro_f1
+    regression_head_units: 3
+    standardize_targets: true  # inverse-transformed before metrics
+
+  ensemble:
+    strategy: soft_vote
+    weights: {lightgbm: 0.4, catboost: 0.35, mlp: 0.25}
+    report_members_individually: true
+
+# -----------------------------------------------------------------------------
+# Virtual participants (issue 3.1)
+# -----------------------------------------------------------------------------
+virtual_participants:
+  n_train: 8000
+  n_val: 1500
+  n_test: 1500
+  class_balanced: true          # equal count per stress class within each split
+  sampling: with_replacement    # required: class supply differs per modality
+  # Hard constraint enforced in code: a modality sample drawn from split S may
+  # only appear in virtual participants of split S. Verified by an assertion
+  # and by tests/test_no_cross_split_contamination.py.
+  enforce_split_isolation: true
+  regression_source: numeric    # the numeric row is the ONLY source of scores
+
+  # Issue 3.2 — mandatory control experiment
+  shuffled_control:
+    enabled: true
+    n_test: 1500
+    pairing: random_ignore_labels
+    # Built from the SAME test-split modality pools, so the only difference
+    # between the two test sets is the pairing rule.
+
+# -----------------------------------------------------------------------------
+# Fusion model (issue 4.4) — the centrepiece
+# -----------------------------------------------------------------------------
+fusion:
+  freeze_branches: true
+  input_dims: {numeric: 64, speech: 128, facial: 128}
+  projection_dim: 128
+  attention:
+    type: gated_cross_modal
+    n_heads: 4
+    dropout: 0.1
+    # Produces per-sample alpha_numeric/alpha_speech/alpha_facial via softmax.
+    # Assertion: weights sum to 1.0 +/- 1e-5 per sample.
+  trunk:
+    hidden_dims: [256, 128]
+    dropout: 0.3
+    batch_norm: true
+  heads:
+    classification: {n_classes: 4}
+    regression: {n_outputs: 3, standardize_targets: true}
+  loss:
+    classification: focal        # focal | weighted_ce
+    focal_gamma: 2.0
+    class_weighting: balanced
+    regression: smooth_l1
+    smooth_l1_beta: 1.0
+    regression_weight: 0.5       # total = cls + 0.5 * reg
+  modality_dropout:
+    enabled: true
+    p: 0.15                      # independently per branch, per sample
+  calibration:
+    method: temperature_scaling
+    fit_on: val
+    max_iter: 200
+    lr: 0.01
+  train:
+    epochs: 80
+    batch_size: 64
+    lr: 5.0e-4
+    weight_decay: 1.0e-4
+    optimizer: adamw
+    scheduler: cosine
+    warmup_epochs: 4
+    grad_clip: 1.0
+    early_stopping_patience: 15
+    monitor: val_macro_f1
+
+# -----------------------------------------------------------------------------
+# Ablation study (section 4.5) — all rows on the identical test set
+# -----------------------------------------------------------------------------
+ablation:
+  rows:
+    - {id: numeric_only,        modalities: [numeric],                  fusion: none}
+    - {id: speech_only,         modalities: [speech],                   fusion: none}
+    - {id: facial_only,         modalities: [facial],                   fusion: none}
+    - {id: numeric_speech,      modalities: [numeric, speech],          fusion: attention}
+    - {id: numeric_facial,      modalities: [numeric, facial],          fusion: attention}
+    - {id: speech_facial,       modalities: [speech, facial],           fusion: attention}
+    - {id: all_concat,          modalities: [numeric, speech, facial],  fusion: concat}
+    - {id: all_attention,       modalities: [numeric, speech, facial],  fusion: attention}
+    - {id: all_attention_mdrop, modalities: [numeric, speech, facial],  fusion: attention, modality_dropout: true}
+    - {id: shuffled_control,    modalities: [numeric, speech, facial],  fusion: attention, modality_dropout: true, test_set: shuffled}
+  highlight_row: shuffled_control
+
+  missing_modality:
+    enabled: true
+    zero_out: [numeric, speech, facial]   # one at a time at inference
+
+# -----------------------------------------------------------------------------
+# Evaluation & reporting
+# -----------------------------------------------------------------------------
+evaluation:
+  headline_metric: macro_f1        # issue 3.5 — never accuracy
+  classification_metrics:
+    - accuracy
+    - precision_per_class
+    - precision_macro
+    - recall_per_class
+    - recall_macro
+    - f1_per_class
+    - macro_f1
+    - weighted_f1
+    - roc_auc_ovr_macro
+    - confusion_matrix
+  regression_metrics: [mae, mse, rmse, r2, explained_variance]
+  regression_reporting: [per_target, averaged]
+
+  bootstrap:
+    enabled: true
+    n_resamples: 1000
+    confidence: 0.95
+    apply_to: [macro_f1, accuracy, weighted_f1, roc_auc_ovr_macro, mae, r2]
+
+  curves:
+    roc: true
+    pr: true
+    calibration_bins: 15
+    training_curves: true
+
+# -----------------------------------------------------------------------------
+# Explainability (Objective 3) — must work offline AND live
+# -----------------------------------------------------------------------------
+explainability:
+  shap:
+    explainer: tree              # TreeSHAP on the LightGBM classifier
+    background_samples: 200
+    n_test_samples_global: 1000
+    n_waterfall_samples: 50      # exported to shap_samples.json
+    dependence_top_k: 6
+  gradcam:
+    method: gradcampp
+    target_layer: layer4         # resnet18; efficientnet_b0 -> features.-1
+    samples_per_class: 4
+    include_correct: true
+    include_incorrect: true
+    colormap: inferno
+    alpha: 0.45
+  audio_saliency:
+    attention_over_time: true
+    gradient_saliency: true
+    samples_per_class: 3
+  modality:
+    export_per_sample_alphas: true
+    permutation_importance:
+      enabled: true
+      n_repeats: 20
+  export_json_alongside_images: true
+
+# -----------------------------------------------------------------------------
+# Embedding projection for the website's Three.js scatter
+# -----------------------------------------------------------------------------
+embeddings_3d:
+  method: umap                 # falls back to tsne if umap-learn is unavailable
+  n_components: 3
+  n_neighbors: 15
+  min_dist: 0.1
+  metric: euclidean
+  tsne_perplexity: 30
+  max_points: 1500
+  source_split: test
+
+# -----------------------------------------------------------------------------
+# ONNX export (client-side inference)
+# -----------------------------------------------------------------------------
+onnx:
+  opset: 17
+  export:
+    facial_classifier: {input_shape: [1, 3, 112, 112], input_name: image, dynamic_batch: false}
+    numeric_classifier: {input_name: features, dynamic_batch: false}
+    numeric_regressor: {input_name: features, dynamic_batch: false}
+  verification:
+    enabled: true
+    n_samples: 64
+    atol: 1.0e-4
+    rtol: 1.0e-3
+
+# -----------------------------------------------------------------------------
+# Web artifact contract (section 10)
+# -----------------------------------------------------------------------------
+web_artifacts:
+  sample_gallery:
+    n_facial: 30
+    n_speech: 20
+    n_numeric: 20
+    source_split: test
+  files:
+    - metrics.json
+    - confusion_matrices.json
+    - roc_curves.json
+    - pr_curves.json
+    - calibration.json
+    - training_curves.json
+    - shap_global.json
+    - shap_samples.json
+    - embeddings_3d.json
+    - sample_gallery.json
+    - manifest.json
+  directories:
+    - gradcam_samples
+    - speech_saliency_samples
+    - models
+
+# -----------------------------------------------------------------------------
+# Backend service
+# -----------------------------------------------------------------------------
+backend:
+  host: 0.0.0.0
+  port: 7860                   # Hugging Face Spaces default
+  cors_origins:
+    - http://localhost:3000
+    - https://*.vercel.app
+  max_upload_mb: 10
+  device: auto                 # auto | cpu | cuda
+  warm_models_on_startup: true
+
+# -----------------------------------------------------------------------------
+# Runtime / logging
+# -----------------------------------------------------------------------------
+runtime:
+  device: auto                 # auto-detects CUDA in --full
+  num_workers: 4
+  pin_memory: true
+  mixed_precision: true        # only engaged when CUDA is present
+  log_level: INFO
+  progress_bars: true
+  cache_intermediates: true    # every script is idempotent and resumable
+
+# =============================================================================
+# PROFILE OVERRIDES
+# `fast` must finish the entire pipeline on CPU in roughly 20 minutes.
+# =============================================================================
+profiles:
+  fast:
+    runtime:
+      num_workers: 2
+      mixed_precision: false
+    facial:
+      subsample_per_class: 700       # caps the 28.7k images
+      resize_to: 96
+      train:
+        epochs: 3
+        batch_size: 64
+        early_stopping_patience: 3
+    speech:
+      augment:
+        enabled: false
+      train:
+        epochs: 8
+        batch_size: 16
+        early_stopping_patience: 4
+    numeric_models:
+      cv_folds: 3
+      lightgbm:
+        classifier: {n_estimators: 250, early_stopping_rounds: 30}
+        regressor: {n_estimators: 250, early_stopping_rounds: 30}
+      catboost:
+        classifier: {iterations: 250, early_stopping_rounds: 30}
+        regressor: {iterations: 250, early_stopping_rounds: 30}
+      mlp:
+        epochs: 40
+        early_stopping_patience: 8
+    virtual_participants:
+      n_train: 3000
+      n_val: 600
+      n_test: 600
+      shuffled_control: {n_test: 600}
+    fusion:
+      train:
+        epochs: 25
+        early_stopping_patience: 8
+    evaluation:
+      bootstrap:
+        n_resamples: 300
+    explainability:
+      shap:
+        background_samples: 100
+        n_test_samples_global: 400
+      gradcam:
+        samples_per_class: 2
+      audio_saliency:
+        samples_per_class: 2
+      modality:
+        permutation_importance: {n_repeats: 8}
+    embeddings_3d:
+      max_points: 600
+
+  full:
+    runtime:
+      num_workers: 4
+      mixed_precision: true
+    facial:
+      subsample_per_class: null      # use everything

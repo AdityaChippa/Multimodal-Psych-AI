@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-grotesk: "Space Grotesk", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; }
+  body { @apply bg-canvas text-ink font-sans antialiased; }
+  /* Numbers should look like data, everywhere, without per-site opt-in. */
+  .num { @apply font-mono tabular-nums tracking-tight; }
+  ::selection { @apply bg-ink text-canvas; }
+}
+
+@layer components {
+  .rule { @apply border-t border-hairline; }
+  .panel { @apply bg-surface border border-hairline; }
+  .label { @apply font-mono text-[11px] uppercase tracking-[0.14em] text-muted; }
+  .link-underline {
+    @apply relative after:absolute after:left-0 after:-bottom-0.5 after:h-px after:w-0
+           after:bg-ink after:transition-[width] after:duration-300 after:ease-precise
+           hover:after:w-full;
+  }
+}
+
+/* Respect the OS setting: scroll-driven motion is the main accessibility risk
+   on this site, and the reveal animations are decorative. */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

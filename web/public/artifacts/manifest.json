@@ -1,0 +1,91 @@
+{
+  "files": [
+    "calibration.json",
+    "confusion_matrices.json",
+    "embeddings_3d.json",
+    "metrics.json",
+    "modality_attribution.json",
+    "pr_curves.json",
+    "roc_curves.json",
+    "sample_gallery.json",
+    "shap_global.json",
+    "shap_samples.json",
+    "training_curves.json"
+  ],
+  "directories": {
+    "gradcam_samples": 24,
+    "speech_saliency_samples": 17,
+    "models": 4
+  },
+  "required": [
+    "metrics.json",
+    "confusion_matrices.json",
+    "roc_curves.json",
+    "pr_curves.json",
+    "calibration.json",
+    "training_curves.json",
+    "shap_global.json",
+    "shap_samples.json",
+    "embeddings_3d.json",
+    "sample_gallery.json",
+    "manifest.json"
+  ],
+  "missing": [],
+  "complete": true,
+  "onnx": {
+    "opset": 17,
+    "models": {
+      "facial_classifier": {
+        "file": "facial_classifier.onnx",
+        "input_shape": [
+          1,
+          3,
+          96,
+          96
+        ],
+        "output": "7-class softmax over FER2013 emotions",
+        "verified": true,
+        "n_samples": 64,
+        "max_abs_diff": 7.450580596923828e-06,
+        "mean_abs_diff": 5.134248226568161e-07,
+        "atol": 0.0001,
+        "rtol": 0.001
+      },
+      "numeric_classifier": {
+        "file": "numeric_classifier.onnx",
+        "input_shape": [
+          1,
+          22
+        ],
+        "output": "4-class softmax over stress levels",
+        "verified": true,
+        "n_samples": 64,
+        "max_abs_diff": 1.1920928955078125e-07,
+        "mean_abs_diff": 1.996522769331932e-08,
+        "atol": 0.0001,
+        "rtol": 0.001
+      },
+      "numeric_regressor": {
+        "file": "numeric_regressor.onnx",
+        "input_shape": [
+          1,
+          22
+        ],
+        "output": "3 standardised severity scores (inverse-transform in the browser)",
+        "verified": true,
+        "n_samples": 64,
+        "max_abs_diff": 2.682209014892578e-07,
+        "mean_abs_diff": 5.427561333704034e-08,
+        "atol": 0.0001,
+        "rtol": 0.001
+      }
+    },
+    "preprocessing_manifest": "preprocessing.json"
+  },
+  "_meta": {
+    "generated_at": "2026-08-13T17:41:56",
+    "profile": "fast",
+    "demo_mode": false,
+    "headline_metric": "macro_f1"
+  }
+}

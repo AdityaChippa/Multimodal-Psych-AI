@@ -1,0 +1,119 @@
+{
+  "bins": [
+    {
+      "lower": 0.0,
+      "upper": 0.06666666666666667,
+      "count": 0,
+      "confidence": null,
+      "accuracy": null
+    },
+    {
+      "lower": 0.06666666666666667,
+      "upper": 0.13333333333333333,
+      "count": 0,
+      "confidence": null,
+      "accuracy": null
+    },
+    {
+      "lower": 0.13333333333333333,
+      "upper": 0.2,
+      "count": 0,
+      "confidence": null,
+      "accuracy": null
+    },
+    {
+      "lower": 0.2,
+      "upper": 0.26666666666666666,
+      "count": 1,
+      "confidence": 0.26320043206214905,
+      "accuracy": 0.0
+    },
+    {
+      "lower": 0.26666666666666666,
+      "upper": 0.3333333333333333,
+      "count": 78,
+      "confidence": 0.31367459893226624,
+      "accuracy": 0.32051282051282054
+    },
+    {
+      "lower": 0.3333333333333333,
+      "upper": 0.4,
+      "count": 138,
+      "confidence": 0.36593323945999146,
+      "accuracy": 0.43478260869565216
+    },
+    {
+      "lower": 0.4,
+      "upper": 0.4666666666666667,
+      "count": 137,
+      "confidence": 0.43407273292541504,
+      "accuracy": 0.44525547445255476
+    },
+    {
+      "lower": 0.4666666666666667,
+      "upper": 0.5333333333333333,
+      "count": 109,
+      "confidence": 0.4983818829059601,
+      "accuracy": 0.7064220183486238
+    },
+    {
+      "lower": 0.5333333333333333,
+      "upper": 0.6,
+      "count": 75,
+      "confidence": 0.5608972907066345,
+      "accuracy": 0.7466666666666667
+    },
+    {
+      "lower": 0.6,
+      "upper": 0.6666666666666666,
+      "count": 44,
+      "confidence": 0.6388247013092041,
+      "accuracy": 0.7954545454545454
+    },
+    {
+      "lower": 0.6666666666666666,
+      "upper": 0.7333333333333333,
+      "count": 14,
+      "confidence": 0.6840065121650696,
+      "accuracy": 0.8571428571428571
+    },
+    {
+      "lower": 0.7333333333333333,
+      "upper": 0.8,
+      "count": 4,
+      "confidence": 0.746741533279419,
+      "accuracy": 1.0
+    },
+    {
+      "lower": 0.8,
+      "upper": 0.8666666666666667,
+      "count": 0,
+      "confidence": null,
+      "accuracy": null
+    },
+    {
+      "lower": 0.8666666666666667,
+      "upper": 0.9333333333333333,
+      "count": 0,
+      "confidence": null,
+      "accuracy": null
+    },
+    {
+      "lower": 0.9333333333333333,
+      "upper": 1.0,
+      "count": 0,
+      "confidence": null,
+      "accuracy": null
+    }
+  ],
+  "ece": 0.09794594009717306,
+  "n_bins": 15,
+  "mean_confidence": 0.45293140411376953,
+  "accuracy": 0.55,
+  "_meta": {
+    "generated_at": "2026-08-13T17:41:36",
+    "profile": "fast",
+    "demo_mode": false,
+    "headline_metric": "macro_f1"
+  }
+}

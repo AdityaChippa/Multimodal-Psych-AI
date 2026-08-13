@@ -1,0 +1,941 @@
+{
+  "source_split": "test",
+  "facial": [
+    {
+      "index": 18493,
+      "file": "gallery/facial/facial_18493.png",
+      "emotion": "Sad",
+      "stress_label": "Mild_Stress"
+    },
+    {
+      "index": 15038,
+      "file": "gallery/facial/facial_15038.png",
+      "emotion": "Happy",
+      "stress_label": "Healthy"
+    },
+    {
+      "index": 12218,
+      "file": "gallery/facial/facial_12218.png",
+      "emotion": "Happy",
+      "stress_label": "Healthy"
+    },
+    {
+      "index": 24368,
+      "file": "gallery/facial/facial_24368.png",
+      "emotion": "Neutral",
+      "stress_label": "Healthy"
+    },
+    {
+      "index": 2734,
+      "file": "gallery/facial/facial_2734.png",
+      "emotion": "Angry",
+      "stress_label": "Severe_Stress"
+    },
+    {
+      "index": 2870,
+      "file": "gallery/facial/facial_2870.png",
+      "emotion": "Angry",
+      "stress_label": "Severe_Stress"
+    },
+    {
+      "index": 5199,
+      "file": "gallery/facial/facial_5199.png",
+      "emotion": "Fear",
+      "stress_label": "Moderate_Stress"
+    },
+    {
+      "index": 23553,
+      "file": "gallery/facial/facial_23553.png",
+      "emotion": "Surprise",
+      "stress_label": "Mild_Stress"
+    },
+    {
+      "index": 22418,
+      "file": "gallery/facial/facial_22418.png",
+      "emotion": "Surprise",
+      "stress_label": "Mild_Stress"
+    },
+    {
+      "index": 19776,
+      "file": "gallery/facial/facial_19776.png",
+      "emotion": "Sad",
+      "stress_label": "Mild_Stress"
+    },
+    {
+      "index": 3704,
+      "file": "gallery/facial/facial_3704.png",
+      "emotion": "Angry",
+      "stress_label": "Severe_Stress"
+    },
+    {
+      "index": 5739,
+      "file": "gallery/facial/facial_5739.png",
+      "emotion": "Fear",
+      "stress_label": "Moderate_Stress"
+    },
+    {
+      "index": 27805,
+      "file": "gallery/facial/facial_27805.png",
+      "emotion": "Neutral",
+      "stress_label": "Healthy"
+    },
+    {
+      "index": 14718,
+      "file": "gallery/facial/facial_14718.png",
+      "emotion": "Happy",
+      "stress_label": "Healthy"
+    },
+    {
+      "index": 23997,
+      "file": "gallery/facial/facial_23997.png",
+      "emotion": "Neutral",
+      "stress_label": "Healthy"
+    },
+    {
+      "index": 22329,
+      "file": "gallery/facial/facial_22329.png",
+      "emotion": "Surprise",
+      "stress_label": "Mild_Stress"
+    },
+    {
+      "index": 10604,
+      "file": "gallery/facial/facial_10604.png",
+      "emotion": "Happy",
+      "stress_label": "Healthy"
+    },
+    {
+      "index": 21073,
+      "file": "gallery/facial/facial_21073.png",
+      "emotion": "Surprise",
+      "stress_label": "Mild_Stress"
+    },
+    {
+      "index": 11458,
+      "file": "gallery/facial/facial_11458.png",
+      "emotion": "Happy",
+      "stress_label": "Healthy"
+    },
+    {
+      "index": 12371,
+      "file": "gallery/facial/facial_12371.png",
+      "emotion": "Happy",
+      "stress_label": "Healthy"
+    },
+    {
+      "index": 12606,
+      "file": "gallery/facial/facial_12606.png",
+      "emotion": "Happy",
+      "stress_label": "Healthy"
+    },
+    {
+      "index": 15645,
+      "file": "gallery/facial/facial_15645.png",
+      "emotion": "Happy",
+      "stress_label": "Healthy"
+    },
+    {
+      "index": 12806,
+      "file": "gallery/facial/facial_12806.png",
+      "emotion": "Happy",
+      "stress_label": "Healthy"
+    },
+    {
+      "index": 14288,
+      "file": "gallery/facial/facial_14288.png",
+      "emotion": "Happy",
+      "stress_label": "Healthy"
+    },
+    {
+      "index": 22059,
+      "file": "gallery/facial/facial_22059.png",
+      "emotion": "Surprise",
+      "stress_label": "Mild_Stress"
+    },
+    {
+      "index": 26334,
+      "file": "gallery/facial/facial_26334.png",
+      "emotion": "Neutral",
+      "stress_label": "Healthy"
+    },
+    {
+      "index": 20478,
+      "file": "gallery/facial/facial_20478.png",
+      "emotion": "Sad",
+      "stress_label": "Mild_Stress"
+    },
+    {
+      "index": 18642,
+      "file": "gallery/facial/facial_18642.png",
+      "emotion": "Sad",
+      "stress_label": "Mild_Stress"
+    },
+    {
+      "index": 2572,
+      "file": "gallery/facial/facial_2572.png",
+      "emotion": "Angry",
+      "stress_label": "Severe_Stress"
+    },
+    {
+      "index": 21740,
+      "file": "gallery/facial/facial_21740.png",
+      "emotion": "Surprise",
+      "stress_label": "Mild_Stress"
+    }
+  ],
+  "speech": [
+    {
+      "index": 1300,
+      "file": "gallery/speech/03-01-06-02-01-01-22.wav",
+      "emotion": "fearful",
+      "stress_label": "Moderate_Stress",
+      "actor": 22,
+      "sex": "female"
+    },
+    {
+      "index": 1380,
+      "file": "gallery/speech/03-01-01-01-01-01-24.wav",
+      "emotion": "neutral",
+      "stress_label": "Healthy",
+      "actor": 24,
+      "sex": "female"
+    },
+    {
+      "index": 1369,
+      "file": "gallery/speech/03-01-07-02-01-02-23.wav",
+      "emotion": "disgust",
+      "stress_label": "Severe_Stress",
+      "actor": 23,
+      "sex": "male"
+    },
+    {
+      "index": 1292,
+      "file": "gallery/speech/03-01-05-02-01-01-22.wav",
+      "emotion": "angry",
+      "stress_label": "Moderate_Stress",
+      "actor": 22,
+      "sex": "female"
+    },
+    {
+      "index": 1419,
+      "file": "gallery/speech/03-01-06-01-02-02-24.wav",
+      "emotion": "fearful",
+      "stress_label": "Moderate_Stress",
+      "actor": 24,
+      "sex": "female"
+    },
+    {
+      "index": 1344,
+      "file": "gallery/speech/03-01-04-02-01-01-23.wav",
+      "emotion": "sad",
+      "stress_label": "Mild_Stress",
+      "actor": 23,
+      "sex": "male"
+    },
+    {
+      "index": 1328,
+      "file": "gallery/speech/03-01-02-02-01-01-23.wav",
+      "emotion": "calm",
+      "stress_label": "Healthy",
+      "actor": 23,
+      "sex": "male"
+    },
+    {
+      "index": 1314,
+      "file": "gallery/speech/03-01-08-01-02-01-22.wav",
+      "emotion": "surprised",
+      "stress_label": "Mild_Stress",
+      "actor": 22,
+      "sex": "female"
+    },
+    {
+      "index": 1396,
+      "file": "gallery/speech/03-01-03-02-01-01-24.wav",
+      "emotion": "happy",
+      "stress_label": "Healthy",
+      "actor": 24,
+      "sex": "female"
+    },
+    {
+      "index": 1340,
+      "file": "gallery/speech/03-01-04-01-01-01-23.wav",
+      "emotion": "sad",
+      "stress_label": "Mild_Stress",
+      "actor": 23,
+      "sex": "male"
+    },
+    {
+      "index": 1322,
+      "file": "gallery/speech/03-01-01-01-02-01-23.wav",
+      "emotion": "neutral",
+      "stress_label": "Healthy",
+      "actor": 23,
+      "sex": "male"
+    },
+    {
+      "index": 1320,
+      "file": "gallery/speech/03-01-01-01-01-01-23.wav",
+      "emotion": "neutral",
+      "stress_label": "Healthy",
+      "actor": 23,
+      "sex": "male"
+    },
+    {
+      "index": 1409,
+      "file": "gallery/speech/03-01-05-01-01-02-24.wav",
+      "emotion": "angry",
+      "stress_label": "Moderate_Stress",
+      "actor": 24,
+      "sex": "female"
+    },
+    {
+      "index": 1282,
+      "file": "gallery/speech/03-01-04-01-02-01-22.wav",
+      "emotion": "sad",
+      "stress_label": "Mild_Stress",
+      "actor": 22,
+      "sex": "female"
+    },
+    {
+      "index": 1272,
+      "file": "gallery/speech/03-01-03-01-01-01-22.wav",
+      "emotion": "happy",
+      "stress_label": "Healthy",
+      "actor": 22,
+      "sex": "female"
+    },
+    {
+      "index": 1361,
+      "file": "gallery/speech/03-01-06-02-01-02-23.wav",
+      "emotion": "fearful",
+      "stress_label": "Moderate_Stress",
+      "actor": 23,
+      "sex": "male"
+    },
+    {
+      "index": 1381,
+      "file": "gallery/speech/03-01-01-01-01-02-24.wav",
+      "emotion": "neutral",
+      "stress_label": "Healthy",
+      "actor": 24,
+      "sex": "female"
+    },
+    {
+      "index": 1412,
+      "file": "gallery/speech/03-01-05-02-01-01-24.wav",
+      "emotion": "angry",
+      "stress_label": "Moderate_Stress",
+      "actor": 24,
+      "sex": "female"
+    },
+    {
+      "index": 1318,
+      "file": "gallery/speech/03-01-08-02-02-01-22.wav",
+      "emotion": "surprised",
+      "stress_label": "Mild_Stress",
+      "actor": 22,
+      "sex": "female"
+    },
+    {
+      "index": 1433,
+      "file": "gallery/speech/03-01-08-01-01-02-24.wav",
+      "emotion": "surprised",
+      "stress_label": "Mild_Stress",
+      "actor": 24,
+      "sex": "female"
+    }
+  ],
+  "numeric": [
+    {
+      "index": 1155,
+      "features": {
+        "Sleep_Quality": 3.0,
+        "Social_Engagement": 5.0,
+        "Daily_App_Usage_Min": 205.0,
+        "Typing_Speed_WPM": 67.0,
+        "Session_Frequency": 7.0,
+        "Idle_Time_Min": 119.0,
+        "Facial_Emotion_Variance": 0.831,
+        "Eye_Blink_Rate": 29.0,
+        "Smile_Intensity": 0.568,
+        "Head_Motion_Index": 0.362,
+        "MFCC_Mean": -38.446,
+        "MFCC_Variance": 20.104,
+        "Pitch_Mean": 276.59,
+        "Speech_Rate": 3.44,
+        "Heart_Rate_BPM": 84.0,
+        "HRV_Index": 87.95,
+        "Skin_Temperature": 33.66,
+        "GSR_Level": 3.358
+      },
+      "true_class": "Mild_Stress",
+      "true_scores": {
+        "Depression_Score": 14.0,
+        "Anxiety_Score": 15.0,
+        "Stress_Score": 20.0
+      }
+    },
+    {
+      "index": 570,
+      "features": {
+        "Sleep_Quality": 3.0,
+        "Social_Engagement": 2.0,
+        "Daily_App_Usage_Min": 151.0,
+        "Typing_Speed_WPM": 20.0,
+        "Session_Frequency": 19.0,
+        "Idle_Time_Min": 66.0,
+        "Facial_Emotion_Variance": 0.91,
+        "Eye_Blink_Rate": 21.0,
+        "Smile_Intensity": 0.857,
+        "Head_Motion_Index": 0.756,
+        "MFCC_Mean": 4.758,
+        "MFCC_Variance": 22.045,
+        "Pitch_Mean": 132.86,
+        "Speech_Rate": 2.34,
+        "Heart_Rate_BPM": 70.0,
+        "HRV_Index": 44.88,
+        "Skin_Temperature": 36.39,
+        "GSR_Level": 0.607
+      },
+      "true_class": "Healthy",
+      "true_scores": {
+        "Depression_Score": 16.0,
+        "Anxiety_Score": 0.0,
+        "Stress_Score": 10.0
+      }
+    },
+    {
+      "index": 1897,
+      "features": {
+        "Sleep_Quality": 2.0,
+        "Social_Engagement": 4.0,
+        "Daily_App_Usage_Min": 401.0,
+        "Typing_Speed_WPM": 77.0,
+        "Session_Frequency": 5.0,
+        "Idle_Time_Min": 166.0,
+        "Facial_Emotion_Variance": 0.912,
+        "Eye_Blink_Rate": 13.0,
+        "Smile_Intensity": 0.233,
+        "Head_Motion_Index": 0.546,
+        "MFCC_Mean": -34.987,
+        "MFCC_Variance": 13.33,
+        "Pitch_Mean": 136.48,
+        "Speech_Rate": 2.88,
+        "Heart_Rate_BPM": 76.0,
+        "HRV_Index": 31.81,
+        "Skin_Temperature": 32.05,
+        "GSR_Level": 2.191
+      },
+      "true_class": "Mild_Stress",
+      "true_scores": {
+        "Depression_Score": 34.0,
+        "Anxiety_Score": 7.0,
+        "Stress_Score": 1.0
+      }
+    },
+    {
+      "index": 3160,
+      "features": {
+        "Sleep_Quality": 1.0,
+        "Social_Engagement": 2.0,
+        "Daily_App_Usage_Min": 405.0,
+        "Typing_Speed_WPM": 82.0,
+        "Session_Frequency": 12.0,
+        "Idle_Time_Min": 141.0,
+        "Facial_Emotion_Variance": 0.728,
+        "Eye_Blink_Rate": 13.0,
+        "Smile_Intensity": 0.142,
+        "Head_Motion_Index": 0.77,
+        "MFCC_Mean": -10.113,
+        "MFCC_Variance": 22.569,
+        "Pitch_Mean": 177.97,
+        "Speech_Rate": 5.8,
+        "Heart_Rate_BPM": 116.0,
+        "HRV_Index": 62.17,
+        "Skin_Temperature": 34.3,
+        "GSR_Level": 0.813
+      },
+      "true_class": "Moderate_Stress",
+      "true_scores": {
+        "Depression_Score": 33.0,
+        "Anxiety_Score": 2.0,
+        "Stress_Score": 24.0
+      }
+    },
+    {
+      "index": 240,
+      "features": {
+        "Sleep_Quality": 3.0,
+        "Social_Engagement": 1.0,
+        "Daily_App_Usage_Min": 61.0,
+        "Typing_Speed_WPM": 76.0,
+        "Session_Frequency": 13.0,
+        "Idle_Time_Min": 162.0,
+        "Facial_Emotion_Variance": 0.588,
+        "Eye_Blink_Rate": 29.0,
+        "Smile_Intensity": 0.09,
+        "Head_Motion_Index": 0.095,
+        "MFCC_Mean": 39.047,
+        "MFCC_Variance": 2.177,
+        "Pitch_Mean": 193.7,
+        "Speech_Rate": 3.05,
+        "Heart_Rate_BPM": 79.0,
+        "HRV_Index": 13.31,
+        "Skin_Temperature": 36.23,
+        "GSR_Level": 0.214
+      },
+      "true_class": "Healthy",
+      "true_scores": {
+        "Depression_Score": 7.0,
+        "Anxiety_Score": 4.0,
+        "Stress_Score": 11.0
+      }
+    },
+    {
+      "index": 3130,
+      "features": {
+        "Sleep_Quality": 4.0,
+        "Social_Engagement": 4.0,
+        "Daily_App_Usage_Min": 40.0,
+        "Typing_Speed_WPM": 88.0,
+        "Session_Frequency": 4.0,
+        "Idle_Time_Min": 90.0,
+        "Facial_Emotion_Variance": 0.434,
+        "Eye_Blink_Rate": 30.0,
+        "Smile_Intensity": 0.622,
+        "Head_Motion_Index": 0.637,
+        "MFCC_Mean": -34.406,
+        "MFCC_Variance": 27.506,
+        "Pitch_Mean": 252.52,
+        "Speech_Rate": 2.22,
+        "Heart_Rate_BPM": 93.0,
+        "HRV_Index": 63.44,
+        "Skin_Temperature": 32.29,
+        "GSR_Level": 1.085
+      },
+      "true_class": "Healthy",
+      "true_scores": {
+        "Depression_Score": 3.0,
+        "Anxiety_Score": 10.0,
+        "Stress_Score": 7.0
+      }
+    },
+    {
+      "index": 818,
+      "features": {
+        "Sleep_Quality": 1.0,
+        "Social_Engagement": 2.0,
+        "Daily_App_Usage_Min": 291.0,
+        "Typing_Speed_WPM": 21.0,
+        "Session_Frequency": 19.0,
+        "Idle_Time_Min": 50.0,
+        "Facial_Emotion_Variance": 0.712,
+        "Eye_Blink_Rate": 20.0,
+        "Smile_Intensity": 0.194,
+        "Head_Motion_Index": 0.185,
+        "MFCC_Mean": -25.019,
+        "MFCC_Variance": 5.422,
+        "Pitch_Mean": 298.41,
+        "Speech_Rate": 5.01,
+        "Heart_Rate_BPM": 75.0,
+        "HRV_Index": 23.69,
+        "Skin_Temperature": 32.71,
+        "GSR_Level": 0.113
+      },
+      "true_class": "Severe_Stress",
+      "true_scores": {
+        "Depression_Score": 32.0,
+        "Anxiety_Score": 19.0,
+        "Stress_Score": 31.0
+      }
+    },
+    {
+      "index": 598,
+      "features": {
+        "Sleep_Quality": 2.0,
+        "Social_Engagement": 5.0,
+        "Daily_App_Usage_Min": 343.0,
+        "Typing_Speed_WPM": 82.0,
+        "Session_Frequency": 7.0,
+        "Idle_Time_Min": 158.0,
+        "Facial_Emotion_Variance": 0.487,
+        "Eye_Blink_Rate": 21.0,
+        "Smile_Intensity": 0.922,
+        "Head_Motion_Index": 0.994,
+        "MFCC_Mean": -15.041,
+        "MFCC_Variance": 14.618,
+        "Pitch_Mean": 280.43,
+        "Speech_Rate": 5.98,
+        "Heart_Rate_BPM": 55.0,
+        "HRV_Index": 59.76,
+        "Skin_Temperature": 33.4,
+        "GSR_Level": 2.766
+      },
+      "true_class": "Mild_Stress",
+      "true_scores": {
+        "Depression_Score": 33.0,
+        "Anxiety_Score": 12.0,
+        "Stress_Score": 8.0
+      }
+    },
+    {
+      "index": 2641,
+      "features": {
+        "Sleep_Quality": 2.0,
+        "Social_Engagement": 5.0,
+        "Daily_App_Usage_Min": 432.0,
+        "Typing_Speed_WPM": 48.0,
+        "Session_Frequency": 8.0,
+        "Idle_Time_Min": 48.0,
+        "Facial_Emotion_Variance": 0.323,
+        "Eye_Blink_Rate": 12.0,
+        "Smile_Intensity": 0.028,
+        "Head_Motion_Index": 0.709,
+        "MFCC_Mean": -27.515,
+        "MFCC_Variance": 15.088,
+        "Pitch_Mean": 139.1,
+        "Speech_Rate": 5.01,
+        "Heart_Rate_BPM": 84.0,
+        "HRV_Index": 46.03,
+        "Skin_Temperature": 34.08,
+        "GSR_Level": 2.076
+      },
+      "true_class": "Mild_Stress",
+      "true_scores": {
+        "Depression_Score": 25.0,
+        "Anxiety_Score": 23.0,
+        "Stress_Score": 5.0
+      }
+    },
+    {
+      "index": 18,
+      "features": {
+        "Sleep_Quality": 3.0,
+        "Social_Engagement": 2.0,
+        "Daily_App_Usage_Min": 57.0,
+        "Typing_Speed_WPM": 84.0,
+        "Session_Frequency": 7.0,
+        "Idle_Time_Min": 22.0,
+        "Facial_Emotion_Variance": 0.678,
+        "Eye_Blink_Rate": 26.0,
+        "Smile_Intensity": 0.901,
+        "Head_Motion_Index": 0.923,
+        "MFCC_Mean": -42.91,
+        "MFCC_Variance": 28.345,
+        "Pitch_Mean": 133.49,
+        "Speech_Rate": 2.12,
+        "Heart_Rate_BPM": 60.0,
+        "HRV_Index": 13.48,
+        "Skin_Temperature": 35.23,
+        "GSR_Level": 3.605
+      },
+      "true_class": "Healthy",
+      "true_scores": {
+        "Depression_Score": 11.0,
+        "Anxiety_Score": 10.0,
+        "Stress_Score": 18.0
+      }
+    },
+    {
+      "index": 3116,
+      "features": {
+        "Sleep_Quality": 1.0,
+        "Social_Engagement": 4.0,
+        "Daily_App_Usage_Min": 236.0,
+        "Typing_Speed_WPM": 78.0,
+        "Session_Frequency": 2.0,
+        "Idle_Time_Min": 57.0,
+        "Facial_Emotion_Variance": 0.439,
+        "Eye_Blink_Rate": 12.0,
+        "Smile_Intensity": 0.823,
+        "Head_Motion_Index": 0.562,
+        "MFCC_Mean": -41.941,
+        "MFCC_Variance": 9.136,
+        "Pitch_Mean": 209.85,
+        "Speech_Rate": 2.9,
+        "Heart_Rate_BPM": 80.0,
+        "HRV_Index": 60.66,
+        "Skin_Temperature": 35.9,
+        "GSR_Level": 1.403
+      },
+      "true_class": "Healthy",
+      "true_scores": {
+        "Depression_Score": 3.0,
+        "Anxiety_Score": 15.0,
+        "Stress_Score": 30.0
+      }
+    },
+    {
+      "index": 2508,
+      "features": {
+        "Sleep_Quality": 2.0,
+        "Social_Engagement": 3.0,
+        "Daily_App_Usage_Min": 110.0,
+        "Typing_Speed_WPM": 63.0,
+        "Session_Frequency": 3.0,
+        "Idle_Time_Min": 57.0,
+        "Facial_Emotion_Variance": 0.587,
+        "Eye_Blink_Rate": 20.0,
+        "Smile_Intensity": 0.127,
+        "Head_Motion_Index": 0.577,
+        "MFCC_Mean": 14.179,
+        "MFCC_Variance": 6.869,
+        "Pitch_Mean": 287.79,
+        "Speech_Rate": 2.28,
+        "Heart_Rate_BPM": 88.0,
+        "HRV_Index": 46.65,
+        "Skin_Temperature": 33.41,
+        "GSR_Level": 0.507
+      },
+      "true_class": "Healthy",
+      "true_scores": {
+        "Depression_Score": 26.0,
+        "Anxiety_Score": 3.0,
+        "Stress_Score": 6.0
+      }
+    },
+    {
+      "index": 2288,
+      "features": {
+        "Sleep_Quality": 2.0,
+        "Social_Engagement": 4.0,
+        "Daily_App_Usage_Min": 301.0,
+        "Typing_Speed_WPM": 63.0,
+        "Session_Frequency": 15.0,
+        "Idle_Time_Min": 173.0,
+        "Facial_Emotion_Variance": 0.634,
+        "Eye_Blink_Rate": 33.0,
+        "Smile_Intensity": 0.775,
+        "Head_Motion_Index": 0.106,
+        "MFCC_Mean": 3.704,
+        "MFCC_Variance": 17.015,
+        "Pitch_Mean": 158.71,
+        "Speech_Rate": 2.86,
+        "Heart_Rate_BPM": 58.0,
+        "HRV_Index": 79.44,
+        "Skin_Temperature": 32.33,
+        "GSR_Level": 2.409
+      },
+      "true_class": "Healthy",
+      "true_scores": {
+        "Depression_Score": 4.0,
+        "Anxiety_Score": 11.0,
+        "Stress_Score": 11.0
+      }
+    },
+    {
+      "index": 2134,
+      "features": {
+        "Sleep_Quality": 2.0,
+        "Social_Engagement": 1.0,
+        "Daily_App_Usage_Min": 317.0,
+        "Typing_Speed_WPM": 27.0,
+        "Session_Frequency": 9.0,
+        "Idle_Time_Min": 134.0,
+        "Facial_Emotion_Variance": 0.924,
+        "Eye_Blink_Rate": 11.0,
+        "Smile_Intensity": 0.786,
+        "Head_Motion_Index": 0.969,
+        "MFCC_Mean": 40.02,
+        "MFCC_Variance": 12.451,
+        "Pitch_Mean": 113.68,
+        "Speech_Rate": 3.14,
+        "Heart_Rate_BPM": 55.0,
+        "HRV_Index": 98.87,
+        "Skin_Temperature": 34.2,
+        "GSR_Level": 4.41
+      },
+      "true_class": "Healthy",
+      "true_scores": {
+        "Depression_Score": 23.0,
+        "Anxiety_Score": 5.0,
+        "Stress_Score": 2.0
+      }
+    },
+    {
+      "index": 2340,
+      "features": {
+        "Sleep_Quality": 4.0,
+        "Social_Engagement": 5.0,
+        "Daily_App_Usage_Min": 346.0,
+        "Typing_Speed_WPM": 72.0,
+        "Session_Frequency": 3.0,
+        "Idle_Time_Min": 108.0,
+        "Facial_Emotion_Variance": 0.532,
+        "Eye_Blink_Rate": 34.0,
+        "Smile_Intensity": 0.924,
+        "Head_Motion_Index": 0.163,
+        "MFCC_Mean": 36.719,
+        "MFCC_Variance": 14.241,
+        "Pitch_Mean": 247.41,
+        "Speech_Rate": 4.8,
+        "Heart_Rate_BPM": 102.0,
+        "HRV_Index": 22.13,
+        "Skin_Temperature": 36.18,
+        "GSR_Level": 4.265
+      },
+      "true_class": "Healthy",
+      "true_scores": {
+        "Depression_Score": 25.0,
+        "Anxiety_Score": 4.0,
+        "Stress_Score": 3.0
+      }
+    },
+    {
+      "index": 1929,
+      "features": {
+        "Sleep_Quality": 3.0,
+        "Social_Engagement": 1.0,
+        "Daily_App_Usage_Min": 382.0,
+        "Typing_Speed_WPM": 39.0,
+        "Session_Frequency": 4.0,
+        "Idle_Time_Min": 119.0,
+        "Facial_Emotion_Variance": 0.919,
+        "Eye_Blink_Rate": 15.0,
+        "Smile_Intensity": 0.745,
+        "Head_Motion_Index": 0.639,
+        "MFCC_Mean": 48.872,
+        "MFCC_Variance": 27.239,
+        "Pitch_Mean": 243.47,
+        "Speech_Rate": 4.77,
+        "Heart_Rate_BPM": 69.0,
+        "HRV_Index": 72.55,
+        "Skin_Temperature": 32.3,
+        "GSR_Level": 0.864
+      },
+      "true_class": "Healthy",
+      "true_scores": {
+        "Depression_Score": 25.0,
+        "Anxiety_Score": 4.0,
+        "Stress_Score": 11.0
+      }
+    },
+    {
+      "index": 2855,
+      "features": {
+        "Sleep_Quality": 1.0,
+        "Social_Engagement": 1.0,
+        "Daily_App_Usage_Min": 223.0,
+        "Typing_Speed_WPM": 66.0,
+        "Session_Frequency": 5.0,
+        "Idle_Time_Min": 141.0,
+        "Facial_Emotion_Variance": 0.794,
+        "Eye_Blink_Rate": 14.0,
+        "Smile_Intensity": 0.563,
+        "Head_Motion_Index": 0.578,
+        "MFCC_Mean": -19.094,
+        "MFCC_Variance": 7.306,
+        "Pitch_Mean": 82.14,
+        "Speech_Rate": 5.68,
+        "Heart_Rate_BPM": 112.0,
+        "HRV_Index": 91.72,
+        "Skin_Temperature": 36.14,
+        "GSR_Level": 4.267
+      },
+      "true_class": "Mild_Stress",
+      "true_scores": {
+        "Depression_Score": 18.0,
+        "Anxiety_Score": 23.0,
+        "Stress_Score": 11.0
+      }
+    },
+    {
+      "index": 3128,
+      "features": {
+        "Sleep_Quality": 2.0,
+        "Social_Engagement": 4.0,
+        "Daily_App_Usage_Min": 162.0,
+        "Typing_Speed_WPM": 47.0,
+        "Session_Frequency": 14.0,
+        "Idle_Time_Min": 25.0,
+        "Facial_Emotion_Variance": 0.189,
+        "Eye_Blink_Rate": 26.0,
+        "Smile_Intensity": 0.111,
+        "Head_Motion_Index": 0.656,
+        "MFCC_Mean": -10.527,
+        "MFCC_Variance": 19.453,
+        "Pitch_Mean": 279.58,
+        "Speech_Rate": 5.62,
+        "Heart_Rate_BPM": 82.0,
+        "HRV_Index": 34.71,
+        "Skin_Temperature": 36.81,
+        "GSR_Level": 4.014
+      },
+      "true_class": "Mild_Stress",
+      "true_scores": {
+        "Depression_Score": 33.0,
+        "Anxiety_Score": 13.0,
+        "Stress_Score": 7.0
+      }
+    },
+    {
+      "index": 3266,
+      "features": {
+        "Sleep_Quality": 3.0,
+        "Social_Engagement": 3.0,
+        "Daily_App_Usage_Min": 138.0,
+        "Typing_Speed_WPM": 60.0,
+        "Session_Frequency": 10.0,
+        "Idle_Time_Min": 159.0,
+        "Facial_Emotion_Variance": 0.76,
+        "Eye_Blink_Rate": 18.0,
+        "Smile_Intensity": 0.814,
+        "Head_Motion_Index": 0.419,
+        "MFCC_Mean": 16.516,
+        "MFCC_Variance": 10.321,
+        "Pitch_Mean": 200.49,
+        "Speech_Rate": 4.38,
+        "Heart_Rate_BPM": 111.0,
+        "HRV_Index": 13.17,
+        "Skin_Temperature": 33.42,
+        "GSR_Level": 2.355
+      },
+      "true_class": "Healthy",
+      "true_scores": {
+        "Depression_Score": 22.0,
+        "Anxiety_Score": 9.0,
+        "Stress_Score": 1.0
+      }
+    },
+    {
+      "index": 3177,
+      "features": {
+        "Sleep_Quality": 1.0,
+        "Social_Engagement": 4.0,
+        "Daily_App_Usage_Min": 75.0,
+        "Typing_Speed_WPM": 53.0,
+        "Session_Frequency": 14.0,
+        "Idle_Time_Min": 144.0,
+        "Facial_Emotion_Variance": 0.845,
+        "Eye_Blink_Rate": 14.0,
+        "Smile_Intensity": 0.001,
+        "Head_Motion_Index": 0.605,
+        "MFCC_Mean": -38.415,
+        "MFCC_Variance": 29.671,
+        "Pitch_Mean": 109.32,
+        "Speech_Rate": 4.28,
+        "Heart_Rate_BPM": 55.0,
+        "HRV_Index": 18.47,
+        "Skin_Temperature": 35.02,
+        "GSR_Level": 3.56
+      },
+      "true_class": "Healthy",
+      "true_scores": {
+        "Depression_Score": 21.0,
+        "Anxiety_Score": 0.0,
+        "Stress_Score": 20.0
+      }
+    }
+  ],
+  "counts": {
+    "facial": 30,
+    "speech": 20,
+    "numeric": 20
+  },
+  "note": "Drawn from the test split only, so a judge clicking through the gallery is exercising data the models never trained on.",
+  "_meta": {
+    "generated_at": "2026-08-13T17:41:53",
+    "profile": "fast",
+    "demo_mode": false,
+    "headline_metric": "macro_f1"
+  }
+}
